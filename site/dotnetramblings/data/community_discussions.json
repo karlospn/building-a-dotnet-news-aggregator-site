@@ -1,14 +1,71 @@
 [
   {
-    "id": "a88c67847176a60d",
-    "identityId": "reddit:mcnamaragio",
-    "author": "mcnamaragio",
-    "handle": "mcnamaragio",
+    "id": "9f8464a31c6c5685",
+    "identityId": "hacker-news:justnight",
+    "author": "justnight",
+    "handle": "justnight",
+    "platform": "hacker-news",
+    "publishedAt": "2026-11-29T18:38:18+00:00",
+    "excerpt": "Native Windows Dynamic Island, AppBar Taskbar, and Android Phone Deck in C#",
+    "postUrl": "https://news.ycombinator.com/item?id=50690720",
+    "externalUrl": "https://github.com/JustNightt/OpenPixel",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "927da96d663ef012",
+    "identityId": "reddit:martasp",
+    "author": "martasp",
+    "handle": "martasp",
     "platform": "reddit",
-    "publishedAt": "2026-11-29T01:41:44+00:00",
-    "excerpt": "DuckDB.NET 1.5.6.1: Scalar Functions Up to 7.7× Faster",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y82eoi/duckdbnet_1561_scalar_functions_up_to_77_faster/",
-    "externalUrl": "https://www.giorgi.dev/database/duckdb-net-1-5-6-1-function-performance",
+    "publishedAt": "2026-11-29T18:25:57+00:00",
+    "excerpt": "Can we have a fully native AOT .NET CLI for dotnet build too? · Issue #57388 · dotnet/sdk",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y8lm5j/can_we_have_a_fully_native_aot_net_cli_for_dotnet/",
+    "externalUrl": "https://github.com/dotnet/sdk/issues/57388",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "43936f30024c9f46",
+    "identityId": "reddit:richard_uga",
+    "author": "richard_uga",
+    "handle": "richard_uga",
+    "platform": "reddit",
+    "publishedAt": "2026-11-29T17:56:36+00:00",
+    "excerpt": "I built a free, open-source tool to simplify RESX translation workflows in .NET",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y8kw3r/i_built_a_free_opensource_tool_to_simplify_resx/",
+    "externalUrl": "https://github.com/RichardSteltronic/ResxBridge",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "c0ddef3ec0c3fbb5",
+    "identityId": "reddit:c-digs",
+    "author": "c-digs",
+    "handle": "c-digs",
+    "platform": "reddit",
+    "publishedAt": "2026-11-29T16:01:00+00:00",
+    "excerpt": "C# for the AI Age | TypeScript is Like C#",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y8i26s/c_for_the_ai_age_typescript_is_like_c/",
+    "externalUrl": "https://typescript-is-like-csharp.chrlschn.dev/pages/csharp-for-the-ai-age.html",
+    "topics": [
+      ".NET",
+      "AI"
+    ]
+  },
+  {
+    "id": "3d09dde26eb74153",
+    "identityId": "reddit:West_Ad6277",
+    "author": "West_Ad6277",
+    "handle": "West_Ad6277",
+    "platform": "reddit",
+    "publishedAt": "2026-11-29T15:32:37+00:00",
+    "excerpt": "[Showcase] Benchmarks: JobMaster vs. TickerQ, Hangfire, and Quartz.NET (5 to 40 workers)",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y8heli/showcase_benchmarks_jobmaster_vs_tickerq_hangfire/",
+    "externalUrl": "https://docs.jobmaster.hugoj0s3.dev/docs/benchmarks/jobmaster-storage-comparison",
     "topics": [
       ".NET"
     ]
@@ -255,78 +312,6 @@
     "topics": [
       ".NET",
       "AI"
-    ]
-  },
-  {
-    "id": "27ee929afa656aa1",
-    "identityId": "reddit:fuzhongkai",
-    "author": "fuzhongkai",
-    "handle": "fuzhongkai",
-    "platform": "reddit",
-    "publishedAt": "2026-11-22T18:00:35+00:00",
-    "excerpt": "Running LFM3-Omni locally on an iPhone 17 Pro Max with .NET — Agentic Work + Native Speech Generation",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y2vj6b/running_lfm3omni_locally_on_an_iphone_17_pro_max/",
-    "externalUrl": "https://github.com/zhongkaifu/TensorSharp",
-    "topics": [
-      ".NET",
-      "AI"
-    ]
-  },
-  {
-    "id": "5f8398967b3bf040",
-    "identityId": "hacker-news:andrekaufmann",
-    "author": "andrekaufmann",
-    "handle": "andrekaufmann",
-    "platform": "hacker-news",
-    "publishedAt": "2026-11-22T14:28:40+00:00",
-    "excerpt": "NeverSharp: TypeScript compiler in C#, benchmarked against Go and Rust",
-    "postUrl": "https://news.ycombinator.com/item?id=50600036",
-    "externalUrl": "https://github.com/AndreKfm/NeverSharp",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "0d40b7f4678e498d",
-    "identityId": "reddit:Glittering_Welcome73",
-    "author": "Glittering_Welcome73",
-    "handle": "Glittering_Welcome73",
-    "platform": "reddit",
-    "publishedAt": "2026-11-22T13:31:11+00:00",
-    "excerpt": "Acta: embeddable durable execution for .NET, Apache-2.0 and free forever",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y2pe7a/acta_embeddable_durable_execution_for_net/",
-    "externalUrl": "https://github.com/acta-dotnet/acta",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "74ec50ff99c4eeaa",
-    "identityId": "reddit:mdaiWorks",
-    "author": "mdaiWorks",
-    "handle": "mdaiWorks",
-    "platform": "reddit",
-    "publishedAt": "2026-11-22T12:36:51+00:00",
-    "excerpt": "Yengi v2.0.3 – Open-source Windows AI IDE in .NET 10 & WPF with local 1.5B routing and live Blender/Unity bridges",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y2oded/yengi_v203_opensource_windows_ai_ide_in_net_10/",
-    "externalUrl": "https://github.com/mdaiWorks/yengi/releases/download/v2.0.3/Yengi_Setup_v2.0.3.exe",
-    "topics": [
-      ".NET",
-      "AI"
-    ]
-  },
-  {
-    "id": "413e97560410bc40",
-    "identityId": "reddit:Tauboom",
-    "author": "Tauboom",
-    "handle": "Tauboom",
-    "platform": "reddit",
-    "publishedAt": "2026-11-22T09:28:13+00:00",
-    "excerpt": "One year later: .NET MAUI camera updated in App Store and Google Play",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y2lca2/one_year_later_net_maui_camera_updated_in_app/",
-    "externalUrl": "https://github.com/taublast/DrawnUi.Camera",
-    "topics": [
-      ".NET"
     ]
   }
 ]
