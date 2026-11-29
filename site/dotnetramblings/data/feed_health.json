@@ -174,8 +174,8 @@
     "status": "healthy"
   },
   "infoq": {
-    "checkedAt": "2026-11-26T17:42:40.578277+00:00",
-    "itemCount": 3,
+    "checkedAt": "2026-11-29T16:14:33.225744+00:00",
+    "itemCount": 2,
     "message": "",
     "status": "healthy"
   },
@@ -210,8 +210,8 @@
     "status": "healthy"
   },
   "jetbrains-tv": {
-    "checkedAt": "2026-11-28T16:09:35.064052+00:00",
-    "itemCount": 5,
+    "checkedAt": "2026-11-29T16:14:38.333681+00:00",
+    "itemCount": 3,
     "message": "",
     "status": "healthy"
   },
@@ -378,8 +378,8 @@
     "status": "healthy"
   },
   "sswtv": {
-    "checkedAt": "2026-11-28T16:09:34.449170+00:00",
-    "itemCount": 3,
+    "checkedAt": "2026-11-29T16:14:37.710899+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
