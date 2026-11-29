@@ -31,7 +31,7 @@
     "identityId": "mark-downie",
     "platform": "bluesky",
     "status": "ok",
-    "candidates": 1,
+    "candidates": 2,
     "published": 1
   },
   {
@@ -101,7 +101,7 @@
     "identityId": "scott-hanselman",
     "platform": "bluesky",
     "status": "ok",
-    "candidates": 4,
+    "candidates": 3,
     "published": 0
   },
   {
@@ -115,12 +115,12 @@
     "identityId": "reddit-dotnet",
     "platform": "reddit",
     "status": "ok",
-    "published": 20
+    "published": 21
   },
   {
     "identityId": "hacker-news",
     "platform": "hacker-news",
     "status": "ok",
-    "published": 3
+    "published": 2
   }
 ]

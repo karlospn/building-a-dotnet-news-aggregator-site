@@ -1,5 +1,33 @@
 [
   {
+    "id": "a88c67847176a60d",
+    "identityId": "reddit:mcnamaragio",
+    "author": "mcnamaragio",
+    "handle": "mcnamaragio",
+    "platform": "reddit",
+    "publishedAt": "2026-11-29T01:41:44+00:00",
+    "excerpt": "DuckDB.NET 1.5.6.1: Scalar Functions Up to 7.7× Faster",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y82eoi/duckdbnet_1561_scalar_functions_up_to_77_faster/",
+    "externalUrl": "https://www.giorgi.dev/database/duckdb-net-1-5-6-1-function-performance",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "cb076a38540af3e4",
+    "identityId": "reddit:Pickletickle_",
+    "author": "Pickletickle_",
+    "handle": "Pickletickle_",
+    "platform": "reddit",
+    "publishedAt": "2026-11-28T23:18:01+00:00",
+    "excerpt": "Building a local-first project organization utility with .NET 8, WPF and SQLite. Meet ClingSpace.",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y7zgdg/building_a_localfirst_project_organization/",
+    "externalUrl": "https://clingspace.com/",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
     "id": "c23b0f7dc6ea0606",
     "identityId": "reddit:Maleficent-Bed-8781",
     "author": "Maleficent-Bed-8781",
@@ -297,34 +325,6 @@
     "excerpt": "One year later: .NET MAUI camera updated in App Store and Google Play",
     "postUrl": "https://www.reddit.com/r/dotnet/comments/1y2lca2/one_year_later_net_maui_camera_updated_in_app/",
     "externalUrl": "https://github.com/taublast/DrawnUi.Camera",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "47a7cd598f8515fc",
-    "identityId": "hacker-news:charm137",
-    "author": "charm137",
-    "handle": "charm137",
-    "platform": "hacker-news",
-    "publishedAt": "2026-11-22T03:17:57+00:00",
-    "excerpt": "Show HN: Hikari.ImGui, a pure C# re-implementation of Dear ImGui",
-    "postUrl": "https://news.ycombinator.com/item?id=50595885",
-    "externalUrl": "https://github.com/LeastActionTech/Hikari.ImGui",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "9aad11f1704669d8",
-    "identityId": "reddit:Grouchy-Buffalo-241",
-    "author": "Grouchy-Buffalo-241",
-    "handle": "Grouchy-Buffalo-241",
-    "platform": "reddit",
-    "publishedAt": "2026-11-21T21:16:34+00:00",
-    "excerpt": "TodoForge 1.2.0: a free VS Code TODO tree for .NET repos, now with relative due dates and bulk actions",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y27rm6/todoforge_120_a_free_vs_code_todo_tree_for_net/",
-    "externalUrl": "https://open-vsx.org/extension/onurkarakus/todoforge",
     "topics": [
       ".NET"
     ]
