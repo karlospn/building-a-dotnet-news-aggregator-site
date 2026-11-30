@@ -1,5 +1,33 @@
 [
   {
+    "id": "0b93e6c25163882e",
+    "identityId": "reddit:themode7",
+    "author": "themode7",
+    "handle": "themode7",
+    "platform": "reddit",
+    "publishedAt": "2026-11-30T07:38:30+00:00",
+    "excerpt": "what do you think of polyglot using dotnet",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y9267s/what_do_you_think_of_polyglot_using_dotnet/",
+    "externalUrl": "https://learn.microsoft.com/en-us/azure/durable-task/common/what-is-durable-task",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "3c0122442e55e1ad",
+    "identityId": "reddit:Objective_Blood_8100",
+    "author": "Objective_Blood_8100",
+    "handle": "Objective_Blood_8100",
+    "platform": "reddit",
+    "publishedAt": "2026-11-30T07:34:41+00:00",
+    "excerpt": "I built a NativeAOT C# YouTube Innertube library that shrinks API payloads by 99.7% (5 MB → 2 KB) — plus a WinUI 3 client with a 14 MB uncompressed binary powered by it",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y92442/i_built_a_nativeaot_c_youtube_innertube_library/",
+    "externalUrl": "https://github.com/boba1010/TubeSharp",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
     "id": "9f8464a31c6c5685",
     "identityId": "hacker-news:justnight",
     "author": "justnight",
@@ -297,21 +325,6 @@
     "topics": [
       ".NET",
       "Data"
-    ]
-  },
-  {
-    "id": "2e6ac08a02e8abd6",
-    "identityId": "hacker-news:customllm",
-    "author": "customllm",
-    "handle": "customllm",
-    "platform": "hacker-news",
-    "publishedAt": "2026-11-22T23:39:10+00:00",
-    "excerpt": "How to Implement AI with .NET",
-    "postUrl": "https://news.ycombinator.com/item?id=50605323",
-    "externalUrl": "https://belitsoft.com/net-development-services/pdf-to-video-ai-converter",
-    "topics": [
-      ".NET",
-      "AI"
     ]
   }
 ]
