@@ -1,5 +1,24 @@
 [
   {
+    "id": "anthropics/anthropic-sdk-csharp:463843627",
+    "product": "Anthropic C# SDK",
+    "version": "13.15.0",
+    "tagName": "Anthropic-v13.15.0",
+    "changeType": "sdk-release",
+    "publishedAt": "2026-11-30T19:31:04+00:00",
+    "title": "Anthropic C# SDK 13.15.0",
+    "summary": "api: add apikeyrequesterunconfirmed error code to the Admin API api: add error codes for cost report size limits api: add the userprofilecleared error code to workspace updates client: let threads build requests from the same messages at once api: remove retired Claude Sonnet 4.5…",
+    "breaking": false,
+    "technologies": [
+      ".NET",
+      "Anthropic",
+      "SDKs"
+    ],
+    "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v13.15.0",
+    "repository": "anthropics/anthropic-sdk-csharp",
+    "official": true
+  },
+  {
     "id": "anthropics/anthropic-sdk-csharp:457330815",
     "product": "Anthropic C# SDK",
     "version": "13.14.0",
@@ -829,25 +848,6 @@
     ],
     "sourceUrl": "https://github.com/microsoft/onnxruntime/releases/tag/v1.31.0",
     "repository": "microsoft/onnxruntime",
-    "official": true
-  },
-  {
-    "id": "anthropics/anthropic-sdk-csharp:406373375",
-    "product": "Anthropic C# SDK",
-    "version": "12.54.1",
-    "tagName": "Anthropic-v12.54.1",
-    "changeType": "sdk-release",
-    "publishedAt": "2026-10-08T03:17:30+00:00",
-    "title": "Anthropic C# SDK 12.54.1",
-    "summary": "client: throw before sending a request with an empty path parameter docs: note that listing Claude Console spend limits is in early access",
-    "breaking": false,
-    "technologies": [
-      ".NET",
-      "Anthropic",
-      "SDKs"
-    ],
-    "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v12.54.1",
-    "repository": "anthropics/anthropic-sdk-csharp",
     "official": true
   },
   {
