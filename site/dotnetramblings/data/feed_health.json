@@ -30,8 +30,8 @@
     "status": "healthy"
   },
   "aws-ml-blog": {
-    "checkedAt": "2026-11-26T01:20:41.439283+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-01T05:19:48.719553+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -132,8 +132,8 @@
     "status": "healthy"
   },
   "dotnettips": {
-    "checkedAt": "2026-11-29T11:15:20.715309+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-01T05:19:52.112187+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -186,8 +186,8 @@
     "status": "healthy"
   },
   "irina-dominte": {
-    "checkedAt": "2026-11-25T16:29:43.755999+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-01T05:19:40.991503+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -198,8 +198,8 @@
     "status": "healthy"
   },
   "jeremydmiller": {
-    "checkedAt": "2026-11-27T03:23:11.112589+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-01T05:19:56.133083+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -264,8 +264,8 @@
     "status": "healthy"
   },
   "meziantou": {
-    "checkedAt": "2026-11-29T01:45:48.555706+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-01T05:19:41.705813+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -360,8 +360,8 @@
     "status": "healthy"
   },
   "openai": {
-    "checkedAt": "2026-11-26T01:20:51.456823+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-01T05:19:57.907693+00:00",
+    "itemCount": 3,
     "message": "",
     "status": "healthy"
   },
@@ -402,8 +402,8 @@
     "status": "healthy"
   },
   "visual-studio-blog": {
-    "checkedAt": "2026-11-26T11:42:39.336793+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-01T05:19:54.975363+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
