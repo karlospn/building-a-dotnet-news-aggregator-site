@@ -1,5 +1,29 @@
 [
   {
+    "id": "22f501b65bd675d6",
+    "identityId": "avalonia",
+    "author": "Avalonia UI",
+    "handle": "Avalonia UI",
+    "platform": "mastodon",
+    "publishedAt": "2026-11-30T15:41:54+00:00",
+    "excerpt": "Introducing our next conference speaker, Javier Suárez, the most productive person at Avalonia and a passionate champion of the mobile community, speaking on \"Supercharging Avalonia development\" at Avalonia Conf 2026. Free and online, Wednesday 9 December. Sign up at https://…",
+    "postUrl": "https://dotnet.social/@avaloniaui/117706150033052992",
+    "externalUrl": "https://avaloniaui.net/conf",
+    "topics": [
+      ".NET"
+    ],
+    "alsoOn": [
+      {
+        "platform": "bluesky",
+        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n3k2zuhaqx24"
+      },
+      {
+        "platform": "bluesky",
+        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n37s5cb2e62b"
+      }
+    ]
+  },
+  {
     "id": "e626ceb462c00ae3",
     "identityId": "shawn-wildermuth",
     "author": "Shawn Wildermuth",
@@ -16,26 +40,6 @@
       {
         "platform": "mastodon",
         "postUrl": "https://fosstodon.org/@shawnwildermuth/117689352985278088"
-      }
-    ]
-  },
-  {
-    "id": "ce49da91bc035b60",
-    "identityId": "avalonia",
-    "author": "Avalonia UI",
-    "handle": "Avalonia UI",
-    "platform": "mastodon",
-    "publishedAt": "2026-11-26T13:36:08+00:00",
-    "excerpt": "Meet our conference speaker Benedikt Stebner, longtime Avalonia contributor and our resident text rendering expert, speaking on \"Text in Your Avalonia App\" at Avalonia Conf 2026. Free and online, Wednesday 9 December. Sign up at https:// avaloniaui.net/conf",
-    "postUrl": "https://dotnet.social/@avaloniaui/117683006244597363",
-    "externalUrl": "https://avaloniaui.net/conf",
-    "topics": [
-      ".NET"
-    ],
-    "alsoOn": [
-      {
-        "platform": "bluesky",
-        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n37s5cb2e62b"
       }
     ]
   },
@@ -116,71 +120,6 @@
       {
         "platform": "mastodon",
         "postUrl": "https://fosstodon.org/@shawnwildermuth/117671313286109923"
-      }
-    ]
-  },
-  {
-    "id": "39feffe124d122a9",
-    "identityId": "dotnet",
-    "author": ".NET",
-    "handle": "dot.net",
-    "platform": "bluesky",
-    "publishedAt": "2026-11-23T22:18:01.752000+00:00",
-    "excerpt": "Explore AI-assisted testing for modern .NET in this session! Learn to identify testing gaps, generate tests, and gain insights into code quality using Microsoft.Testing.Platform and MSTest. Watch now: msft.it/63327xDIMl #dotnet #dotnetconf",
-    "postUrl": "https://bsky.app/profile/dot.net/post/3n2z5vt6fwh2c",
-    "externalUrl": "https://msft.it/63327xDIMl",
-    "topics": [
-      ".NET",
-      "AI",
-      "Testing"
-    ]
-  },
-  {
-    "id": "140bfb160b43bc37",
-    "identityId": "dotnet",
-    "author": ".NET",
-    "handle": "dot.net",
-    "platform": "bluesky",
-    "publishedAt": "2026-11-23T19:42:24.392000+00:00",
-    "excerpt": "Run AI models locally in your .NET apps with Llama on Windows! Manage models on your PC, work offline, and call them via OpenAI-compatible API without needing an API key. 🦙 Get started with the free Llama app: msft.it/63328xy5Kr",
-    "postUrl": "https://bsky.app/profile/dot.net/post/3n2yv7keuor2b",
-    "externalUrl": "https://msft.it/63328xy5Kr",
-    "topics": [
-      ".NET",
-      "AI"
-    ]
-  },
-  {
-    "id": "b0219562b684a9e4",
-    "identityId": "khalid-abuhakmeh",
-    "author": "Khalid Abuhakmeh",
-    "handle": "Khalid ⚡",
-    "platform": "mastodon",
-    "publishedAt": "2026-11-23T15:09:10+00:00",
-    "excerpt": "Could someone do me a quick favor? Go to this page ( https:// khalidabuhakmeh.com/posts/swap -system-text-json-for-redox-minimal-api/ ) and leave a comment using your GitHub account at the bottom. I had Giscus comments on pointing to a private repo before, but I guess it doesn't…",
-    "postUrl": "https://mastodon.social/@khalidabuhakmeh/117666385123044051",
-    "externalUrl": "https://khalidabuhakmeh.com/posts/swap-system-text-json-for-redox-minimal-api",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "bd6e1b71c577b28d",
-    "identityId": "avalonia",
-    "author": "Avalonia UI",
-    "handle": "avaloniaui.net",
-    "platform": "bluesky",
-    "publishedAt": "2026-11-23T14:26:15.591653+00:00",
-    "excerpt": "Avalonia 12.2 is out. - Up to 25% higher FPS on embedded devices - Up to 45% fewer allocations in compiled bindings - Compiled XAML assemblies almost 25% smaller - 120Hz on ProMotion iOS devices Also: .NET 11 and the new Fluent2 theme. avaloniaui.net/blog/releas...",
-    "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n2ydkaj2oc2t",
-    "externalUrl": "https://avaloniaui.net/blog/release-12-2",
-    "topics": [
-      ".NET"
-    ],
-    "alsoOn": [
-      {
-        "platform": "mastodon",
-        "postUrl": "https://dotnet.social/@avaloniaui/117666216192270359"
       }
     ]
   }
