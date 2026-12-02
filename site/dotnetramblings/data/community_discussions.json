@@ -1,5 +1,77 @@
 [
   {
+    "id": "5f23b45b31d0dfe0",
+    "identityId": "reddit:ChiranjeetARD",
+    "author": "ChiranjeetARD",
+    "handle": "ChiranjeetARD",
+    "platform": "reddit",
+    "publishedAt": "2026-12-01T20:37:45+00:00",
+    "excerpt": "Web Forms → MVC migration on a salary-packaging portal: what actually broke",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yaefxc/web_forms_mvc_migration_on_a_salarypackaging/",
+    "externalUrl": "http://asp.net/",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "63979dff28a53052",
+    "identityId": "reddit:next_oss",
+    "author": "next_oss",
+    "handle": "next_oss",
+    "platform": "reddit",
+    "publishedAt": "2026-12-01T20:00:42+00:00",
+    "excerpt": "Codai: an open source coding agent for your terminal in .NET",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yadgvn/codai_an_open_source_coding_agent_for_your/",
+    "externalUrl": "https://github.com/meysamhadeli/codai",
+    "topics": [
+      ".NET",
+      "AI"
+    ]
+  },
+  {
+    "id": "3fa5002d5fd7bb68",
+    "identityId": "reddit:coderot_ai",
+    "author": "coderot_ai",
+    "handle": "coderot_ai",
+    "platform": "reddit",
+    "publishedAt": "2026-12-01T12:40:17+00:00",
+    "excerpt": "In the 50 most popular C# repos, Copilot's coding agent merged PRs in 9 in November, down from 18 in March. The Copilot CLI or Claude Code: 30, up from 15",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ya2ag2/in_the_50_most_popular_c_repos_copilots_coding/",
+    "externalUrl": "https://coderot.ai/blog/csharp-ai-november-2026",
+    "topics": [
+      ".NET",
+      "AI"
+    ]
+  },
+  {
+    "id": "a4a2bb9129cc232d",
+    "identityId": "reddit:Livid_Performer3619",
+    "author": "Livid_Performer3619",
+    "handle": "Livid_Performer3619",
+    "platform": "reddit",
+    "publishedAt": "2026-12-01T06:55:54+00:00",
+    "excerpt": "Shipping a .NET 10 WPF desktop app with zero NuGet packages: what it took",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y9wild/shipping_a_net_10_wpf_desktop_app_with_zero_nuget/",
+    "externalUrl": "https://github.com/Mahadi-Siraj/WinOrbit",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "bb661f18caf32bfe",
+    "identityId": "reddit:RollinSummers",
+    "author": "RollinSummers",
+    "handle": "RollinSummers",
+    "platform": "reddit",
+    "publishedAt": "2026-11-30T12:31:52+00:00",
+    "excerpt": "I built a free scanner that sizes a Classic ASP → ASP.NET Core migration in about a second",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y96zop/i_built_a_free_scanner_that_sizes_a_classic_asp/",
+    "externalUrl": "https://classicaspmigration.com/",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
     "id": "0b93e6c25163882e",
     "identityId": "reddit:themode7",
     "author": "themode7",
@@ -239,34 +311,6 @@
     "topics": [
       ".NET",
       "Architecture"
-    ]
-  },
-  {
-    "id": "00a210c6b227a8e1",
-    "identityId": "reddit:kds_007",
-    "author": "kds_007",
-    "handle": "kds_007",
-    "platform": "reddit",
-    "publishedAt": "2026-11-24T21:44:39+00:00",
-    "excerpt": "I built an open-source OFAC sanctions screener in .NET. Here's what I learned matching names",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y4ps55/i_built_an_opensource_ofac_sanctions_screener_in/",
-    "externalUrl": "https://github.com/krunalsolanki/ofac-match",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "87452a2c5dddb396",
-    "identityId": "reddit:mrpro1a1",
-    "author": "mrpro1a1",
-    "handle": "mrpro1a1",
-    "platform": "reddit",
-    "publishedAt": "2026-11-24T10:01:53+00:00",
-    "excerpt": "RingDotNet Package - Using .NET from the Ring programming language",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y49hha/ringdotnet_package_using_net_from_the_ring/",
-    "externalUrl": "https://ring-lang.github.io/doc1.28/syntaxflexibility.html",
-    "topics": [
-      ".NET"
     ]
   }
 ]
