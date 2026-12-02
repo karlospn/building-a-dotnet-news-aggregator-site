@@ -1,5 +1,24 @@
 [
   {
+    "id": "anthropics/anthropic-sdk-csharp:465076305",
+    "product": "Anthropic C# SDK",
+    "version": "13.16.0",
+    "tagName": "Anthropic-v13.16.0",
+    "changeType": "sdk-release",
+    "publishedAt": "2026-12-01T16:43:27+00:00",
+    "title": "Anthropic C# SDK 13.16.0",
+    "summary": "api: add support for Claude Managed Agents on Amazon Bedrock api: add the storagenotready error code",
+    "breaking": false,
+    "technologies": [
+      ".NET",
+      "Anthropic",
+      "SDKs"
+    ],
+    "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v13.16.0",
+    "repository": "anthropics/anthropic-sdk-csharp",
+    "official": true
+  },
+  {
     "id": "anthropics/anthropic-sdk-csharp:463843627",
     "product": "Anthropic C# SDK",
     "version": "13.15.0",
@@ -809,25 +828,6 @@
       "SDKs"
     ],
     "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v12.56.0",
-    "repository": "anthropics/anthropic-sdk-csharp",
-    "official": true
-  },
-  {
-    "id": "anthropics/anthropic-sdk-csharp:408055750",
-    "product": "Anthropic C# SDK",
-    "version": "12.55.0",
-    "tagName": "Anthropic-v12.55.0",
-    "changeType": "sdk-release",
-    "publishedAt": "2026-10-09T15:34:21+00:00",
-    "title": "Anthropic C# SDK 12.55.0",
-    "summary": "api: add types for the Chat and Cowork unified analytics metrics api: add workflows, multiagent configuration and thread status filtering to Managed Agents",
-    "breaking": false,
-    "technologies": [
-      ".NET",
-      "Anthropic",
-      "SDKs"
-    ],
-    "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v12.55.0",
     "repository": "anthropics/anthropic-sdk-csharp",
     "official": true
   },
