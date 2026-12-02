@@ -18,8 +18,8 @@
     "status": "healthy"
   },
   "aws-developers-youtube": {
-    "checkedAt": "2026-11-26T17:42:42.856392+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-02T04:26:13.285456+00:00",
+    "itemCount": 9,
     "message": "",
     "status": "healthy"
   },
@@ -36,8 +36,8 @@
     "status": "healthy"
   },
   "aws-youtube": {
-    "checkedAt": "2026-11-30T20:13:01.825108+00:00",
-    "itemCount": 5,
+    "checkedAt": "2026-12-02T04:25:59.507515+00:00",
+    "itemCount": 17,
     "message": "",
     "status": "healthy"
   },
@@ -120,8 +120,8 @@
     "status": "healthy"
   },
   "dotnet-youtube": {
-    "checkedAt": "2026-11-27T17:27:13.534480+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-02T04:26:05.946058+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -174,8 +174,8 @@
     "status": "healthy"
   },
   "infoq": {
-    "checkedAt": "2026-11-30T20:13:13.371481+00:00",
-    "itemCount": 3,
+    "checkedAt": "2026-12-02T04:26:10.843069+00:00",
+    "itemCount": 2,
     "message": "",
     "status": "healthy"
   },
@@ -210,8 +210,8 @@
     "status": "healthy"
   },
   "jetbrains-tv": {
-    "checkedAt": "2026-11-30T20:13:19.549808+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-02T04:26:16.707162+00:00",
+    "itemCount": 3,
     "message": "",
     "status": "healthy"
   },
@@ -240,8 +240,8 @@
     "status": "healthy"
   },
   "langchain": {
-    "checkedAt": "2026-11-30T20:13:10.955723+00:00",
-    "itemCount": 2,
+    "checkedAt": "2026-12-02T04:26:08.384538+00:00",
+    "itemCount": 6,
     "message": "",
     "status": "healthy"
   },
@@ -282,8 +282,8 @@
     "status": "healthy"
   },
   "microsoft-azure": {
-    "checkedAt": "2026-11-28T16:09:27.323978+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-02T04:26:09.612734+00:00",
+    "itemCount": 3,
     "message": "",
     "status": "healthy"
   },
@@ -294,14 +294,14 @@
     "status": "healthy"
   },
   "microsoft-developer": {
-    "checkedAt": "2026-11-26T17:42:37.316688+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-02T04:26:07.190839+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
   "microsoft-reactor": {
-    "checkedAt": "2026-11-28T16:09:18.019071+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-02T04:26:00.126905+00:00",
+    "itemCount": 7,
     "message": "",
     "status": "healthy"
   },
@@ -372,14 +372,14 @@
     "status": "healthy"
   },
   "scott-hanselman": {
-    "checkedAt": "2026-11-28T16:09:16.593529+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-02T04:25:58.858186+00:00",
+    "itemCount": 2,
     "message": "",
     "status": "healthy"
   },
   "sswtv": {
-    "checkedAt": "2026-11-29T16:14:37.710899+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-02T04:26:16.104917+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
