@@ -1,5 +1,51 @@
 [
   {
+    "id": "4f9dbbe818794149",
+    "identityId": "avalonia",
+    "author": "Avalonia UI",
+    "handle": "Avalonia UI",
+    "platform": "mastodon",
+    "publishedAt": "2026-12-02T10:53:04+00:00",
+    "excerpt": "Meet our conference speaker Michael Hawker from JetBrains, speaking on “Use XAML for your game’s UI in Godot!?” at Avalonia Conf 2026. Free and online, Wednesday 9 December. Sign up at https:// avaloniaui.net/conf",
+    "postUrl": "https://dotnet.social/@avaloniaui/117716338880412301",
+    "externalUrl": "https://avaloniaui.net/conf",
+    "topics": [
+      ".NET"
+    ],
+    "alsoOn": [
+      {
+        "platform": "bluesky",
+        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n3olt6afnz25"
+      },
+      {
+        "platform": "bluesky",
+        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n3mipwmxz22u"
+      },
+      {
+        "platform": "bluesky",
+        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n3k2zuhaqx24"
+      },
+      {
+        "platform": "bluesky",
+        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n37s5cb2e62b"
+      }
+    ]
+  },
+  {
+    "id": "c39c17805aa62385",
+    "identityId": "scott-hanselman",
+    "author": "Scott Hanselman",
+    "handle": "scott.hanselman.com",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-02T09:26:38.924000+00:00",
+    "excerpt": "I loved the little Microsoft 365 Companion Apps, and I particularly use the little Calendar one all the time. Pin to your taskbar, one click, join Zoom or Teams meetings. I'm sad that they are being retired in a month.",
+    "postUrl": "https://bsky.app/profile/scott.hanselman.com/post/3n3ogyreo7k2f",
+    "externalUrl": "https://github.com/shanselman/opencalendarcompanion",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
     "id": "21c0dbd2dd75287c",
     "identityId": "mark-downie",
     "author": "Mark Downie",
@@ -31,34 +77,6 @@
     ]
   },
   {
-    "id": "f14222f28e18a209",
-    "identityId": "avalonia",
-    "author": "Avalonia UI",
-    "handle": "Avalonia UI",
-    "platform": "mastodon",
-    "publishedAt": "2026-12-01T14:52:13+00:00",
-    "excerpt": "Meet our next conference speaker Tim Miller, formerly of Xamarin and Microsoft and now leading our graphics story, speaking on “Skia later: our future of rendering” at Avalonia Conf 2026. Free and online, Wednesday 9 December. Sign up at https:// avaloniaui.net/conf",
-    "postUrl": "https://dotnet.social/@avaloniaui/117711616993841761",
-    "externalUrl": "https://avaloniaui.net/conf",
-    "topics": [
-      ".NET"
-    ],
-    "alsoOn": [
-      {
-        "platform": "bluesky",
-        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n3mipwmxz22u"
-      },
-      {
-        "platform": "bluesky",
-        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n3k2zuhaqx24"
-      },
-      {
-        "platform": "bluesky",
-        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n37s5cb2e62b"
-      }
-    ]
-  },
-  {
     "id": "e626ceb462c00ae3",
     "identityId": "shawn-wildermuth",
     "author": "Shawn Wildermuth",
@@ -76,22 +94,6 @@
         "platform": "mastodon",
         "postUrl": "https://fosstodon.org/@shawnwildermuth/117689352985278088"
       }
-    ]
-  },
-  {
-    "id": "a28d9804ec1f06ba",
-    "identityId": "mark-downie",
-    "author": "Mark Downie",
-    "handle": "Mark Downie",
-    "platform": "mastodon",
-    "publishedAt": "2026-11-26T02:12:41+00:00",
-    "excerpt": "Thomas Nagel on AI consciousness \"...the disposition of some philosophers to take seriously the question whether these things are conscious or might soon become conscious is just ridiculous.\" https://www. poppastring.com/blog/thomas-na gel-on-ai-consciousness",
-    "postUrl": "https://dotnet.social/@poppastring/117680318808120746",
-    "externalUrl": "https://www.poppastring.com/blog/thomas-nagel-on-ai-consciousness",
-    "topics": [
-      "Visual Studio",
-      ".NET",
-      "AI"
     ]
   }
 ]

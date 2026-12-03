@@ -1,5 +1,62 @@
 [
   {
+    "id": "488a8ba9bcd8b584",
+    "identityId": "reddit:HealthSome3236",
+    "author": "HealthSome3236",
+    "handle": "HealthSome3236",
+    "platform": "reddit",
+    "publishedAt": "2026-12-02T23:15:42+00:00",
+    "excerpt": "I built dotvm – one command to install .NET SDKs on Windows, macOS and Linux",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ybdwpg/i_built_dotvm_one_command_to_install_net_sdks_on/",
+    "externalUrl": "https://github.com/thanoskapsalis/dotvm/releases/latest/download/install.ps1",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "14e5250de96160e1",
+    "identityId": "reddit:macAndPeach",
+    "author": "macAndPeach",
+    "handle": "macAndPeach",
+    "platform": "reddit",
+    "publishedAt": "2026-12-02T15:55:21+00:00",
+    "excerpt": "Loading SSM or Key Vault secrets into IConfiguration: how do you handle local dev?",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yb27s3/loading_ssm_or_key_vault_secrets_into/",
+    "externalUrl": "https://envilder.com/docs/guides/dotnet-parameter-store",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "e8dbd64b2373c847",
+    "identityId": "reddit:xanthium_in",
+    "author": "xanthium_in",
+    "handle": "xanthium_in",
+    "platform": "reddit",
+    "publishedAt": "2026-12-02T14:56:18+00:00",
+    "excerpt": "The Absolute Beginner's Guide to Integrating SQLite Database With .NET WinForms GUI using C# (Csharp)",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yb0ojs/the_absolute_beginners_guide_to_integrating/",
+    "externalUrl": "https://www.youtube.com/watch?v=LUslHhvLGWA",
+    "topics": [
+      ".NET",
+      "Data"
+    ]
+  },
+  {
+    "id": "f49fa40e9ea05d49",
+    "identityId": "reddit:kasuken82",
+    "author": "kasuken82",
+    "handle": "kasuken82",
+    "platform": "reddit",
+    "publishedAt": "2026-12-02T12:05:02+00:00",
+    "excerpt": "DotnetConf 2026 Recap",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yawwd4/dotnetconf_2026_recap/",
+    "externalUrl": "https://www.emanuelebartolesi.com/events/dotnetconf2026",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
     "id": "5f23b45b31d0dfe0",
     "identityId": "reddit:ChiranjeetARD",
     "author": "ChiranjeetARD",
@@ -254,63 +311,6 @@
     "externalUrl": "https://trydocify.com/playground",
     "topics": [
       ".NET"
-    ]
-  },
-  {
-    "id": "b527665ad8f997fb",
-    "identityId": "reddit:Internal_Assistance6",
-    "author": "Internal_Assistance6",
-    "handle": "Internal_Assistance6",
-    "platform": "reddit",
-    "publishedAt": "2026-11-25T21:28:29+00:00",
-    "excerpt": "I've been building a ComputeSharp-style library for Macs: C# compute shaders on Metal, no native dependencies",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y5jbkq/ive_been_building_a_computesharpstyle_library_for/",
-    "externalUrl": "https://shanto462.medium.com/the-gpu-was-where-c-stopped-so-i-built-sharpcompute-for-metal-a4bb6dd98650",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "df1580d5295a801b",
-    "identityId": "reddit:txjohnnypops79",
-    "author": "txjohnnypops79",
-    "handle": "txjohnnypops79",
-    "platform": "reddit",
-    "publishedAt": "2026-11-25T18:33:38+00:00",
-    "excerpt": "I've been building a WinForms-style visual designer for Blazor – here's what I have so far!",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y5ezx8/ive_been_building_a_winformsstyle_visual_designer/",
-    "externalUrl": "https://github.com/txjohnnypops79/BlazorStudio-Releases/releases/download/v1.0.1-preview/BlazorStudio-1.0.1-preview-x64.msi",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "2a2141a676351606",
-    "identityId": "reddit:VladislavPrimakov",
-    "author": "VladislavPrimakov",
-    "handle": "VladislavPrimakov",
-    "platform": "reddit",
-    "publishedAt": "2026-11-25T14:19:48+00:00",
-    "excerpt": "Benchmarking C# 15 [Union] Result, TryOut, and throw/catch (.NET 11 NativeAOT, with & without runtime-async) vs Rust",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y58i78/benchmarking_c_15_union_result_tryout_and/",
-    "externalUrl": "https://github.com/VladislavPrimakov/benchmarks",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "3a4daac4f4e895c3",
-    "identityId": "reddit:kralmoriaty",
-    "author": "kralmoriaty",
-    "handle": "kralmoriaty",
-    "platform": "reddit",
-    "publishedAt": "2026-11-25T11:57:25+00:00",
-    "excerpt": "I built a Roslyn analyzer for .NET that enforces architecture rules and flags allocations the compiler hides",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y55jvc/i_built_a_roslyn_analyzer_for_net_that_enforces/",
-    "externalUrl": "https://github.com/rungerheimdall/rungerheimdall/blob/main/docs/benchmarks.md",
-    "topics": [
-      ".NET",
-      "Architecture"
     ]
   }
 ]
