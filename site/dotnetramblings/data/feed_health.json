@@ -12,8 +12,8 @@
     "status": "healthy"
   },
   "ardalis": {
-    "checkedAt": "2026-12-02T00:44:51.399202+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-03T01:20:30.563208+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -30,8 +30,8 @@
     "status": "healthy"
   },
   "aws-ml-blog": {
-    "checkedAt": "2026-12-01T05:19:48.719553+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-03T01:20:18.593633+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -48,8 +48,8 @@
     "status": "healthy"
   },
   "azure-blog": {
-    "checkedAt": "2026-11-19T10:56:40.596039+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-03T01:20:36.103008+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -132,14 +132,14 @@
     "status": "healthy"
   },
   "dotnettips": {
-    "checkedAt": "2026-12-01T05:19:52.112187+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-03T01:20:27.859130+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
   "elmahio": {
-    "checkedAt": "2026-12-02T00:44:55.693681+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-03T01:20:27.999273+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -186,8 +186,8 @@
     "status": "healthy"
   },
   "irina-dominte": {
-    "checkedAt": "2026-12-01T05:19:40.991503+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-03T01:20:27.238615+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -198,8 +198,8 @@
     "status": "healthy"
   },
   "jeremydmiller": {
-    "checkedAt": "2026-12-01T05:19:56.133083+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-03T01:20:30.764580+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -360,8 +360,8 @@
     "status": "healthy"
   },
   "openai": {
-    "checkedAt": "2026-12-02T00:45:05.477736+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-03T01:20:25.096052+00:00",
+    "itemCount": 5,
     "message": "",
     "status": "healthy"
   },
