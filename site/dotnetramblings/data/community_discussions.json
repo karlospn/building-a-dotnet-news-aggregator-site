@@ -1,5 +1,77 @@
 [
   {
+    "id": "bde3a81f3990a858",
+    "identityId": "reddit:IndependentFew2451",
+    "author": "IndependentFew2451",
+    "handle": "IndependentFew2451",
+    "platform": "reddit",
+    "publishedAt": "2026-12-04T08:00:32+00:00",
+    "excerpt": "What I learned building a .NET 8 desktop app with Photino",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ycinmp/what_i_learned_building_a_net_8_desktop_app_with/",
+    "externalUrl": "https://dalby.md/briefs/dotnet-photino-desktop-app-coding-agents",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "8165cc96e949cc21",
+    "identityId": "reddit:Professional_Boat584",
+    "author": "Professional_Boat584",
+    "handle": "Professional_Boat584",
+    "platform": "reddit",
+    "publishedAt": "2026-12-04T03:01:30+00:00",
+    "excerpt": "Architecture pattern: Preventing AI agents from breaking row-level multi-tenancy in .NET 10 + Keycloak 26",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ycdalf/architecture_pattern_preventing_ai_agents_from/",
+    "externalUrl": "https://buy.polar.sh/polar_cl_BYJLvoiavTEMelJBuNAAvhoP2X0Gxn10U4Mz52B1Qvo",
+    "topics": [
+      ".NET",
+      "AI",
+      "Architecture"
+    ]
+  },
+  {
+    "id": "a276c8e1dfbdffa6",
+    "identityId": "reddit:JazzlikeWinter9899",
+    "author": "JazzlikeWinter9899",
+    "handle": "JazzlikeWinter9899",
+    "platform": "reddit",
+    "publishedAt": "2026-12-03T19:06:06+00:00",
+    "excerpt": "fibakit - C# Script (file-based apps) building blocks",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yc2g65/fibakit_c_script_filebased_apps_building_blocks/",
+    "externalUrl": "https://github.com/rgbav/fibakit",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "09a38f9a18ad0b13",
+    "identityId": "reddit:Think-nothing-210",
+    "author": "Think-nothing-210",
+    "handle": "Think-nothing-210",
+    "platform": "reddit",
+    "publishedAt": "2026-12-03T13:26:16+00:00",
+    "excerpt": "How many more years will it take until the .NET ecosystem gets a standard way to handle errors with Result ?",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ybu1f9/how_many_more_years_will_it_take_until_the_net/",
+    "externalUrl": "https://ericlippert.com/2008/09/10/vexing-exceptions",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "8eeca052e068bf68",
+    "identityId": "reddit:LuceCarter1",
+    "author": "LuceCarter1",
+    "handle": "LuceCarter1",
+    "platform": "reddit",
+    "publishedAt": "2026-12-03T09:54:13+00:00",
+    "excerpt": "Santa's Workshop - C# Edition",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ybq7ry/santas_workshop_c_edition/",
+    "externalUrl": "https://mdb.link/12days-of-mongodbmas-dotnet",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
     "id": "488a8ba9bcd8b584",
     "identityId": "reddit:HealthSome3236",
     "author": "HealthSome3236",
@@ -295,20 +367,6 @@
     "excerpt": "I've been building my own modular Discord bot framework in C# -- OpenBot",
     "postUrl": "https://www.reddit.com/r/dotnet/comments/1y758i4/ive_been_building_my_own_modular_discord_bot/",
     "externalUrl": "https://github.com/blocksaffinity/OpenBot",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "098bef67c58db122",
-    "identityId": "reddit:brahimbacani",
-    "author": "brahimbacani",
-    "handle": "brahimbacani",
-    "platform": "reddit",
-    "publishedAt": "2026-11-26T15:57:37+00:00",
-    "excerpt": "Built a 12ms JSON-to-PDF REST API on .NET 10 + QuestPDF (live playground, no signup)",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y64l04/built_a_12ms_jsontopdf_rest_api_on_net_10/",
-    "externalUrl": "https://trydocify.com/playground",
     "topics": [
       ".NET"
     ]

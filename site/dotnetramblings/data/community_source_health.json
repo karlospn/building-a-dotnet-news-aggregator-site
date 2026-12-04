@@ -31,8 +31,8 @@
     "identityId": "mark-downie",
     "platform": "bluesky",
     "status": "ok",
-    "candidates": 2,
-    "published": 1
+    "candidates": 3,
+    "published": 2
   },
   {
     "identityId": "mark-downie",
@@ -87,7 +87,7 @@
     "identityId": "khalid-abuhakmeh",
     "platform": "mastodon",
     "status": "ok",
-    "candidates": 3,
+    "candidates": 2,
     "published": 0
   },
   {
@@ -115,7 +115,7 @@
     "identityId": "reddit-dotnet",
     "platform": "reddit",
     "status": "ok",
-    "published": 21
+    "published": 25
   },
   {
     "identityId": "hacker-news",
