@@ -46,14 +46,14 @@
     "platform": "bluesky",
     "status": "ok",
     "candidates": 6,
-    "published": 1
+    "published": 0
   },
   {
     "identityId": "shawn-wildermuth",
     "platform": "mastodon",
     "status": "ok",
     "candidates": 19,
-    "published": 1
+    "published": 0
   },
   {
     "identityId": "tanner-gooding",
@@ -114,13 +114,14 @@
   {
     "identityId": "reddit-dotnet",
     "platform": "reddit",
-    "status": "ok",
+    "status": "error",
+    "error": "HTTP 422",
     "published": 25
   },
   {
     "identityId": "hacker-news",
     "platform": "hacker-news",
     "status": "ok",
-    "published": 1
+    "published": 2
   }
 ]

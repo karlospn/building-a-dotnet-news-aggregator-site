@@ -1,5 +1,19 @@
 [
   {
+    "id": "029e202820159b36",
+    "identityId": "hacker-news:flykespice",
+    "author": "flykespice",
+    "handle": "flykespice",
+    "platform": "hacker-news",
+    "publishedAt": "2026-12-04T18:57:46+00:00",
+    "excerpt": "Rust is being rewritten in C#",
+    "postUrl": "https://news.ycombinator.com/item?id=50765213",
+    "externalUrl": "https://rust.facepunch.com/news/skin-deep",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
     "id": "bde3a81f3990a858",
     "identityId": "reddit:IndependentFew2451",
     "author": "IndependentFew2451",

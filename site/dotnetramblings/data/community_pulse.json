@@ -1,33 +1,22 @@
 [
   {
-    "id": "5909f5f62a020d28",
-    "identityId": "mark-downie",
-    "author": "Mark Downie",
-    "handle": "poppastring.com",
-    "platform": "bluesky",
-    "publishedAt": "2026-12-04T02:48:38.290000+00:00",
-    "excerpt": "Quoting Matthew Prince \"Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet.\" simonwillison.net/2026/Dec/3/m...",
-    "postUrl": "https://bsky.app/profile/poppastring.com/post/3n3srovx6i224",
-    "externalUrl": "https://static.klipy.com/ii/8ce8357c78ea940b9c2015daf05ce1a5/c1/9f/uHzr4PYf.gif?hh=240&ww=320&mp4=oR3wKa2QCdTcw&webm=eVZ7IYkLDcaM",
-    "topics": [
-      "Visual Studio",
-      ".NET"
-    ]
-  },
-  {
-    "id": "eb0d94575a583d02",
+    "id": "ecba49a9af427bd9",
     "identityId": "avalonia",
     "author": "Avalonia UI",
     "handle": "Avalonia UI",
     "platform": "mastodon",
-    "publishedAt": "2026-12-03T14:02:06+00:00",
-    "excerpt": "Meet our conference speaker Marc-André Moreau, CTO at Devolutions and creator of FreeRDP, speaking on “How we built Jiffshot, a screen capture utility, and Rustolonia, its first-class Rust bindings for Avalonia” at Avalonia Conf 2026. Free & online, Wednesday 9 December. Sign at…",
-    "postUrl": "https://dotnet.social/@avaloniaui/117722744509993474",
+    "publishedAt": "2026-12-04T16:23:30+00:00",
+    "excerpt": "Meet our conference speaker Turi Cacciatore of QubeGraphix, speaking on \"QubeGraphix: form follows logic, a tool for designers and developers\" at Avalonia Conf 2026. Free and online, Wednesday 9 December. Sign up at https:// avaloniaui.net/conf",
+    "postUrl": "https://dotnet.social/@avaloniaui/117728962811484056",
     "externalUrl": "https://avaloniaui.net/conf",
     "topics": [
       ".NET"
     ],
     "alsoOn": [
+      {
+        "platform": "bluesky",
+        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n3u77t7t2b2b"
+      },
       {
         "platform": "bluesky",
         "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n3rgu4c5ts2m"
@@ -44,6 +33,21 @@
         "platform": "bluesky",
         "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n3k2zuhaqx24"
       }
+    ]
+  },
+  {
+    "id": "5909f5f62a020d28",
+    "identityId": "mark-downie",
+    "author": "Mark Downie",
+    "handle": "poppastring.com",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-04T02:48:38.290000+00:00",
+    "excerpt": "Quoting Matthew Prince \"Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet.\" simonwillison.net/2026/Dec/3/m...",
+    "postUrl": "https://bsky.app/profile/poppastring.com/post/3n3srovx6i224",
+    "externalUrl": "https://static.klipy.com/ii/8ce8357c78ea940b9c2015daf05ce1a5/c1/9f/uHzr4PYf.gif?hh=240&ww=320&mp4=oR3wKa2QCdTcw&webm=eVZ7IYkLDcaM",
+    "topics": [
+      "Visual Studio",
+      ".NET"
     ]
   },
   {
@@ -89,26 +93,6 @@
     "topics": [
       ".NET",
       "AI"
-    ]
-  },
-  {
-    "id": "e626ceb462c00ae3",
-    "identityId": "shawn-wildermuth",
-    "author": "Shawn Wildermuth",
-    "handle": "wildermuth.com",
-    "platform": "bluesky",
-    "publishedAt": "2026-11-27T16:30:12+00:00",
-    "excerpt": "(Posts I like) Things you can do with a browser in 2027 ☕️",
-    "postUrl": "https://bsky.app/profile/wildermuth.com/post/3n3cmdl7ikg22",
-    "externalUrl": "https://github.com/luruke/browser-2027",
-    "topics": [
-      ".NET"
-    ],
-    "alsoOn": [
-      {
-        "platform": "mastodon",
-        "postUrl": "https://fosstodon.org/@shawnwildermuth/117689352985278088"
-      }
     ]
   }
 ]
