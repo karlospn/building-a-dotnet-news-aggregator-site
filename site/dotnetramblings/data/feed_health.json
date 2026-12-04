@@ -30,8 +30,8 @@
     "status": "healthy"
   },
   "aws-ml-blog": {
-    "checkedAt": "2026-12-03T01:20:18.593633+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-04T22:15:24.432999+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -96,10 +96,10 @@
     "status": "healthy"
   },
   "dailydotnettips": {
-    "checkedAt": "2026-09-21T08:23:09.203476+00:00",
+    "checkedAt": "2026-12-04T22:15:27.176926+00:00",
     "itemCount": 0,
-    "message": "",
-    "status": "healthy"
+    "message": "<unknown>:69:50: undefined entity",
+    "status": "error"
   },
   "damienbod": {
     "checkedAt": "2026-12-04T03:44:20.622528+00:00",
@@ -114,8 +114,8 @@
     "status": "healthy"
   },
   "docker": {
-    "checkedAt": "2026-12-04T03:44:28.153987+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-04T22:15:24.828865+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -306,8 +306,8 @@
     "status": "healthy"
   },
   "milanjovanovic": {
-    "checkedAt": "2026-11-30T02:20:23.692451+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-04T22:15:18.104624+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
