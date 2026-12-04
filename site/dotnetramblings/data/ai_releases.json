@@ -1,5 +1,43 @@
 [
   {
+    "id": "modelcontextprotocol/csharp-sdk:468592856",
+    "product": "MCP C# SDK",
+    "version": "2.4.1",
+    "tagName": "v2.4.1",
+    "changeType": "sdk-release",
+    "publishedAt": "2026-12-04T02:13:17+00:00",
+    "title": "MCP C# SDK 2.4.1",
+    "summary": "Release v2.4.1 fixes three serialization bugs in ModelContextProtocol.Core. Tool results and client responses containing annotated content blocks failed to serialize or deserialize. Schema-required null properties were omitted from structured content. Image and audio data in…",
+    "breaking": false,
+    "technologies": [
+      ".NET",
+      "MCP",
+      "SDKs"
+    ],
+    "sourceUrl": "https://github.com/modelcontextprotocol/csharp-sdk/releases/tag/v2.4.1",
+    "repository": "modelcontextprotocol/csharp-sdk",
+    "official": true
+  },
+  {
+    "id": "anthropics/anthropic-sdk-csharp:468174890",
+    "product": "Anthropic C# SDK",
+    "version": "13.17.0",
+    "tagName": "Anthropic-v13.17.0",
+    "changeType": "sdk-release",
+    "publishedAt": "2026-12-03T18:32:04+00:00",
+    "title": "Anthropic C# SDK 13.17.0",
+    "summary": "api: add the beta analytics list of projects in the new projects experience api: add the organizationurlfetchdisabled error code client: don't blame the connection when an upload stream can't be read client: name the host and the cause in connection error messages client:…",
+    "breaking": false,
+    "technologies": [
+      ".NET",
+      "Anthropic",
+      "SDKs"
+    ],
+    "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v13.17.0",
+    "repository": "anthropics/anthropic-sdk-csharp",
+    "official": true
+  },
+  {
     "id": "anthropics/anthropic-sdk-csharp:465076305",
     "product": "Anthropic C# SDK",
     "version": "13.16.0",
@@ -809,25 +847,6 @@
       "SDKs"
     ],
     "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v12.57.0",
-    "repository": "anthropics/anthropic-sdk-csharp",
-    "official": true
-  },
-  {
-    "id": "anthropics/anthropic-sdk-csharp:412983489",
-    "product": "Anthropic C# SDK",
-    "version": "12.56.0",
-    "tagName": "Anthropic-v12.56.0",
-    "changeType": "sdk-release",
-    "publishedAt": "2026-10-14T17:14:58+00:00",
-    "title": "Anthropic C# SDK 12.56.0",
-    "summary": "api: add executionidentity to Managed Agents agents api: add organizationtypenotsupported error to spend limit lists api: add telemetry destination test endpoint api: add telemetry destinations to the Admin API client: add native support for OpenTelemetry tracing To get the SDK's…",
-    "breaking": false,
-    "technologies": [
-      ".NET",
-      "Anthropic",
-      "SDKs"
-    ],
-    "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v12.56.0",
     "repository": "anthropics/anthropic-sdk-csharp",
     "official": true
   },
@@ -2846,24 +2865,5 @@
     "sourceUrl": "https://github.com/awaescher/OllamaSharp/releases/tag/5.4.12",
     "repository": "awaescher/OllamaSharp",
     "official": false
-  },
-  {
-    "id": "microsoft/semantic-kernel:267157524",
-    "product": "Semantic Kernel for .NET",
-    "version": "1.68.0",
-    "tagName": "dotnet-1.68.0",
-    "changeType": "sdk-release",
-    "publishedAt": "2025-12-03T16:45:39+00:00",
-    "title": "Semantic Kernel for .NET 1.68.0",
-    "summary": "9ee675aa66e899ca936d31328c06c1f7043527af .NET: Added solution filter file for release (#13402) 7c9c469d516fad1490d9f5e401b84e8791e0aa03 .Net: Fix #13262: GeminiRequest to handle single turn requests correctly (#13288) 7d84d6b1319f04bc983e1ab61de4f9e113d1340e Version 1.68.0…",
-    "breaking": false,
-    "technologies": [
-      ".NET",
-      "Agents",
-      "SDKs"
-    ],
-    "sourceUrl": "https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.68.0",
-    "repository": "microsoft/semantic-kernel",
-    "official": true
   }
 ]
