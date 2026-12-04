@@ -48,8 +48,8 @@
     "status": "healthy"
   },
   "azure-blog": {
-    "checkedAt": "2026-12-03T01:20:36.103008+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-04T14:09:22.805252+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -264,8 +264,8 @@
     "status": "healthy"
   },
   "meziantou": {
-    "checkedAt": "2026-12-01T05:19:41.705813+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-04T14:09:10.066602+00:00",
+    "itemCount": 2,
     "message": "",
     "status": "healthy"
   },
@@ -360,8 +360,8 @@
     "status": "healthy"
   },
   "openai": {
-    "checkedAt": "2026-12-03T01:20:25.096052+00:00",
-    "itemCount": 5,
+    "checkedAt": "2026-12-04T14:09:25.063673+00:00",
+    "itemCount": 3,
     "message": "",
     "status": "healthy"
   },
