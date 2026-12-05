@@ -45,7 +45,7 @@
     "identityId": "shawn-wildermuth",
     "platform": "bluesky",
     "status": "ok",
-    "candidates": 6,
+    "candidates": 5,
     "published": 0
   },
   {
@@ -114,9 +114,8 @@
   {
     "identityId": "reddit-dotnet",
     "platform": "reddit",
-    "status": "error",
-    "error": "HTTP 422",
-    "published": 25
+    "status": "ok",
+    "published": 27
   },
   {
     "identityId": "hacker-news",

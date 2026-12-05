@@ -1,12 +1,68 @@
 [
   {
+    "id": "513c1b1479ddfaec",
+    "identityId": "reddit:SuggestionNo9323",
+    "author": "SuggestionNo9323",
+    "handle": "SuggestionNo9323",
+    "platform": "reddit",
+    "publishedAt": "2026-12-05T07:31:26+00:00",
+    "excerpt": "BlazorDX 0.7.0 Released",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ydbx3v/blazordx_070_released/",
+    "externalUrl": "https://blazordx.com/",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "289d3d0d2918a876",
+    "identityId": "reddit:Purple-Plantain-4734",
+    "author": "Purple-Plantain-4734",
+    "handle": "Purple-Plantain-4734",
+    "platform": "reddit",
+    "publishedAt": "2026-12-05T07:14:07+00:00",
+    "excerpt": "Lazy Sequence Generator: Bronskiy.Sequences",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ydbmf6/lazy_sequence_generator_bronskiysequences/",
+    "externalUrl": "https://www.nuget.org/packages/Bronskiy.Sequences",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "fc8cb596304f7b38",
+    "identityId": "reddit:zionsati",
+    "author": "zionsati",
+    "handle": "zionsati",
+    "platform": "reddit",
+    "publishedAt": "2026-12-04T23:58:09+00:00",
+    "excerpt": "Runtime async in WASM is now available via NetWasm v0.16 (1.5x faster than Desktop JIT)",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yd3acr/runtime_async_in_wasm_is_now_available_via/",
+    "externalUrl": "https://github.com/dotnet/runtime/issues/137984",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "5ce24fc045cc1471",
+    "identityId": "reddit:JumpLegitimate8762",
+    "author": "JumpLegitimate8762",
+    "handle": "JumpLegitimate8762",
+    "platform": "reddit",
+    "publishedAt": "2026-12-04T21:38:47+00:00",
+    "excerpt": "What actions have you made for Post-quantum cryptography (PQC) in your .NET app?",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yd06nj/what_actions_have_you_made_for_postquantum/",
+    "externalUrl": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
     "id": "029e202820159b36",
     "identityId": "hacker-news:flykespice",
     "author": "flykespice",
     "handle": "flykespice",
     "platform": "hacker-news",
     "publishedAt": "2026-12-04T18:57:46+00:00",
-    "excerpt": "Rust is being rewritten in C#",
+    "excerpt": "Rust (game) is being rewritten in C#",
     "postUrl": "https://news.ycombinator.com/item?id=50765213",
     "externalUrl": "https://rust.facepunch.com/news/skin-deep",
     "topics": [
@@ -355,34 +411,6 @@
     "topics": [
       ".NET",
       "AI"
-    ]
-  },
-  {
-    "id": "786db67da2bc7ed6",
-    "identityId": "reddit:Curious_Alex_2030",
-    "author": "Curious_Alex_2030",
-    "handle": "Curious_Alex_2030",
-    "platform": "reddit",
-    "publishedAt": "2026-11-28T07:57:38+00:00",
-    "excerpt": "🔥 If You Had to Build a Windows Forms App That Users Would Actually WANT to Explore, What Domain Would You Choose?",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y7gnnd/if_you_had_to_build_a_windows_forms_app_that/",
-    "externalUrl": "http://vb.net/",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "a7b67f87b0e2c86f",
-    "identityId": "reddit:blocksaffinity",
-    "author": "blocksaffinity",
-    "handle": "blocksaffinity",
-    "platform": "reddit",
-    "publishedAt": "2026-11-27T21:57:34+00:00",
-    "excerpt": "I've been building my own modular Discord bot framework in C# -- OpenBot",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y758i4/ive_been_building_my_own_modular_discord_bot/",
-    "externalUrl": "https://github.com/blocksaffinity/OpenBot",
-    "topics": [
-      ".NET"
     ]
   }
 ]
