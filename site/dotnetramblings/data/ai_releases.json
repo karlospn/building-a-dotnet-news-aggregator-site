@@ -1,5 +1,24 @@
 [
   {
+    "id": "microsoft/semantic-kernel:469670848",
+    "product": "Semantic Kernel for .NET",
+    "version": "1.83.0",
+    "tagName": "dotnet-1.83.0",
+    "changeType": "sdk-release",
+    "publishedAt": "2026-12-04T20:19:48+00:00",
+    "title": "Semantic Kernel for .NET 1.83.0",
+    "summary": ".Net: Improve OpenAPI uri validation by @westey-m in https://github.com/microsoft/semantic-kernel/pull/14761 .Net: Update package versions for next release by @rhurey in https://github.com/microsoft/semantic-kernel/pull/14783 .Net: Update Aspire packages to latest v13 versions by…",
+    "breaking": false,
+    "technologies": [
+      ".NET",
+      "Agents",
+      "SDKs"
+    ],
+    "sourceUrl": "https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.83.0",
+    "repository": "microsoft/semantic-kernel",
+    "official": true
+  },
+  {
     "id": "modelcontextprotocol/csharp-sdk:468592856",
     "product": "MCP C# SDK",
     "version": "2.4.1",
@@ -2846,24 +2865,5 @@
     "sourceUrl": "https://github.com/openai/openai-dotnet/releases/tag/OpenAI_2.8.0",
     "repository": "openai/openai-dotnet",
     "official": true
-  },
-  {
-    "id": "awaescher/OllamaSharp:267741075",
-    "product": "OllamaSharp",
-    "version": "5.4.12",
-    "tagName": "5.4.12",
-    "changeType": "sdk-release",
-    "publishedAt": "2025-12-05T12:15:33+00:00",
-    "title": "OllamaSharp 5.4.12",
-    "summary": "- Add support for Logprobs #345 → see Ollama blog Thanks @mili-tan",
-    "breaking": false,
-    "technologies": [
-      ".NET",
-      "Local Models",
-      "SDKs"
-    ],
-    "sourceUrl": "https://github.com/awaescher/OllamaSharp/releases/tag/5.4.12",
-    "repository": "awaescher/OllamaSharp",
-    "official": false
   }
 ]
