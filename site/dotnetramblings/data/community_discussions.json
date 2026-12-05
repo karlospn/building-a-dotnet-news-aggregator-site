@@ -1,28 +1,56 @@
 [
   {
-    "id": "513c1b1479ddfaec",
-    "identityId": "reddit:SuggestionNo9323",
-    "author": "SuggestionNo9323",
-    "handle": "SuggestionNo9323",
+    "id": "93b551aed1afe132",
+    "identityId": "reddit:fykup",
+    "author": "fykup",
+    "handle": "fykup",
     "platform": "reddit",
-    "publishedAt": "2026-12-05T07:31:26+00:00",
-    "excerpt": "BlazorDX 0.7.0 Released",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ydbx3v/blazordx_070_released/",
-    "externalUrl": "https://blazordx.com/",
+    "publishedAt": "2026-12-05T20:39:14+00:00",
+    "excerpt": "Anyone self-hosting ASP.NET Core apps on small Linux servers? How do you monitor them?",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ydrn5i/anyone_selfhosting_aspnet_core_apps_on_small/",
+    "externalUrl": "https://pvrlabs.xyz/statlite/demo.html?target=spring&range=24h&via=rdotnet",
     "topics": [
       ".NET"
     ]
   },
   {
-    "id": "289d3d0d2918a876",
-    "identityId": "reddit:Purple-Plantain-4734",
-    "author": "Purple-Plantain-4734",
-    "handle": "Purple-Plantain-4734",
+    "id": "ffda2bdc02c6aca2",
+    "identityId": "reddit:fuzhongkai",
+    "author": "fuzhongkai",
+    "handle": "fuzhongkai",
     "platform": "reddit",
-    "publishedAt": "2026-12-05T07:14:07+00:00",
-    "excerpt": "Lazy Sequence Generator: Bronskiy.Sequences",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ydbmf6/lazy_sequence_generator_bronskiysequences/",
-    "externalUrl": "https://www.nuget.org/packages/Bronskiy.Sequences",
+    "publishedAt": "2026-12-05T19:42:55+00:00",
+    "excerpt": "Serving Qwen4 from .NET: ~870 aggregate tok/s at 16 concurrent requests, plus 256K-context and quality benchmarks",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ydqci8/serving_qwen4_from_net_870_aggregate_toks_at_16/",
+    "externalUrl": "https://github.com/zhongkaifu/TensorSharp/blob/main/eng/validation/qwen4/README.md",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "1dc86bc16bb4a771",
+    "identityId": "reddit:Plus_Tumbleweed_3987",
+    "author": "Plus_Tumbleweed_3987",
+    "handle": "Plus_Tumbleweed_3987",
+    "platform": "reddit",
+    "publishedAt": "2026-12-05T16:55:37+00:00",
+    "excerpt": "Burn It After v1.0: one-time secret sharing on .NET 10 (Blazor WASM couldn't do the AES-GCM I needed)",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ydmfws/burn_it_after_v10_onetime_secret_sharing_on_net/",
+    "externalUrl": "https://www.burnitafter.com/",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "0a1cd83a7c0a77f1",
+    "identityId": "reddit:Mibuw",
+    "author": "Mibuw",
+    "handle": "Mibuw",
+    "platform": "reddit",
+    "publishedAt": "2026-12-05T16:02:23+00:00",
+    "excerpt": "miPDFlib – an Apache-2.0 PDF library for .NET: PAdES signatures without BouncyCastle, PDF/A, PDF to Markdown, pure managed code",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ydl7i0/mipdflib_an_apache20_pdf_library_for_net_pades/",
+    "externalUrl": "https://github.com/Mibuw/miPDFlib/blob/main/docs/COMPARISON.md",
     "topics": [
       ".NET"
     ]
@@ -381,36 +409,6 @@
     "externalUrl": "https://clingspace.com/",
     "topics": [
       ".NET"
-    ]
-  },
-  {
-    "id": "c23b0f7dc6ea0606",
-    "identityId": "reddit:Maleficent-Bed-8781",
-    "author": "Maleficent-Bed-8781",
-    "handle": "Maleficent-Bed-8781",
-    "platform": "reddit",
-    "publishedAt": "2026-11-28T18:10:14+00:00",
-    "excerpt": "How do you keep authorization consistent across REST, GraphQL and MCP in .NET?",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y7sgvt/how_do_you_keep_authorization_consistent_across/",
-    "externalUrl": "https://github.com/Foundgine/Foundgine",
-    "topics": [
-      ".NET",
-      "Security"
-    ]
-  },
-  {
-    "id": "e634e257742ed499",
-    "identityId": "reddit:EstateDifficult9613",
-    "author": "EstateDifficult9613",
-    "handle": "EstateDifficult9613",
-    "platform": "reddit",
-    "publishedAt": "2026-11-28T09:38:59+00:00",
-    "excerpt": "Built NGEOS — Next-Generation Open-Source NGO Platform with ASP.NET Core 10 & Gemini AI",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y7i8ph/built_ngeos_nextgeneration_opensource_ngo/",
-    "externalUrl": "https://github.com/syedmuhammadsaim/NGEOS",
-    "topics": [
-      ".NET",
-      "AI"
     ]
   }
 ]
