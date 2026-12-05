@@ -96,10 +96,10 @@
     "status": "healthy"
   },
   "dailydotnettips": {
-    "checkedAt": "2026-12-04T22:15:27.176926+00:00",
+    "checkedAt": "2026-12-05T05:18:23.391264+00:00",
     "itemCount": 0,
-    "message": "<unknown>:69:50: undefined entity",
-    "status": "error"
+    "message": "",
+    "status": "healthy"
   },
   "damienbod": {
     "checkedAt": "2026-12-04T03:44:20.622528+00:00",
@@ -264,8 +264,8 @@
     "status": "healthy"
   },
   "meziantou": {
-    "checkedAt": "2026-12-04T14:09:10.066602+00:00",
-    "itemCount": 2,
+    "checkedAt": "2026-12-05T05:18:14.970186+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -360,8 +360,8 @@
     "status": "healthy"
   },
   "openai": {
-    "checkedAt": "2026-12-04T14:09:25.063673+00:00",
-    "itemCount": 3,
+    "checkedAt": "2026-12-05T05:18:28.408845+00:00",
+    "itemCount": 2,
     "message": "",
     "status": "healthy"
   },
