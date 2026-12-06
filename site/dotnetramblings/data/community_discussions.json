@@ -1,5 +1,19 @@
 [
   {
+    "id": "1801637a1e82ec40",
+    "identityId": "hacker-news:nreece",
+    "author": "nreece",
+    "handle": "nreece",
+    "platform": "hacker-news",
+    "publishedAt": "2026-12-06T00:47:46+00:00",
+    "excerpt": "Rust vs. C#, Measured",
+    "postUrl": "https://news.ycombinator.com/item?id=50779686",
+    "externalUrl": "https://sitepaste.app/jason/creamer-fidgety-bleep.html",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
     "id": "93b551aed1afe132",
     "identityId": "reddit:fykup",
     "author": "fykup",
@@ -393,20 +407,6 @@
     "excerpt": "[Showcase] Benchmarks: JobMaster vs. TickerQ, Hangfire, and Quartz.NET (5 to 40 workers)",
     "postUrl": "https://www.reddit.com/r/dotnet/comments/1y8heli/showcase_benchmarks_jobmaster_vs_tickerq_hangfire/",
     "externalUrl": "https://docs.jobmaster.hugoj0s3.dev/docs/benchmarks/jobmaster-storage-comparison",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "cb076a38540af3e4",
-    "identityId": "reddit:Pickletickle_",
-    "author": "Pickletickle_",
-    "handle": "Pickletickle_",
-    "platform": "reddit",
-    "publishedAt": "2026-11-28T23:18:01+00:00",
-    "excerpt": "Building a local-first project organization utility with .NET 8, WPF and SQLite. Meet ClingSpace.",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y7zgdg/building_a_localfirst_project_organization/",
-    "externalUrl": "https://clingspace.com/",
     "topics": [
       ".NET"
     ]

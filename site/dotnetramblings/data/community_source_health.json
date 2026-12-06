@@ -114,13 +114,14 @@
   {
     "identityId": "reddit-dotnet",
     "platform": "reddit",
-    "status": "ok",
-    "published": 27
+    "status": "error",
+    "error": "HTTP 422",
+    "published": 26
   },
   {
     "identityId": "hacker-news",
     "platform": "hacker-news",
     "status": "ok",
-    "published": 2
+    "published": 3
   }
 ]
