@@ -30,8 +30,8 @@
     "status": "healthy"
   },
   "aws-ml-blog": {
-    "checkedAt": "2026-12-04T22:15:24.432999+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-06T04:55:36.175323+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -264,8 +264,8 @@
     "status": "healthy"
   },
   "meziantou": {
-    "checkedAt": "2026-12-05T05:18:14.970186+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-06T04:55:29.295691+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -360,8 +360,8 @@
     "status": "healthy"
   },
   "openai": {
-    "checkedAt": "2026-12-05T22:06:24.460396+00:00",
-    "itemCount": 2,
+    "checkedAt": "2026-12-06T04:55:44.040002+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
