@@ -1,5 +1,61 @@
 [
   {
+    "id": "6c38227ca5561c10",
+    "identityId": "reddit:geomining_jp",
+    "author": "geomining_jp",
+    "handle": "geomining_jp",
+    "platform": "reddit",
+    "publishedAt": "2026-12-06T20:20:54+00:00",
+    "excerpt": "Latiprimere - a cross-platform printing for .NET (Windows, Linux, macOS, no UI dependency)",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yejohm/latiprimere_a_crossplatform_printing_for_net/",
+    "externalUrl": "https://github.com/bananocraft-miner82/Latiprimere",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "3d40b44a1acc6bd5",
+    "identityId": "reddit:Homelanderr420",
+    "author": "Homelanderr420",
+    "handle": "Homelanderr420",
+    "platform": "reddit",
+    "publishedAt": "2026-12-06T16:05:39+00:00",
+    "excerpt": "I built a WPF app on .NET 8 that saves your Windows app list and browser profiles for a clean reinstall",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yedj8u/i_built_a_wpf_app_on_net_8_that_saves_your/",
+    "externalUrl": "https://github.com/IAM-GROOT1/ctrlz",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "91205d3b9ddcc05f",
+    "identityId": "reddit:mcnamaragio",
+    "author": "mcnamaragio",
+    "handle": "mcnamaragio",
+    "platform": "reddit",
+    "publishedAt": "2026-12-06T13:31:01+00:00",
+    "excerpt": "EF Core Query Plans in Rider: EFCore Visualizer 1.0",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yea5hb/ef_core_query_plans_in_rider_efcore_visualizer_10/",
+    "externalUrl": "https://www.giorgi.dev/entity-framework/efcore-visualizer-for-rider",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "d436bec1678f7059",
+    "identityId": "reddit:viewizard",
+    "author": "viewizard",
+    "handle": "viewizard",
+    "platform": "reddit",
+    "publishedAt": "2026-12-06T08:35:37+00:00",
+    "excerpt": "DNCDbg 1.4.0: open-source, cross-platform .NET debugger for the Debug Adapter Protocol",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ye59q3/dncdbg_140_opensource_crossplatform_net_debugger/",
+    "externalUrl": "https://github.com/viewizard/dncdbg",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
     "id": "1801637a1e82ec40",
     "identityId": "hacker-news:nreece",
     "author": "nreece",
@@ -9,6 +65,20 @@
     "excerpt": "Rust vs. C#, Measured",
     "postUrl": "https://news.ycombinator.com/item?id=50779686",
     "externalUrl": "https://sitepaste.app/jason/creamer-fidgety-bleep.html",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "bdf9a2c20fe2ad69",
+    "identityId": "reddit:SimonCropp1978",
+    "author": "SimonCropp1978",
+    "handle": "SimonCropp1978",
+    "platform": "reddit",
+    "publishedAt": "2026-12-05T23:33:37+00:00",
+    "excerpt": "Lode: a Windows Explorer alternative with a built-in Git client, installed as a dotnet tool",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ydvcrq/lode_a_windows_explorer_alternative_with_a/",
+    "externalUrl": "https://github.com/SimonCropp/Lode",
     "topics": [
       ".NET"
     ]
@@ -51,20 +121,6 @@
     "excerpt": "Burn It After v1.0: one-time secret sharing on .NET 10 (Blazor WASM couldn't do the AES-GCM I needed)",
     "postUrl": "https://www.reddit.com/r/dotnet/comments/1ydmfws/burn_it_after_v10_onetime_secret_sharing_on_net/",
     "externalUrl": "https://www.burnitafter.com/",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "0a1cd83a7c0a77f1",
-    "identityId": "reddit:Mibuw",
-    "author": "Mibuw",
-    "handle": "Mibuw",
-    "platform": "reddit",
-    "publishedAt": "2026-12-05T16:02:23+00:00",
-    "excerpt": "miPDFlib – an Apache-2.0 PDF library for .NET: PAdES signatures without BouncyCastle, PDF/A, PDF to Markdown, pure managed code",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ydl7i0/mipdflib_an_apache20_pdf_library_for_net_pades/",
-    "externalUrl": "https://github.com/Mibuw/miPDFlib/blob/main/docs/COMPARISON.md",
     "topics": [
       ".NET"
     ]
@@ -336,77 +392,6 @@
     "excerpt": "I built a NativeAOT C# YouTube Innertube library that shrinks API payloads by 99.7% (5 MB → 2 KB) — plus a WinUI 3 client with a 14 MB uncompressed binary powered by it",
     "postUrl": "https://www.reddit.com/r/dotnet/comments/1y92442/i_built_a_nativeaot_c_youtube_innertube_library/",
     "externalUrl": "https://github.com/boba1010/TubeSharp",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "9f8464a31c6c5685",
-    "identityId": "hacker-news:justnight",
-    "author": "justnight",
-    "handle": "justnight",
-    "platform": "hacker-news",
-    "publishedAt": "2026-11-29T18:38:18+00:00",
-    "excerpt": "Native Windows Dynamic Island, AppBar Taskbar, and Android Phone Deck in C#",
-    "postUrl": "https://news.ycombinator.com/item?id=50690720",
-    "externalUrl": "https://github.com/JustNightt/OpenPixel",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "927da96d663ef012",
-    "identityId": "reddit:martasp",
-    "author": "martasp",
-    "handle": "martasp",
-    "platform": "reddit",
-    "publishedAt": "2026-11-29T18:25:57+00:00",
-    "excerpt": "Can we have a fully native AOT .NET CLI for dotnet build too? · Issue #57388 · dotnet/sdk",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y8lm5j/can_we_have_a_fully_native_aot_net_cli_for_dotnet/",
-    "externalUrl": "https://github.com/dotnet/sdk/issues/57388",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "43936f30024c9f46",
-    "identityId": "reddit:richard_uga",
-    "author": "richard_uga",
-    "handle": "richard_uga",
-    "platform": "reddit",
-    "publishedAt": "2026-11-29T17:56:36+00:00",
-    "excerpt": "I built a free, open-source tool to simplify RESX translation workflows in .NET",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y8kw3r/i_built_a_free_opensource_tool_to_simplify_resx/",
-    "externalUrl": "https://github.com/RichardSteltronic/ResxBridge",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "c0ddef3ec0c3fbb5",
-    "identityId": "reddit:c-digs",
-    "author": "c-digs",
-    "handle": "c-digs",
-    "platform": "reddit",
-    "publishedAt": "2026-11-29T16:01:00+00:00",
-    "excerpt": "C# for the AI Age | TypeScript is Like C#",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y8i26s/c_for_the_ai_age_typescript_is_like_c/",
-    "externalUrl": "https://typescript-is-like-csharp.chrlschn.dev/pages/csharp-for-the-ai-age.html",
-    "topics": [
-      ".NET",
-      "AI"
-    ]
-  },
-  {
-    "id": "3d09dde26eb74153",
-    "identityId": "reddit:West_Ad6277",
-    "author": "West_Ad6277",
-    "handle": "West_Ad6277",
-    "platform": "reddit",
-    "publishedAt": "2026-11-29T15:32:37+00:00",
-    "excerpt": "[Showcase] Benchmarks: JobMaster vs. TickerQ, Hangfire, and Quartz.NET (5 to 40 workers)",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y8heli/showcase_benchmarks_jobmaster_vs_tickerq_hangfire/",
-    "externalUrl": "https://docs.jobmaster.hugoj0s3.dev/docs/benchmarks/jobmaster-storage-comparison",
     "topics": [
       ".NET"
     ]
