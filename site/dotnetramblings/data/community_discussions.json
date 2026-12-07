@@ -1,5 +1,33 @@
 [
   {
+    "id": "cfced2e19061776c",
+    "identityId": "reddit:XyraNelle",
+    "author": "XyraNelle",
+    "handle": "XyraNelle",
+    "platform": "reddit",
+    "publishedAt": "2026-12-07T00:20:28+00:00",
+    "excerpt": "TinyConfig: zero-dependency, compile-time validated config for .NET console and web apps",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yep1z9/tinyconfig_zerodependency_compiletime_validated/",
+    "externalUrl": "https://github.com/alexdnet/TinyConfig",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "a1003718a3e06e3a",
+    "identityId": "reddit:MarcTron17",
+    "author": "MarcTron17",
+    "handle": "MarcTron17",
+    "platform": "reddit",
+    "publishedAt": "2026-12-06T23:17:05+00:00",
+    "excerpt": "BeeAppie: a backend for MAUI and .NET apps (and much more)",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yeno7a/beeappie_a_backend_for_maui_and_net_apps_and_much/",
+    "externalUrl": "https://beeappie.com/",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
     "id": "6c38227ca5561c10",
     "identityId": "reddit:geomining_jp",
     "author": "geomining_jp",
@@ -37,20 +65,6 @@
     "excerpt": "EF Core Query Plans in Rider: EFCore Visualizer 1.0",
     "postUrl": "https://www.reddit.com/r/dotnet/comments/1yea5hb/ef_core_query_plans_in_rider_efcore_visualizer_10/",
     "externalUrl": "https://www.giorgi.dev/entity-framework/efcore-visualizer-for-rider",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "d436bec1678f7059",
-    "identityId": "reddit:viewizard",
-    "author": "viewizard",
-    "handle": "viewizard",
-    "platform": "reddit",
-    "publishedAt": "2026-12-06T08:35:37+00:00",
-    "excerpt": "DNCDbg 1.4.0: open-source, cross-platform .NET debugger for the Debug Adapter Protocol",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ye59q3/dncdbg_140_opensource_crossplatform_net_debugger/",
-    "externalUrl": "https://github.com/viewizard/dncdbg",
     "topics": [
       ".NET"
     ]
@@ -364,34 +378,6 @@
     "excerpt": "I built a free scanner that sizes a Classic ASP → ASP.NET Core migration in about a second",
     "postUrl": "https://www.reddit.com/r/dotnet/comments/1y96zop/i_built_a_free_scanner_that_sizes_a_classic_asp/",
     "externalUrl": "https://classicaspmigration.com/",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "0b93e6c25163882e",
-    "identityId": "reddit:themode7",
-    "author": "themode7",
-    "handle": "themode7",
-    "platform": "reddit",
-    "publishedAt": "2026-11-30T07:38:30+00:00",
-    "excerpt": "what do you think of polyglot using dotnet",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y9267s/what_do_you_think_of_polyglot_using_dotnet/",
-    "externalUrl": "https://learn.microsoft.com/en-us/azure/durable-task/common/what-is-durable-task",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "3c0122442e55e1ad",
-    "identityId": "reddit:Objective_Blood_8100",
-    "author": "Objective_Blood_8100",
-    "handle": "Objective_Blood_8100",
-    "platform": "reddit",
-    "publishedAt": "2026-11-30T07:34:41+00:00",
-    "excerpt": "I built a NativeAOT C# YouTube Innertube library that shrinks API payloads by 99.7% (5 MB → 2 KB) — plus a WinUI 3 client with a 14 MB uncompressed binary powered by it",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y92442/i_built_a_nativeaot_c_youtube_innertube_library/",
-    "externalUrl": "https://github.com/boba1010/TubeSharp",
     "topics": [
       ".NET"
     ]
