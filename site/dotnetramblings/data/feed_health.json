@@ -108,8 +108,8 @@
     "status": "healthy"
   },
   "devleader": {
-    "checkedAt": "2026-12-05T14:55:39.279475+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-07T05:17:41.691069+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -324,10 +324,10 @@
     "status": "healthy"
   },
   "mytechramblings": {
-    "checkedAt": "2026-09-21T08:23:11.975699+00:00",
+    "checkedAt": "2026-12-07T05:17:51.690100+00:00",
     "itemCount": 0,
-    "message": "",
-    "status": "healthy"
+    "message": "<unknown>:14:20: undefined entity",
+    "status": "error"
   },
   "ndc": {
     "checkedAt": "2026-11-26T17:42:46.925842+00:00",
@@ -360,8 +360,8 @@
     "status": "healthy"
   },
   "openai": {
-    "checkedAt": "2026-12-06T04:55:44.040002+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-07T05:17:55.917583+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
