@@ -1,5 +1,24 @@
 [
   {
+    "id": "anthropics/anthropic-sdk-csharp:472739764",
+    "product": "Anthropic C# SDK",
+    "version": "13.18.0",
+    "tagName": "Anthropic-v13.18.0",
+    "changeType": "sdk-release",
+    "publishedAt": "2026-12-07T18:37:39+00:00",
+    "title": "Anthropic C# SDK 13.18.0",
+    "summary": "api: add pluginid to organization skills analytics api: add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resource, plus…",
+    "breaking": false,
+    "technologies": [
+      ".NET",
+      "Anthropic",
+      "SDKs"
+    ],
+    "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v13.18.0",
+    "repository": "anthropics/anthropic-sdk-csharp",
+    "official": true
+  },
+  {
     "id": "microsoft/semantic-kernel:469670848",
     "product": "Semantic Kernel for .NET",
     "version": "1.83.0",
@@ -848,25 +867,6 @@
     ],
     "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.25.0",
     "repository": "microsoft/agent-framework",
-    "official": true
-  },
-  {
-    "id": "anthropics/anthropic-sdk-csharp:413077304",
-    "product": "Anthropic C# SDK",
-    "version": "12.57.0",
-    "tagName": "Anthropic-v12.57.0",
-    "changeType": "sdk-release",
-    "publishedAt": "2026-10-14T19:01:02+00:00",
-    "title": "Anthropic C# SDK 12.57.0",
-    "summary": "api: return a Console organization's usage-tier spend cap as a read-only spend limit",
-    "breaking": false,
-    "technologies": [
-      ".NET",
-      "Anthropic",
-      "SDKs"
-    ],
-    "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v12.57.0",
-    "repository": "anthropics/anthropic-sdk-csharp",
     "official": true
   },
   {
