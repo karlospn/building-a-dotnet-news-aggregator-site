@@ -54,8 +54,8 @@
     "status": "healthy"
   },
   "azure-cosmos-youtube": {
-    "checkedAt": "2026-11-25T17:57:31.043207+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-07T20:45:03.333819+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -120,8 +120,8 @@
     "status": "healthy"
   },
   "dotnet-youtube": {
-    "checkedAt": "2026-12-06T16:21:37.463318+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-07T20:45:05.626897+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -174,8 +174,8 @@
     "status": "healthy"
   },
   "infoq": {
-    "checkedAt": "2026-12-06T16:21:43.058586+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-07T20:45:10.347339+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -210,8 +210,8 @@
     "status": "healthy"
   },
   "jetbrains-tv": {
-    "checkedAt": "2026-12-06T16:21:34.509536+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-07T20:45:16.465543+00:00",
+    "itemCount": 2,
     "message": "",
     "status": "healthy"
   },
@@ -222,8 +222,8 @@
     "status": "healthy"
   },
   "john-savill": {
-    "checkedAt": "2026-12-06T16:21:40.636680+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-07T20:45:14.050528+00:00",
+    "itemCount": 2,
     "message": "",
     "status": "healthy"
   },
@@ -240,8 +240,8 @@
     "status": "healthy"
   },
   "langchain": {
-    "checkedAt": "2026-12-06T16:21:49.147810+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-07T20:45:08.080627+00:00",
+    "itemCount": 3,
     "message": "",
     "status": "healthy"
   },
@@ -282,8 +282,8 @@
     "status": "healthy"
   },
   "microsoft-azure": {
-    "checkedAt": "2026-12-06T16:21:47.066793+00:00",
-    "itemCount": 2,
+    "checkedAt": "2026-12-07T20:45:09.226706+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -312,8 +312,8 @@
     "status": "healthy"
   },
   "milanjovanovic-youtube": {
-    "checkedAt": "2026-12-04T15:56:21.596534+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-07T20:45:06.202548+00:00",
+    "itemCount": 2,
     "message": "",
     "status": "healthy"
   },
@@ -330,8 +330,8 @@
     "status": "healthy"
   },
   "ndc": {
-    "checkedAt": "2026-11-26T17:42:46.925842+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-07T20:45:17.622983+00:00",
+    "itemCount": 2,
     "message": "",
     "status": "healthy"
   },
