@@ -383,34 +383,5 @@
       ".NET",
       "AI"
     ]
-  },
-  {
-    "id": "3fa5002d5fd7bb68",
-    "identityId": "reddit:coderot_ai",
-    "author": "coderot_ai",
-    "handle": "coderot_ai",
-    "platform": "reddit",
-    "publishedAt": "2026-12-01T12:40:17+00:00",
-    "excerpt": "In the 50 most popular C# repos, Copilot's coding agent merged PRs in 9 in November, down from 18 in March. The Copilot CLI or Claude Code: 30, up from 15",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ya2ag2/in_the_50_most_popular_c_repos_copilots_coding/",
-    "externalUrl": "https://coderot.ai/blog/csharp-ai-november-2026",
-    "topics": [
-      ".NET",
-      "AI"
-    ]
-  },
-  {
-    "id": "a4a2bb9129cc232d",
-    "identityId": "reddit:Livid_Performer3619",
-    "author": "Livid_Performer3619",
-    "handle": "Livid_Performer3619",
-    "platform": "reddit",
-    "publishedAt": "2026-12-01T06:55:54+00:00",
-    "excerpt": "Shipping a .NET 10 WPF desktop app with zero NuGet packages: what it took",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y9wild/shipping_a_net_10_wpf_desktop_app_with_zero_nuget/",
-    "externalUrl": "https://github.com/Mahadi-Siraj/WinOrbit",
-    "topics": [
-      ".NET"
-    ]
   }
 ]

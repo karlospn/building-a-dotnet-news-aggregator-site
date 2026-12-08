@@ -1,5 +1,56 @@
 [
   {
+    "id": "4b3f97972f49b241",
+    "identityId": "avalonia",
+    "author": "Avalonia UI",
+    "handle": "Avalonia UI",
+    "platform": "mastodon",
+    "publishedAt": "2026-12-08T17:11:24+00:00",
+    "excerpt": "Tomorrow we open Avalonia Conf 2026 with a keynote from Mike James, CEO of Avalonia UI, on where Avalonia stands today and what comes next. Join us at 09:15 CET. Free and online, Wednesday 9 December. Sign up at https:// avaloniaui.net/conf",
+    "postUrl": "https://dotnet.social/@avaloniaui/117751800455384757",
+    "externalUrl": "https://avaloniaui.net/conf",
+    "topics": [
+      ".NET"
+    ],
+    "alsoOn": [
+      {
+        "platform": "bluesky",
+        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n46drajehy2g"
+      },
+      {
+        "platform": "bluesky",
+        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n45p3u5tww23"
+      },
+      {
+        "platform": "bluesky",
+        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n3u77t7t2b2b"
+      },
+      {
+        "platform": "bluesky",
+        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n3rgu4c5ts2m"
+      },
+      {
+        "platform": "bluesky",
+        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n3olt6afnz25"
+      }
+    ]
+  },
+  {
+    "id": "cc49b05eee88b499",
+    "identityId": "shawn-wildermuth",
+    "author": "Shawn Wildermuth",
+    "handle": "wildermuth.com",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-08T03:07:22.013000+00:00",
+    "excerpt": "Not a fan of AI at until I am: www.tiktok.com/t/ZPNv59JQF/",
+    "postUrl": "https://bsky.app/profile/wildermuth.com/post/3n44um3hbf22k",
+    "externalUrl": "https://www.tiktok.com/t/ZPNv59JQF",
+    "topics": [
+      ".NET",
+      "AI"
+    ]
+  },
+  {
     "id": "5d1e62cd4a139692",
     "identityId": "dotnet",
     "author": ".NET",
@@ -60,39 +111,6 @@
       {
         "platform": "mastodon",
         "postUrl": "https://fosstodon.org/@shawnwildermuth/117745976746498978"
-      }
-    ]
-  },
-  {
-    "id": "35fc71308cd3f6e8",
-    "identityId": "avalonia",
-    "author": "Avalonia UI",
-    "handle": "Avalonia UI",
-    "platform": "mastodon",
-    "publishedAt": "2026-12-07T11:08:34+00:00",
-    "excerpt": "Tik-tok, tik-tok! Avalonia Conf starts in 01 days 20 hours. Meet our conference speaker Adir Hudayfi, software engineer at Microsoft and creator of Fluent Search and Lumi, speaking on \"How I built Lumi: an Avalonia case study in getting UX right with coding agents\" at Avalonia…",
-    "postUrl": "https://dotnet.social/@avaloniaui/117744711396311487",
-    "externalUrl": "https://avaloniaui.net/conf",
-    "topics": [
-      ".NET",
-      "AI"
-    ],
-    "alsoOn": [
-      {
-        "platform": "bluesky",
-        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n3u77t7t2b2b"
-      },
-      {
-        "platform": "bluesky",
-        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n3rgu4c5ts2m"
-      },
-      {
-        "platform": "bluesky",
-        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n3olt6afnz25"
-      },
-      {
-        "platform": "bluesky",
-        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n3mipwmxz22u"
       }
     ]
   },
