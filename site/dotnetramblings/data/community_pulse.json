@@ -1,16 +1,81 @@
 [
   {
-    "id": "ecba49a9af427bd9",
+    "id": "5d1e62cd4a139692",
+    "identityId": "dotnet",
+    "author": ".NET",
+    "handle": "dot.net",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-07T23:11:37.497000+00:00",
+    "excerpt": "Explore how to add semantic search to Jellyfin using the .NET AI stack, enabling mood-based media discovery even in scanned PDFs. Dive into the plugin, AI services, and vector search tech powering this open-source solution. Read more: msft.it/63327xTPC3",
+    "postUrl": "https://bsky.app/profile/dot.net/post/3n44hgkbcrd2c",
+    "externalUrl": "https://msft.it/63327xTPC3",
+    "topics": [
+      ".NET",
+      "AI"
+    ]
+  },
+  {
+    "id": "ba6bd788b75ed7c7",
+    "identityId": "dotnet",
+    "author": ".NET",
+    "handle": "dot.net",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-07T22:31:01.550000+00:00",
+    "excerpt": "Join us for a deep dive into BlazorKit, an open-source project template for building real-world Blazor apps on .NET 11. Tune in tomorrow, Tuesday, December 8th at 10 am pacific for the next .NET Blazor Community Standup with Daniel Roth and Shaun Walker 🎬 msft.it/63328xrCJO",
+    "postUrl": "https://bsky.app/profile/dot.net/post/3n44f5xd4qj2g",
+    "externalUrl": "https://msft.it/63328xrCJO",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "12a8b3bd6eb6e296",
+    "identityId": "scott-hanselman",
+    "author": "Scott Hanselman",
+    "handle": "scott.hanselman.com",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-07T17:14:28.083000+00:00",
+    "excerpt": "My talk with @markrussinovich.bsky.social from Microsoft Ignite is on YouTube! We cover frontier models, private local inference, agentic coding, autonomous system limits, where it fails, and how devs stay in control. www.youtube.com/watch?v=xovJ...",
+    "postUrl": "https://bsky.app/profile/scott.hanselman.com/post/3n43thvj4ds2k",
+    "externalUrl": "https://www.youtube.com/watch?v=xovJYj-tGnQ",
+    "topics": [
+      ".NET",
+      "AI"
+    ]
+  },
+  {
+    "id": "e974e301ba230aff",
+    "identityId": "shawn-wildermuth",
+    "author": "Shawn Wildermuth",
+    "handle": "wildermuth.com",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-07T16:30:22+00:00",
+    "excerpt": "Stories I like: DEV Community => Search Results",
+    "postUrl": "https://bsky.app/profile/wildermuth.com/post/3n43qz2kp5q2k",
+    "externalUrl": "https://dev.to/search?utf8=%E2%9C%93&q=azure",
+    "topics": [
+      ".NET"
+    ],
+    "alsoOn": [
+      {
+        "platform": "mastodon",
+        "postUrl": "https://fosstodon.org/@shawnwildermuth/117745976746498978"
+      }
+    ]
+  },
+  {
+    "id": "35fc71308cd3f6e8",
     "identityId": "avalonia",
     "author": "Avalonia UI",
     "handle": "Avalonia UI",
     "platform": "mastodon",
-    "publishedAt": "2026-12-04T16:23:30+00:00",
-    "excerpt": "Meet our conference speaker Turi Cacciatore of QubeGraphix, speaking on \"QubeGraphix: form follows logic, a tool for designers and developers\" at Avalonia Conf 2026. Free and online, Wednesday 9 December. Sign up at https:// avaloniaui.net/conf",
-    "postUrl": "https://dotnet.social/@avaloniaui/117728962811484056",
+    "publishedAt": "2026-12-07T11:08:34+00:00",
+    "excerpt": "Tik-tok, tik-tok! Avalonia Conf starts in 01 days 20 hours. Meet our conference speaker Adir Hudayfi, software engineer at Microsoft and creator of Fluent Search and Lumi, speaking on \"How I built Lumi: an Avalonia case study in getting UX right with coding agents\" at Avalonia…",
+    "postUrl": "https://dotnet.social/@avaloniaui/117744711396311487",
     "externalUrl": "https://avaloniaui.net/conf",
     "topics": [
-      ".NET"
+      ".NET",
+      "AI"
     ],
     "alsoOn": [
       {
@@ -28,10 +93,6 @@
       {
         "platform": "bluesky",
         "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n3mipwmxz22u"
-      },
-      {
-        "platform": "bluesky",
-        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n3k2zuhaqx24"
       }
     ]
   },

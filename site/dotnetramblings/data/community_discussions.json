@@ -1,14 +1,73 @@
 [
   {
-    "id": "cfced2e19061776c",
-    "identityId": "reddit:XyraNelle",
-    "author": "XyraNelle",
-    "handle": "XyraNelle",
+    "id": "e00048048362b537",
+    "identityId": "reddit:golden_radiance",
+    "author": "golden_radiance",
+    "handle": "golden_radiance",
     "platform": "reddit",
-    "publishedAt": "2026-12-07T00:20:28+00:00",
-    "excerpt": "TinyConfig: zero-dependency, compile-time validated config for .NET console and web apps",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yep1z9/tinyconfig_zerodependency_compiletime_validated/",
-    "externalUrl": "https://github.com/alexdnet/TinyConfig",
+    "publishedAt": "2026-12-07T20:09:13+00:00",
+    "excerpt": "Osfx: a thin layer over .NET 11 and Aspire that I made for my coding agent. Feedback welcome",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yfd9i0/osfx_a_thin_layer_over_net_11_and_aspire_that_i/",
+    "externalUrl": "https://github.com/iosama/osfx-cli",
+    "topics": [
+      ".NET",
+      "AI"
+    ]
+  },
+  {
+    "id": "a3b482e68e262b84",
+    "identityId": "reddit:ManIsTheMeasure1",
+    "author": "ManIsTheMeasure1",
+    "handle": "ManIsTheMeasure1",
+    "platform": "reddit",
+    "publishedAt": "2026-12-07T17:37:31+00:00",
+    "excerpt": "I built a drop-in ChatGPT-style AI component for .NET (WinForms and ASP.NET Core) and made it free for commercial use.",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yf9bkf/i_built_a_dropin_chatgptstyle_ai_component_for/",
+    "externalUrl": "https://githib.com/%5Bcprtech/PlatoAIAssistantDemonstration%5D(https://github.com/cprtech/PlatoAIAssistantDemonstration",
+    "topics": [
+      ".NET",
+      "AI"
+    ]
+  },
+  {
+    "id": "cb3a279c8883decd",
+    "identityId": "hacker-news:northlondoner",
+    "author": "northlondoner",
+    "handle": "northlondoner",
+    "platform": "hacker-news",
+    "publishedAt": "2026-12-07T16:44:04+00:00",
+    "excerpt": "C# NATS: C# AI and distributed computing",
+    "postUrl": "https://news.ycombinator.com/item?id=50797314",
+    "externalUrl": "https://github.com/nats-io/nats.net",
+    "topics": [
+      ".NET",
+      "AI"
+    ]
+  },
+  {
+    "id": "595dad989b55418e",
+    "identityId": "reddit:HaiZ3",
+    "author": "HaiZ3",
+    "handle": "HaiZ3",
+    "platform": "reddit",
+    "publishedAt": "2026-12-07T15:50:28+00:00",
+    "excerpt": "Best way to bulk insert 27k rows",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yf6ju3/best_way_to_bulk_insert_27k_rows/",
+    "externalUrl": "http://asp.net/",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "4dc1055f138dc33e",
+    "identityId": "reddit:sdrapkin",
+    "author": "sdrapkin",
+    "handle": "sdrapkin",
+    "platform": "reddit",
+    "publishedAt": "2026-12-07T15:45:14+00:00",
+    "excerpt": "Slug – a small .NET library for compact, human-friendly identifiers",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yf6fa5/slug_a_small_net_library_for_compact/",
+    "externalUrl": "https://github.com/sdrapkin/SecurityDriven.Slug",
     "topics": [
       ".NET"
     ]
@@ -311,20 +370,6 @@
     ]
   },
   {
-    "id": "5f23b45b31d0dfe0",
-    "identityId": "reddit:ChiranjeetARD",
-    "author": "ChiranjeetARD",
-    "handle": "ChiranjeetARD",
-    "platform": "reddit",
-    "publishedAt": "2026-12-01T20:37:45+00:00",
-    "excerpt": "Web Forms → MVC migration on a salary-packaging portal: what actually broke",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yaefxc/web_forms_mvc_migration_on_a_salarypackaging/",
-    "externalUrl": "http://asp.net/",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
     "id": "63979dff28a53052",
     "identityId": "reddit:next_oss",
     "author": "next_oss",
@@ -364,20 +409,6 @@
     "excerpt": "Shipping a .NET 10 WPF desktop app with zero NuGet packages: what it took",
     "postUrl": "https://www.reddit.com/r/dotnet/comments/1y9wild/shipping_a_net_10_wpf_desktop_app_with_zero_nuget/",
     "externalUrl": "https://github.com/Mahadi-Siraj/WinOrbit",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "bb661f18caf32bfe",
-    "identityId": "reddit:RollinSummers",
-    "author": "RollinSummers",
-    "handle": "RollinSummers",
-    "platform": "reddit",
-    "publishedAt": "2026-11-30T12:31:52+00:00",
-    "excerpt": "I built a free scanner that sizes a Classic ASP → ASP.NET Core migration in about a second",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1y96zop/i_built_a_free_scanner_that_sizes_a_classic_asp/",
-    "externalUrl": "https://classicaspmigration.com/",
     "topics": [
       ".NET"
     ]
