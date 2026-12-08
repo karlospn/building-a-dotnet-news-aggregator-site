@@ -1,5 +1,24 @@
 [
   {
+    "id": "microsoft/agent-framework:473781145",
+    "product": "Microsoft Agent Framework for .NET",
+    "version": "1.29.0",
+    "tagName": "dotnet-1.29.0",
+    "changeType": "sdk-release",
+    "publishedAt": "2026-12-08T13:31:11+00:00",
+    "title": "Microsoft Agent Framework for .NET 1.29.0",
+    "summary": "Microsoft.Agents.AI: Opt in to saving the user message and partial assistant reply when streaming is cancelled. Set PersistPartialMessagesOnCancellation for the agent or override it for one run (#9790 by @marcominerva). Microsoft.Agents.AI.Workflows: Workflow agents expose the…",
+    "breaking": false,
+    "technologies": [
+      ".NET",
+      "Agents",
+      "SDKs"
+    ],
+    "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.29.0",
+    "repository": "microsoft/agent-framework",
+    "official": true
+  },
+  {
     "id": "anthropics/anthropic-sdk-csharp:472739764",
     "product": "Anthropic C# SDK",
     "version": "13.18.0",
@@ -1978,25 +1997,6 @@
       "SDKs"
     ],
     "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.7.0",
-    "repository": "microsoft/agent-framework",
-    "official": true
-  },
-  {
-    "id": "microsoft/agent-framework:332873292",
-    "product": "Microsoft Agent Framework for .NET",
-    "version": "1.6.2",
-    "tagName": "dotnet-1.6.2",
-    "changeType": "sdk-release",
-    "publishedAt": "2026-06-02T02:56:50+00:00",
-    "title": "Microsoft Agent Framework for .NET 1.6.2",
-    "summary": ".NET: Add Executor RouteBuilder Unit Tests by @Copilot in https://github.com/microsoft/agent-framework/pull/5824 .NET: Harness console refactoring by @westey-m in https://github.com/microsoft/agent-framework/pull/5811 .NET: Add sample for invoking Foundry Toolbox tools from…",
-    "breaking": false,
-    "technologies": [
-      ".NET",
-      "Agents",
-      "SDKs"
-    ],
-    "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.6.2",
     "repository": "microsoft/agent-framework",
     "official": true
   },
