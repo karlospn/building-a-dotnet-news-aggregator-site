@@ -1,5 +1,42 @@
 [
   {
+    "id": "anthropics/anthropic-sdk-csharp:475664897",
+    "product": "Anthropic C# SDK",
+    "version": "13.19.0",
+    "tagName": "Anthropic-v13.19.0",
+    "changeType": "sdk-release",
+    "publishedAt": "2026-12-09T18:50:09+00:00",
+    "title": "Anthropic C# SDK 13.19.0",
+    "summary": "api: add async tools and Managed Agents custom tool policies Adds status on tool results, the wait20261101 tool and capabilities.asynctools. Managed Agents gains asynctools on sessions and deployments, and permissionpolicy on custom tools. api: add Claude Tag Bundle repositories…",
+    "breaking": false,
+    "technologies": [
+      ".NET",
+      "Anthropic",
+      "SDKs"
+    ],
+    "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v13.19.0",
+    "repository": "anthropics/anthropic-sdk-csharp",
+    "official": true
+  },
+  {
+    "id": "dotnet/extensions:474572762",
+    "product": "Microsoft.Extensions.AI",
+    "version": "11.1.0",
+    "tagName": "v11.1.0",
+    "changeType": "sdk-release",
+    "publishedAt": "2026-12-09T01:59:52+00:00",
+    "title": "Microsoft.Extensions.AI 11.1.0",
+    "summary": "Version 11.1.0 brings Microsoft.Extensions.AI additions for structured decisions: new experimental Decisions APIs spanning provider-neutral abstractions, typed decisions, client middleware with dependency injection support, and an OpenAI adapter. Microsoft.Extensions.Telemetry…",
+    "breaking": false,
+    "technologies": [
+      ".NET",
+      "SDKs"
+    ],
+    "sourceUrl": "https://github.com/dotnet/extensions/releases/tag/v11.1.0",
+    "repository": "dotnet/extensions",
+    "official": true
+  },
+  {
     "id": "microsoft/agent-framework:473781145",
     "product": "Microsoft Agent Framework for .NET",
     "version": "1.29.0",
@@ -831,25 +868,6 @@
     "sourceUrl": "https://github.com/SciSharp/LLamaSharp/releases/tag/v0.30.0",
     "repository": "SciSharp/LLamaSharp",
     "official": false
-  },
-  {
-    "id": "anthropics/anthropic-sdk-csharp:414204736",
-    "product": "Anthropic C# SDK",
-    "version": "12.58.0",
-    "tagName": "Anthropic-v12.58.0",
-    "changeType": "sdk-release",
-    "publishedAt": "2026-10-15T19:43:11+00:00",
-    "title": "Anthropic C# SDK 12.58.0",
-    "summary": "api: add betweentools to thinking types in model capabilities api: add the speed parameter and usage.speed to Messages docs: describe headers on Managed Agents and telemetry endpoints api: note that some models need a beta header to use speed",
-    "breaking": false,
-    "technologies": [
-      ".NET",
-      "Anthropic",
-      "SDKs"
-    ],
-    "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v12.58.0",
-    "repository": "anthropics/anthropic-sdk-csharp",
-    "official": true
   },
   {
     "id": "dotnet/extensions:413399311",
