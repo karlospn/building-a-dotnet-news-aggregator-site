@@ -1,5 +1,35 @@
 [
   {
+    "id": "fd8e5c9b249a8879",
+    "identityId": "hacker-news:Mossy9",
+    "author": "Mossy9",
+    "handle": "Mossy9",
+    "platform": "hacker-news",
+    "publishedAt": "2026-12-09T08:06:33+00:00",
+    "excerpt": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
+    "postUrl": "https://news.ycombinator.com/item?id=50819917",
+    "externalUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+    "topics": [
+      ".NET",
+      "Security"
+    ]
+  },
+  {
+    "id": "c971fdeb1c95c30f",
+    "identityId": "hacker-news:praseodym",
+    "author": "praseodym",
+    "handle": "praseodym",
+    "platform": "hacker-news",
+    "publishedAt": "2026-12-08T20:40:56+00:00",
+    "excerpt": "NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET",
+    "postUrl": "https://news.ycombinator.com/item?id=50814270",
+    "externalUrl": "https://www.slcyber.io/research/nemesiis",
+    "topics": [
+      ".NET",
+      "Security"
+    ]
+  },
+  {
     "id": "e00048048362b537",
     "identityId": "reddit:golden_radiance",
     "author": "golden_radiance",
@@ -367,21 +397,6 @@
     "externalUrl": "https://www.emanuelebartolesi.com/events/dotnetconf2026",
     "topics": [
       ".NET"
-    ]
-  },
-  {
-    "id": "63979dff28a53052",
-    "identityId": "reddit:next_oss",
-    "author": "next_oss",
-    "handle": "next_oss",
-    "platform": "reddit",
-    "publishedAt": "2026-12-01T20:00:42+00:00",
-    "excerpt": "Codai: an open source coding agent for your terminal in .NET",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yadgvn/codai_an_open_source_coding_agent_for_your/",
-    "externalUrl": "https://github.com/meysamhadeli/codai",
-    "topics": [
-      ".NET",
-      "AI"
     ]
   }
 ]
