@@ -28,6 +28,21 @@
     ]
   },
   {
+    "id": "7a1441f0b37fc670",
+    "identityId": "hacker-news:caminanteblanco",
+    "author": "caminanteblanco",
+    "handle": "caminanteblanco",
+    "platform": "hacker-news",
+    "publishedAt": "2026-12-09T17:54:35+00:00",
+    "excerpt": "NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and Asp.net",
+    "postUrl": "https://news.ycombinator.com/item?id=50825961",
+    "externalUrl": "https://www.slcyber.io/research/nemesiis-writeup",
+    "topics": [
+      ".NET",
+      "Security"
+    ]
+  },
+  {
     "id": "ced1d21f486ce0db",
     "identityId": "hacker-news:jermaustin1",
     "author": "jermaustin1",
@@ -341,48 +356,6 @@
       ".NET",
       "AI",
       "Architecture"
-    ]
-  },
-  {
-    "id": "a276c8e1dfbdffa6",
-    "identityId": "reddit:JazzlikeWinter9899",
-    "author": "JazzlikeWinter9899",
-    "handle": "JazzlikeWinter9899",
-    "platform": "reddit",
-    "publishedAt": "2026-12-03T19:06:06+00:00",
-    "excerpt": "fibakit - C# Script (file-based apps) building blocks",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yc2g65/fibakit_c_script_filebased_apps_building_blocks/",
-    "externalUrl": "https://github.com/rgbav/fibakit",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "09a38f9a18ad0b13",
-    "identityId": "reddit:Think-nothing-210",
-    "author": "Think-nothing-210",
-    "handle": "Think-nothing-210",
-    "platform": "reddit",
-    "publishedAt": "2026-12-03T13:26:16+00:00",
-    "excerpt": "How many more years will it take until the .NET ecosystem gets a standard way to handle errors with Result ?",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ybu1f9/how_many_more_years_will_it_take_until_the_net/",
-    "externalUrl": "https://ericlippert.com/2008/09/10/vexing-exceptions",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "8eeca052e068bf68",
-    "identityId": "reddit:LuceCarter1",
-    "author": "LuceCarter1",
-    "handle": "LuceCarter1",
-    "platform": "reddit",
-    "publishedAt": "2026-12-03T09:54:13+00:00",
-    "excerpt": "Santa's Workshop - C# Edition",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ybq7ry/santas_workshop_c_edition/",
-    "externalUrl": "https://mdb.link/12days-of-mongodbmas-dotnet",
-    "topics": [
-      ".NET"
     ]
   }
 ]
