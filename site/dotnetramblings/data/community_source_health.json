@@ -39,14 +39,14 @@
     "platform": "mastodon",
     "status": "ok",
     "candidates": 18,
-    "published": 0
+    "published": 1
   },
   {
     "identityId": "shawn-wildermuth",
     "platform": "bluesky",
     "status": "ok",
-    "candidates": 5,
-    "published": 2
+    "candidates": 6,
+    "published": 3
   },
   {
     "identityId": "shawn-wildermuth",
@@ -116,12 +116,12 @@
     "platform": "reddit",
     "status": "error",
     "error": "HTTP 422",
-    "published": 23
+    "published": 19
   },
   {
     "identityId": "hacker-news",
     "platform": "hacker-news",
     "status": "ok",
-    "published": 5
+    "published": 8
   }
 ]

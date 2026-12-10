@@ -1,5 +1,35 @@
 [
   {
+    "id": "ec9a7bc58c5f2507",
+    "identityId": "mark-downie",
+    "author": "Mark Downie",
+    "handle": "Mark Downie",
+    "platform": "mastodon",
+    "publishedAt": "2026-12-09T15:29:27+00:00",
+    "excerpt": "Microsoft's proposal for independent evaluation before the most capable models are released interests me. It would make the safety bar something the labs share, rather than a bet each one has to make against its competitors # ai https://www. poppastring.com/blog/we-have-t…",
+    "postUrl": "https://dotnet.social/@poppastring/117757061879872763",
+    "externalUrl": "https://www.poppastring.com/blog/we-have-the-wolf-by-the-ear",
+    "topics": [
+      "Visual Studio",
+      ".NET",
+      "AI"
+    ]
+  },
+  {
+    "id": "78f7c2bc80d23ab7",
+    "identityId": "shawn-wildermuth",
+    "author": "Shawn Wildermuth",
+    "handle": "wildermuth.com",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-09T14:59:16.526000+00:00",
+    "excerpt": "Vibe coded a script to help me clean up my music library. It finds duplicates files and folders, cleans up extra files, and can add beats-per-minute to your library: gist.github.com/shawnwilderm...",
+    "postUrl": "https://bsky.app/profile/wildermuth.com/post/3n4amtynjxk2h",
+    "externalUrl": "https://gist.github.com/shawnwildermuth/9fdb77ca6af3a5e9340ca4b955e44e93",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
     "id": "a362dabc8ed9bbaf",
     "identityId": "tanner-gooding",
     "author": "Tanner Gooding",

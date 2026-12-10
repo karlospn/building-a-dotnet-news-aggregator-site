@@ -1,14 +1,57 @@
 [
   {
-    "id": "fd8e5c9b249a8879",
-    "identityId": "hacker-news:Mossy9",
-    "author": "Mossy9",
-    "handle": "Mossy9",
+    "id": "db8ca980fbb59aca",
+    "identityId": "hacker-news:subaelyo",
+    "author": "subaelyo",
+    "handle": "subaelyo",
     "platform": "hacker-news",
-    "publishedAt": "2026-12-09T08:06:33+00:00",
-    "excerpt": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
-    "postUrl": "https://news.ycombinator.com/item?id=50819917",
+    "publishedAt": "2026-12-10T02:20:38+00:00",
+    "excerpt": "NemesIIS (CVE-2026-142748): Active exploitation targeting ASP.NET machine keys",
+    "postUrl": "https://news.ycombinator.com/item?id=50832554",
+    "externalUrl": "https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "225084bc3b4c21db",
+    "identityId": "hacker-news:testemailfordg2",
+    "author": "testemailfordg2",
+    "handle": "testemailfordg2",
+    "platform": "hacker-news",
+    "publishedAt": "2026-12-09T21:03:04+00:00",
+    "excerpt": ".NET Framework flaw lets unauthenticated attackers run code",
+    "postUrl": "https://news.ycombinator.com/item?id=50828804",
+    "externalUrl": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "ced1d21f486ce0db",
+    "identityId": "hacker-news:jermaustin1",
+    "author": "jermaustin1",
+    "handle": "jermaustin1",
+    "platform": "hacker-news",
+    "publishedAt": "2026-12-09T17:00:46+00:00",
+    "excerpt": "CVE-2026-142748 – .NET Framework Remote Code Execution Vulnerability",
+    "postUrl": "https://news.ycombinator.com/item?id=50825237",
     "externalUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+    "topics": [
+      ".NET",
+      "Security"
+    ]
+  },
+  {
+    "id": "268de574c04cdc86",
+    "identityId": "hacker-news:twoquestions",
+    "author": "twoquestions",
+    "handle": "twoquestions",
+    "platform": "hacker-news",
+    "publishedAt": "2026-12-09T12:48:57+00:00",
+    "excerpt": ".NET Framework 4.8 and 4.8.1 vulnerability 9.8",
+    "postUrl": "https://news.ycombinator.com/item?id=50821956",
+    "externalUrl": "https://nvd.nist.gov/vuln/detail/cve-2026-142748",
     "topics": [
       ".NET",
       "Security"
@@ -338,63 +381,6 @@
     "excerpt": "Santa's Workshop - C# Edition",
     "postUrl": "https://www.reddit.com/r/dotnet/comments/1ybq7ry/santas_workshop_c_edition/",
     "externalUrl": "https://mdb.link/12days-of-mongodbmas-dotnet",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "488a8ba9bcd8b584",
-    "identityId": "reddit:HealthSome3236",
-    "author": "HealthSome3236",
-    "handle": "HealthSome3236",
-    "platform": "reddit",
-    "publishedAt": "2026-12-02T23:15:42+00:00",
-    "excerpt": "I built dotvm – one command to install .NET SDKs on Windows, macOS and Linux",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ybdwpg/i_built_dotvm_one_command_to_install_net_sdks_on/",
-    "externalUrl": "https://github.com/thanoskapsalis/dotvm/releases/latest/download/install.ps1",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "14e5250de96160e1",
-    "identityId": "reddit:macAndPeach",
-    "author": "macAndPeach",
-    "handle": "macAndPeach",
-    "platform": "reddit",
-    "publishedAt": "2026-12-02T15:55:21+00:00",
-    "excerpt": "Loading SSM or Key Vault secrets into IConfiguration: how do you handle local dev?",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yb27s3/loading_ssm_or_key_vault_secrets_into/",
-    "externalUrl": "https://envilder.com/docs/guides/dotnet-parameter-store",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "e8dbd64b2373c847",
-    "identityId": "reddit:xanthium_in",
-    "author": "xanthium_in",
-    "handle": "xanthium_in",
-    "platform": "reddit",
-    "publishedAt": "2026-12-02T14:56:18+00:00",
-    "excerpt": "The Absolute Beginner's Guide to Integrating SQLite Database With .NET WinForms GUI using C# (Csharp)",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yb0ojs/the_absolute_beginners_guide_to_integrating/",
-    "externalUrl": "https://www.youtube.com/watch?v=LUslHhvLGWA",
-    "topics": [
-      ".NET",
-      "Data"
-    ]
-  },
-  {
-    "id": "f49fa40e9ea05d49",
-    "identityId": "reddit:kasuken82",
-    "author": "kasuken82",
-    "handle": "kasuken82",
-    "platform": "reddit",
-    "publishedAt": "2026-12-02T12:05:02+00:00",
-    "excerpt": "DotnetConf 2026 Recap",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yawwd4/dotnetconf_2026_recap/",
-    "externalUrl": "https://www.emanuelebartolesi.com/events/dotnetconf2026",
     "topics": [
       ".NET"
     ]
