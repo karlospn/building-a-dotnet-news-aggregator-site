@@ -1,5 +1,24 @@
 [
   {
+    "id": "anthropics/anthropic-sdk-csharp:477097359",
+    "product": "Anthropic C# SDK",
+    "version": "13.20.0",
+    "tagName": "Anthropic-v13.20.0",
+    "changeType": "security",
+    "publishedAt": "2026-12-10T18:13:13+00:00",
+    "title": "Anthropic C# SDK 13.20.0",
+    "summary": "api: add claude.ai Project filtering and grouping to the usage and cost reports api: add deliveryhealth.traces to beta telemetry destinations api: add Project tag filtering and grouping to the usage and cost reports api: add support for Project tags in the Admin API client:…",
+    "breaking": false,
+    "technologies": [
+      ".NET",
+      "Anthropic",
+      "SDKs"
+    ],
+    "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v13.20.0",
+    "repository": "anthropics/anthropic-sdk-csharp",
+    "official": true
+  },
+  {
     "id": "anthropics/anthropic-sdk-csharp:475664897",
     "product": "Anthropic C# SDK",
     "version": "13.19.0",
@@ -828,25 +847,6 @@
       "SDKs"
     ],
     "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v12.60.0",
-    "repository": "anthropics/anthropic-sdk-csharp",
-    "official": true
-  },
-  {
-    "id": "anthropics/anthropic-sdk-csharp:418700176",
-    "product": "Anthropic C# SDK",
-    "version": "12.59.0",
-    "tagName": "Anthropic-v12.59.0",
-    "changeType": "sdk-release",
-    "publishedAt": "2026-10-20T17:55:50+00:00",
-    "title": "Anthropic C# SDK 12.59.0",
-    "summary": "api: add datarefreshedat and hasmore to analytics report pages api: add workspace rate-limit updates to the Admin API api: make User Profiles generally available client: yield server-sent events with unrecognized event names docs: add credential expiry descriptions to the Managed…",
-    "breaking": false,
-    "technologies": [
-      ".NET",
-      "Anthropic",
-      "SDKs"
-    ],
-    "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v12.59.0",
     "repository": "anthropics/anthropic-sdk-csharp",
     "official": true
   },
