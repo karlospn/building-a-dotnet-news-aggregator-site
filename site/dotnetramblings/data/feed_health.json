@@ -24,14 +24,14 @@
     "status": "healthy"
   },
   "aws-dotnet-blog": {
-    "checkedAt": "2026-11-12T04:58:15.401850+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-11T04:59:52.557366+00:00",
+    "itemCount": 2,
     "message": "",
     "status": "healthy"
   },
   "aws-ml-blog": {
-    "checkedAt": "2026-12-10T09:08:08.576113+00:00",
-    "itemCount": 4,
+    "checkedAt": "2026-12-11T04:59:59.831612+00:00",
+    "itemCount": 10,
     "message": "",
     "status": "healthy"
   },
@@ -48,8 +48,8 @@
     "status": "healthy"
   },
   "azure-blog": {
-    "checkedAt": "2026-12-04T14:09:22.805252+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-11T05:00:13.285370+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -114,8 +114,8 @@
     "status": "healthy"
   },
   "docker": {
-    "checkedAt": "2026-12-10T09:08:09.121999+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-11T05:00:00.393234+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -132,8 +132,8 @@
     "status": "healthy"
   },
   "dotnettips": {
-    "checkedAt": "2026-12-09T19:43:22.809254+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-11T05:00:04.543220+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -270,8 +270,8 @@
     "status": "healthy"
   },
   "microsoft-agent-framework": {
-    "checkedAt": "2026-12-10T09:08:09.830666+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-11T05:00:01.767114+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -288,8 +288,8 @@
     "status": "healthy"
   },
   "microsoft-devblogs": {
-    "checkedAt": "2026-12-09T03:04:27.422325+00:00",
-    "itemCount": 2,
+    "checkedAt": "2026-12-11T05:00:13.981915+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -360,8 +360,8 @@
     "status": "healthy"
   },
   "openai": {
-    "checkedAt": "2026-12-09T03:04:30.284404+00:00",
-    "itemCount": 3,
+    "checkedAt": "2026-12-11T05:00:17.003126+00:00",
+    "itemCount": 5,
     "message": "",
     "status": "healthy"
   },
@@ -402,8 +402,8 @@
     "status": "healthy"
   },
   "visual-studio-blog": {
-    "checkedAt": "2026-12-05T14:55:49.559885+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-11T05:00:08.002018+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
