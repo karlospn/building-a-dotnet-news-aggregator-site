@@ -327,35 +327,5 @@
     "topics": [
       ".NET"
     ]
-  },
-  {
-    "id": "bde3a81f3990a858",
-    "identityId": "reddit:IndependentFew2451",
-    "author": "IndependentFew2451",
-    "handle": "IndependentFew2451",
-    "platform": "reddit",
-    "publishedAt": "2026-12-04T08:00:32+00:00",
-    "excerpt": "What I learned building a .NET 8 desktop app with Photino",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ycinmp/what_i_learned_building_a_net_8_desktop_app_with/",
-    "externalUrl": "https://dalby.md/briefs/dotnet-photino-desktop-app-coding-agents",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "8165cc96e949cc21",
-    "identityId": "reddit:Professional_Boat584",
-    "author": "Professional_Boat584",
-    "handle": "Professional_Boat584",
-    "platform": "reddit",
-    "publishedAt": "2026-12-04T03:01:30+00:00",
-    "excerpt": "Architecture pattern: Preventing AI agents from breaking row-level multi-tenancy in .NET 10 + Keycloak 26",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ycdalf/architecture_pattern_preventing_ai_agents_from/",
-    "externalUrl": "https://buy.polar.sh/polar_cl_BYJLvoiavTEMelJBuNAAvhoP2X0Gxn10U4Mz52B1Qvo",
-    "topics": [
-      ".NET",
-      "AI",
-      "Architecture"
-    ]
   }
 ]

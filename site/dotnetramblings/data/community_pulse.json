@@ -1,5 +1,26 @@
 [
   {
+    "id": "35b2886f7ceda7cc",
+    "identityId": "shawn-wildermuth",
+    "author": "Shawn Wildermuth",
+    "handle": "wildermuth.com",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-11T14:58:48+00:00",
+    "excerpt": "Slowly Adopting AI for Code Generation blog.wildermuth.com/...",
+    "postUrl": "https://bsky.app/profile/wildermuth.com/post/3n4fnqypz5r25",
+    "externalUrl": "https://blog.wildermuth.com/2026/12/10/slowly-adopting-ai-for-code-generation",
+    "topics": [
+      ".NET",
+      "AI"
+    ],
+    "alsoOn": [
+      {
+        "platform": "mastodon",
+        "postUrl": "https://fosstodon.org/@shawnwildermuth/117768265988850965"
+      }
+    ]
+  },
+  {
     "id": "6c631e854d5c077e",
     "identityId": "avalonia",
     "author": "Avalonia UI",
@@ -175,21 +196,6 @@
         "platform": "mastodon",
         "postUrl": "https://fosstodon.org/@shawnwildermuth/117745976746498978"
       }
-    ]
-  },
-  {
-    "id": "5909f5f62a020d28",
-    "identityId": "mark-downie",
-    "author": "Mark Downie",
-    "handle": "poppastring.com",
-    "platform": "bluesky",
-    "publishedAt": "2026-12-04T02:48:38.290000+00:00",
-    "excerpt": "Quoting Matthew Prince \"Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet.\" simonwillison.net/2026/Dec/3/m...",
-    "postUrl": "https://bsky.app/profile/poppastring.com/post/3n3srovx6i224",
-    "externalUrl": "https://static.klipy.com/ii/8ce8357c78ea940b9c2015daf05ce1a5/c1/9f/uHzr4PYf.gif?hh=240&ww=320&mp4=oR3wKa2QCdTcw&webm=eVZ7IYkLDcaM",
-    "topics": [
-      "Visual Studio",
-      ".NET"
     ]
   }
 ]
