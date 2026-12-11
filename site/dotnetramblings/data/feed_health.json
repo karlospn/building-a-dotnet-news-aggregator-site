@@ -30,8 +30,8 @@
     "status": "healthy"
   },
   "aws-ml-blog": {
-    "checkedAt": "2026-12-11T04:59:59.831612+00:00",
-    "itemCount": 10,
+    "checkedAt": "2026-12-11T22:41:06.593153+00:00",
+    "itemCount": 9,
     "message": "",
     "status": "healthy"
   },
@@ -48,8 +48,8 @@
     "status": "healthy"
   },
   "azure-blog": {
-    "checkedAt": "2026-12-11T05:00:13.285370+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-11T22:41:13.749481+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -84,8 +84,8 @@
     "status": "healthy"
   },
   "codeopinion": {
-    "checkedAt": "2026-12-10T09:08:14.222345+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-11T22:41:12.560764+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -264,8 +264,8 @@
     "status": "healthy"
   },
   "meziantou": {
-    "checkedAt": "2026-12-10T09:08:00.272061+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-11T22:40:55.620960+00:00",
+    "itemCount": 2,
     "message": "",
     "status": "healthy"
   },
@@ -276,8 +276,8 @@
     "status": "healthy"
   },
   "microsoft-aspire": {
-    "checkedAt": "2026-12-10T09:08:12.007554+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-11T22:41:10.822890+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -288,8 +288,8 @@
     "status": "healthy"
   },
   "microsoft-devblogs": {
-    "checkedAt": "2026-12-11T05:00:13.981915+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-11T22:41:14.220862+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -306,8 +306,8 @@
     "status": "healthy"
   },
   "milanjovanovic": {
-    "checkedAt": "2026-12-06T14:54:14.777435+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-11T22:40:57.321318+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -318,8 +318,8 @@
     "status": "healthy"
   },
   "montemagno": {
-    "checkedAt": "2026-11-26T11:42:28.287362+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-11T22:40:55.938984+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
