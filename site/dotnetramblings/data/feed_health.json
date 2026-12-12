@@ -24,14 +24,14 @@
     "status": "healthy"
   },
   "aws-dotnet-blog": {
-    "checkedAt": "2026-12-11T04:59:52.557366+00:00",
-    "itemCount": 2,
+    "checkedAt": "2026-12-12T13:00:36.564875+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
   "aws-ml-blog": {
-    "checkedAt": "2026-12-11T22:41:06.593153+00:00",
-    "itemCount": 9,
+    "checkedAt": "2026-12-12T13:00:42.316391+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -60,8 +60,8 @@
     "status": "healthy"
   },
   "build5nines": {
-    "checkedAt": "2026-12-09T19:43:20.924009+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-12T13:00:44.229393+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -252,8 +252,8 @@
     "status": "healthy"
   },
   "markheath": {
-    "checkedAt": "2026-10-30T17:29:16.760767+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-12T13:00:42.989907+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -264,14 +264,14 @@
     "status": "healthy"
   },
   "meziantou": {
-    "checkedAt": "2026-12-11T22:40:55.620960+00:00",
-    "itemCount": 2,
+    "checkedAt": "2026-12-12T13:00:34.675850+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
   "microsoft-agent-framework": {
-    "checkedAt": "2026-12-11T05:00:01.767114+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-12T13:00:43.390553+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -360,8 +360,8 @@
     "status": "healthy"
   },
   "openai": {
-    "checkedAt": "2026-12-11T05:00:17.003126+00:00",
-    "itemCount": 5,
+    "checkedAt": "2026-12-12T13:00:49.873751+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -402,8 +402,8 @@
     "status": "healthy"
   },
   "visual-studio-blog": {
-    "checkedAt": "2026-12-11T05:00:08.002018+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-12T13:00:47.440028+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
