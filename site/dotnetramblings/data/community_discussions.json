@@ -1,5 +1,146 @@
 [
   {
+    "id": "c593241bac5eca3a",
+    "identityId": "reddit:Unlikely_Brief5833",
+    "author": "Unlikely_Brief5833",
+    "handle": "Unlikely_Brief5833",
+    "platform": "reddit",
+    "publishedAt": "2026-12-12T08:53:40+00:00",
+    "excerpt": "NetWasm.UI 0.21: SSR and hydration, typed C# Web Workers, and headless components",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yizhbg/netwasmui_021_ssr_and_hydration_typed_c_web/",
+    "externalUrl": "https://github.com/matengo/NetWasm.UI/blob/main/docs/compatibility.md",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "44c919cf52b0e521",
+    "identityId": "reddit:OkLead2859",
+    "author": "OkLead2859",
+    "handle": "OkLead2859",
+    "platform": "reddit",
+    "publishedAt": "2026-12-12T00:05:06+00:00",
+    "excerpt": "Chargehand — Open-source C# / .NET orchestrator for AI",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yiqc65/chargehand_opensource_c_net_orchestrator_for_ai/",
+    "externalUrl": "https://hrabovskyi.online/projects/chargehand",
+    "topics": [
+      ".NET",
+      "AI"
+    ]
+  },
+  {
+    "id": "adb82fc2f269af72",
+    "identityId": "hacker-news:northlondoner",
+    "author": "northlondoner",
+    "handle": "northlondoner",
+    "platform": "hacker-news",
+    "publishedAt": "2026-12-11T23:29:30+00:00",
+    "excerpt": "Research into post-quantum cryptography: SHA-3M-DSA in C#, C and Rust",
+    "postUrl": "https://news.ycombinator.com/item?id=50860767",
+    "externalUrl": "https://github.com/cienvita/pqc",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "01b254a35a21bb1f",
+    "identityId": "reddit:alexyakunin",
+    "author": "alexyakunin",
+    "handle": "alexyakunin",
+    "platform": "reddit",
+    "publishedAt": "2026-12-11T22:41:33+00:00",
+    "excerpt": "Improving CoreCLR + R2R Startup of a Blazor Hybrid App on MAUI",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yiojq8/improving_coreclr_r2r_startup_of_a_blazor_hybrid/",
+    "externalUrl": "https://fusion.actuallab.net/posts/261206-coreclr-readytorun-startup-blazor-hybrid-maui",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "f358e4177eb95f27",
+    "identityId": "reddit:Competitive-Hold-115",
+    "author": "Competitive-Hold-115",
+    "handle": "Competitive-Hold-115",
+    "platform": "reddit",
+    "publishedAt": "2026-12-11T12:37:36+00:00",
+    "excerpt": "A WPF / .NET 10 dock and widget bar for Windows 11, open source and looking for contributors",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yiahz8/a_wpf_net_10_dock_and_widget_bar_for_windows_11/",
+    "externalUrl": "https://github.com/tigrisloop/dockhaven",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "5e339d0d715526e7",
+    "identityId": "reddit:fiseni",
+    "author": "fiseni",
+    "handle": "fiseni",
+    "platform": "reddit",
+    "publishedAt": "2026-12-11T11:43:40+00:00",
+    "excerpt": "NuSeal 0.8.0 – offline, build-time license validation for commercial NuGet packages",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yi9j29/nuseal_080_offline_buildtime_license_validation/",
+    "externalUrl": "https://github.com/fiseni/NuSeal",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "1f2755bbab1e1fb7",
+    "identityId": "reddit:alexyakunin",
+    "author": "alexyakunin",
+    "handle": "alexyakunin",
+    "platform": "reddit",
+    "publishedAt": "2026-12-10T23:16:27+00:00",
+    "excerpt": ".NET 11: CoreCLR + ReadyToRun Beats Native AOT on Mobile",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yhwghd/net_11_coreclr_readytorun_beats_native_aot_on/",
+    "externalUrl": "https://fusion.actuallab.net/posts/261205-dotnet-11-coreclr-readytorun-vs-native-aot-mobile",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "276b0d070593406e",
+    "identityId": "reddit:FereshtehKh1373",
+    "author": "FereshtehKh1373",
+    "handle": "FereshtehKh1373",
+    "platform": "reddit",
+    "publishedAt": "2026-12-10T19:49:47+00:00",
+    "excerpt": "C# Basic",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yhrsjn/c_basic/",
+    "externalUrl": "https://youtube.com/playlist?list=PLRhCKXNXiBtQ&si=m0WlQgdnedQTDzPJ",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "69dc013ad86d23f9",
+    "identityId": "reddit:waynethompson",
+    "author": "waynethompson",
+    "handle": "waynethompson",
+    "platform": "reddit",
+    "publishedAt": "2026-12-10T17:20:05+00:00",
+    "excerpt": "Please critique my open source .NET SaaS starter template",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yho58k/please_critique_my_open_source_net_saas_starter/",
+    "externalUrl": "https://github.com/LibreSharp/saas-starter",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "d2a19dd0e3e6725b",
+    "identityId": "reddit:jitbitter",
+    "author": "jitbitter",
+    "handle": "jitbitter",
+    "platform": "reddit",
+    "publishedAt": "2026-12-10T13:27:20+00:00",
+    "excerpt": ".NET CVE patches are late to linux package managers, help me draw MS attention",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yhip4s/net_cve_patches_are_late_to_linux_package/",
+    "externalUrl": "https://github.com/dotnet/runtime/issues/139042",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
     "id": "db8ca980fbb59aca",
     "identityId": "hacker-news:subaelyo",
     "author": "subaelyo",
@@ -58,6 +199,22 @@
     ]
   },
   {
+    "id": "ea68e57ca2981bf0",
+    "identityId": "reddit:fuzhongkai",
+    "author": "fuzhongkai",
+    "handle": "fuzhongkai",
+    "platform": "reddit",
+    "publishedAt": "2026-12-09T15:55:10+00:00",
+    "excerpt": "Qwen4 + TensorSharp: a .NET shopping agent buys paper clips on Amazon in under 5 minutes",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ygtc12/qwen4_tensorsharp_a_net_shopping_agent_buys_paper/",
+    "externalUrl": "https://github.com/zhongkaifu/TensorSharp",
+    "topics": [
+      ".NET",
+      "AWS",
+      "AI"
+    ]
+  },
+  {
     "id": "268de574c04cdc86",
     "identityId": "hacker-news:twoquestions",
     "author": "twoquestions",
@@ -70,6 +227,20 @@
     "topics": [
       ".NET",
       "Security"
+    ]
+  },
+  {
+    "id": "94104a18194ffed9",
+    "identityId": "reddit:kantorcodes1",
+    "author": "kantorcodes1",
+    "handle": "kantorcodes1",
+    "platform": "reddit",
+    "publishedAt": "2026-12-08T22:30:32+00:00",
+    "excerpt": "Microsoft IIS / ASP.NET Framework: one unauthenticated request runs code on a default install (NemesIIS, CVE-2026-142748)",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yga98j/microsoft_iis_aspnet_framework_one/",
+    "externalUrl": "https://hol.org/blog/cve-2026-142748-nemesiis-iis-rce",
+    "topics": [
+      ".NET"
     ]
   },
   {
@@ -88,6 +259,50 @@
     ]
   },
   {
+    "id": "1f71ed5bd9764d9a",
+    "identityId": "reddit:ReelBolt",
+    "author": "ReelBolt",
+    "handle": "ReelBolt",
+    "platform": "reddit",
+    "publishedAt": "2026-12-08T20:36:53+00:00",
+    "excerpt": "OtioSharp 0.1.0: OpenTimelineIO bindings for .NET (no Python, native libs per RID)",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yg7n9m/otiosharp_010_opentimelineio_bindings_for_net_no/",
+    "externalUrl": "https://github.com/vecchiotom/otiosharp",
+    "topics": [
+      ".NET",
+      "Python"
+    ]
+  },
+  {
+    "id": "aa3c2e720c861728",
+    "identityId": "reddit:VegetableRadiant3965",
+    "author": "VegetableRadiant3965",
+    "handle": "VegetableRadiant3965",
+    "platform": "reddit",
+    "publishedAt": "2026-12-08T20:17:48+00:00",
+    "excerpt": "TypeScript, C# and Turbo Pascal with Anders Hejlsberg",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yg77qv/typescript_c_and_turbo_pascal_with_anders/",
+    "externalUrl": "https://newsletter.pragmaticengineer.com/p/typescript-c-and-turbo-pascal-with",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "876ed76bad37b590",
+    "identityId": "reddit:ManIsTheMeasure1",
+    "author": "ManIsTheMeasure1",
+    "handle": "ManIsTheMeasure1",
+    "platform": "reddit",
+    "publishedAt": "2026-12-08T15:47:31+00:00",
+    "excerpt": "I built a drop-in ChatGPT-style AI component for .NET (WinForms and ASP.NET Core) and made it free for commercial use.",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yg0gxq/i_built_a_dropin_chatgptstyle_ai_component_for/",
+    "externalUrl": "http://asp.net/",
+    "topics": [
+      ".NET",
+      "AI"
+    ]
+  },
+  {
     "id": "e00048048362b537",
     "identityId": "reddit:golden_radiance",
     "author": "golden_radiance",
@@ -97,21 +312,6 @@
     "excerpt": "Osfx: a thin layer over .NET 11 and Aspire that I made for my coding agent. Feedback welcome",
     "postUrl": "https://www.reddit.com/r/dotnet/comments/1yfd9i0/osfx_a_thin_layer_over_net_11_and_aspire_that_i/",
     "externalUrl": "https://github.com/iosama/osfx-cli",
-    "topics": [
-      ".NET",
-      "AI"
-    ]
-  },
-  {
-    "id": "a3b482e68e262b84",
-    "identityId": "reddit:ManIsTheMeasure1",
-    "author": "ManIsTheMeasure1",
-    "handle": "ManIsTheMeasure1",
-    "platform": "reddit",
-    "publishedAt": "2026-12-07T17:37:31+00:00",
-    "excerpt": "I built a drop-in ChatGPT-style AI component for .NET (WinForms and ASP.NET Core) and made it free for commercial use.",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yf9bkf/i_built_a_dropin_chatgptstyle_ai_component_for/",
-    "externalUrl": "https://githib.com/%5Bcprtech/PlatoAIAssistantDemonstration%5D(https://github.com/cprtech/PlatoAIAssistantDemonstration",
     "topics": [
       ".NET",
       "AI"
@@ -130,20 +330,6 @@
     "topics": [
       ".NET",
       "AI"
-    ]
-  },
-  {
-    "id": "595dad989b55418e",
-    "identityId": "reddit:HaiZ3",
-    "author": "HaiZ3",
-    "handle": "HaiZ3",
-    "platform": "reddit",
-    "publishedAt": "2026-12-07T15:50:28+00:00",
-    "excerpt": "Best way to bulk insert 27k rows",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yf6ju3/best_way_to_bulk_insert_27k_rows/",
-    "externalUrl": "http://asp.net/",
-    "topics": [
-      ".NET"
     ]
   },
   {
@@ -282,48 +468,6 @@
     "excerpt": "Burn It After v1.0: one-time secret sharing on .NET 10 (Blazor WASM couldn't do the AES-GCM I needed)",
     "postUrl": "https://www.reddit.com/r/dotnet/comments/1ydmfws/burn_it_after_v10_onetime_secret_sharing_on_net/",
     "externalUrl": "https://www.burnitafter.com/",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "fc8cb596304f7b38",
-    "identityId": "reddit:zionsati",
-    "author": "zionsati",
-    "handle": "zionsati",
-    "platform": "reddit",
-    "publishedAt": "2026-12-04T23:58:09+00:00",
-    "excerpt": "Runtime async in WASM is now available via NetWasm v0.16 (1.5x faster than Desktop JIT)",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yd3acr/runtime_async_in_wasm_is_now_available_via/",
-    "externalUrl": "https://github.com/dotnet/runtime/issues/137984",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "5ce24fc045cc1471",
-    "identityId": "reddit:JumpLegitimate8762",
-    "author": "JumpLegitimate8762",
-    "handle": "JumpLegitimate8762",
-    "platform": "reddit",
-    "publishedAt": "2026-12-04T21:38:47+00:00",
-    "excerpt": "What actions have you made for Post-quantum cryptography (PQC) in your .NET app?",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yd06nj/what_actions_have_you_made_for_postquantum/",
-    "externalUrl": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "029e202820159b36",
-    "identityId": "hacker-news:flykespice",
-    "author": "flykespice",
-    "handle": "flykespice",
-    "platform": "hacker-news",
-    "publishedAt": "2026-12-04T18:57:46+00:00",
-    "excerpt": "Rust (game) is being rewritten in C#",
-    "postUrl": "https://news.ycombinator.com/item?id=50765213",
-    "externalUrl": "https://rust.facepunch.com/news/skin-deep",
     "topics": [
       ".NET"
     ]

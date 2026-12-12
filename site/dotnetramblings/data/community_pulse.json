@@ -1,5 +1,47 @@
 [
   {
+    "id": "0c9f6d7f6a242a4b",
+    "identityId": "mark-downie",
+    "author": "Mark Downie",
+    "handle": "poppastring.com",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-11T19:53:15.277000+00:00",
+    "excerpt": "I have so many concerns about AI. But my deeper concern is that we think we can hold it by the ear. www.poppastring.com/blog/we-have...",
+    "postUrl": "https://bsky.app/profile/poppastring.com/post/3n4g67j6yqc2t",
+    "externalUrl": "https://www.poppastring.com/blog/we-have-the-wolf-by-the-ear",
+    "topics": [
+      "Visual Studio",
+      ".NET",
+      "AI"
+    ],
+    "alsoOn": [
+      {
+        "platform": "mastodon",
+        "postUrl": "https://dotnet.social/@poppastring/117757061879872763"
+      }
+    ]
+  },
+  {
+    "id": "07ffa0c5a793a538",
+    "identityId": "shawn-wildermuth",
+    "author": "Shawn Wildermuth",
+    "handle": "wildermuth.com",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-11T16:30:29+00:00",
+    "excerpt": "Stories I like: How to hire Vue.js developers: a practical guide",
+    "postUrl": "https://bsky.app/profile/wildermuth.com/post/3n4fsuyj4cs2q",
+    "externalUrl": "https://dev.to/silver_scintilla_617290b2/how-to-hire-vuejs-developers-a-practical-guide-3c2a",
+    "topics": [
+      ".NET"
+    ],
+    "alsoOn": [
+      {
+        "platform": "mastodon",
+        "postUrl": "https://fosstodon.org/@shawnwildermuth/117768626450701153"
+      }
+    ]
+  },
+  {
     "id": "35b2886f7ceda7cc",
     "identityId": "shawn-wildermuth",
     "author": "Shawn Wildermuth",
@@ -39,22 +81,6 @@
         "platform": "bluesky",
         "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n4ca3bsuya2y"
       }
-    ]
-  },
-  {
-    "id": "ec9a7bc58c5f2507",
-    "identityId": "mark-downie",
-    "author": "Mark Downie",
-    "handle": "Mark Downie",
-    "platform": "mastodon",
-    "publishedAt": "2026-12-09T15:29:27+00:00",
-    "excerpt": "Microsoft's proposal for independent evaluation before the most capable models are released interests me. It would make the safety bar something the labs share, rather than a bet each one has to make against its competitors # ai https://www. poppastring.com/blog/we-have-t…",
-    "postUrl": "https://dotnet.social/@poppastring/117757061879872763",
-    "externalUrl": "https://www.poppastring.com/blog/we-have-the-wolf-by-the-ear",
-    "topics": [
-      "Visual Studio",
-      ".NET",
-      "AI"
     ]
   },
   {
@@ -112,10 +138,6 @@
       {
         "platform": "bluesky",
         "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n45p3u5tww23"
-      },
-      {
-        "platform": "bluesky",
-        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n3u77t7t2b2b"
       }
     ]
   },
