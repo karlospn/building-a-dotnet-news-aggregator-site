@@ -132,8 +132,8 @@
     "status": "healthy"
   },
   "dotnettips": {
-    "checkedAt": "2026-12-11T05:00:04.543220+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-13T20:38:32.350404+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -252,8 +252,8 @@
     "status": "healthy"
   },
   "markheath": {
-    "checkedAt": "2026-12-12T13:00:42.989907+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-13T20:38:28.798520+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -306,8 +306,8 @@
     "status": "healthy"
   },
   "milanjovanovic": {
-    "checkedAt": "2026-12-11T22:40:57.321318+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-13T20:38:22.924951+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -360,8 +360,8 @@
     "status": "healthy"
   },
   "openai": {
-    "checkedAt": "2026-12-12T13:00:49.873751+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-13T20:38:37.340909+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
