@@ -35,12 +35,6 @@
       "Visual Studio",
       ".NET",
       "AI"
-    ],
-    "alsoOn": [
-      {
-        "platform": "mastodon",
-        "postUrl": "https://dotnet.social/@poppastring/117757061879872763"
-      }
     ]
   },
   {
@@ -131,12 +125,6 @@
     "externalUrl": "https://lnkd.in/p/gA9uhWKJ",
     "topics": [
       ".NET"
-    ],
-    "alsoOn": [
-      {
-        "platform": "mastodon",
-        "postUrl": "https://dotnet.social/@tannergooding/117753398832101266"
-      }
     ]
   },
   {

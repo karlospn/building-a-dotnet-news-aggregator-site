@@ -373,47 +373,5 @@
     "topics": [
       ".NET"
     ]
-  },
-  {
-    "id": "6c38227ca5561c10",
-    "identityId": "reddit:geomining_jp",
-    "author": "geomining_jp",
-    "handle": "geomining_jp",
-    "platform": "reddit",
-    "publishedAt": "2026-12-06T20:20:54+00:00",
-    "excerpt": "Latiprimere - a cross-platform printing for .NET (Windows, Linux, macOS, no UI dependency)",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yejohm/latiprimere_a_crossplatform_printing_for_net/",
-    "externalUrl": "https://github.com/bananocraft-miner82/Latiprimere",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "3d40b44a1acc6bd5",
-    "identityId": "reddit:Homelanderr420",
-    "author": "Homelanderr420",
-    "handle": "Homelanderr420",
-    "platform": "reddit",
-    "publishedAt": "2026-12-06T16:05:39+00:00",
-    "excerpt": "I built a WPF app on .NET 8 that saves your Windows app list and browser profiles for a clean reinstall",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yedj8u/i_built_a_wpf_app_on_net_8_that_saves_your/",
-    "externalUrl": "https://github.com/IAM-GROOT1/ctrlz",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "91205d3b9ddcc05f",
-    "identityId": "reddit:mcnamaragio",
-    "author": "mcnamaragio",
-    "handle": "mcnamaragio",
-    "platform": "reddit",
-    "publishedAt": "2026-12-06T13:31:01+00:00",
-    "excerpt": "EF Core Query Plans in Rider: EFCore Visualizer 1.0",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yea5hb/ef_core_query_plans_in_rider_efcore_visualizer_10/",
-    "externalUrl": "https://www.giorgi.dev/entity-framework/efcore-visualizer-for-rider",
-    "topics": [
-      ".NET"
-    ]
   }
 ]
