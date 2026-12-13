@@ -1,5 +1,27 @@
 [
   {
+    "id": "394aaf13df852312",
+    "identityId": "shawn-wildermuth",
+    "author": "Shawn Wildermuth",
+    "handle": "wildermuth.com",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-12T16:49:29+00:00",
+    "excerpt": "New dates announced for my \"Architecture in the Time of Claude\" course. I'll be holding a North America version: #course #claude #anthropic #ai #architecture",
+    "postUrl": "https://bsky.app/profile/wildermuth.com/post/3n4iefuhacg2w",
+    "externalUrl": "https://timeofclaudecourse.com/",
+    "topics": [
+      ".NET",
+      "AI",
+      "Architecture"
+    ],
+    "alsoOn": [
+      {
+        "platform": "mastodon",
+        "postUrl": "https://fosstodon.org/@shawnwildermuth/117774363470131051"
+      }
+    ]
+  },
+  {
     "id": "0c9f6d7f6a242a4b",
     "identityId": "mark-downie",
     "author": "Mark Downie",

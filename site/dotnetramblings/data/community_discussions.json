@@ -1,5 +1,19 @@
 [
   {
+    "id": "d67db6f4b985df1c",
+    "identityId": "hacker-news:feldrim",
+    "author": "feldrim",
+    "handle": "feldrim",
+    "platform": "hacker-news",
+    "publishedAt": "2026-12-12T22:42:51+00:00",
+    "excerpt": ".NET Runtime – NativeAOT-LLVM",
+    "postUrl": "https://news.ycombinator.com/item?id=50870611",
+    "externalUrl": "https://github.com/dotnet/runtimelab/tree/feature/NativeAOT-LLVM",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
     "id": "c593241bac5eca3a",
     "identityId": "reddit:Unlikely_Brief5833",
     "author": "Unlikely_Brief5833",
@@ -398,76 +412,6 @@
     "excerpt": "EF Core Query Plans in Rider: EFCore Visualizer 1.0",
     "postUrl": "https://www.reddit.com/r/dotnet/comments/1yea5hb/ef_core_query_plans_in_rider_efcore_visualizer_10/",
     "externalUrl": "https://www.giorgi.dev/entity-framework/efcore-visualizer-for-rider",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "1801637a1e82ec40",
-    "identityId": "hacker-news:nreece",
-    "author": "nreece",
-    "handle": "nreece",
-    "platform": "hacker-news",
-    "publishedAt": "2026-12-06T00:47:46+00:00",
-    "excerpt": "Rust vs. C#, Measured",
-    "postUrl": "https://news.ycombinator.com/item?id=50779686",
-    "externalUrl": "https://sitepaste.app/jason/creamer-fidgety-bleep.html",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "bdf9a2c20fe2ad69",
-    "identityId": "reddit:SimonCropp1978",
-    "author": "SimonCropp1978",
-    "handle": "SimonCropp1978",
-    "platform": "reddit",
-    "publishedAt": "2026-12-05T23:33:37+00:00",
-    "excerpt": "Lode: a Windows Explorer alternative with a built-in Git client, installed as a dotnet tool",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ydvcrq/lode_a_windows_explorer_alternative_with_a/",
-    "externalUrl": "https://github.com/SimonCropp/Lode",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "93b551aed1afe132",
-    "identityId": "reddit:fykup",
-    "author": "fykup",
-    "handle": "fykup",
-    "platform": "reddit",
-    "publishedAt": "2026-12-05T20:39:14+00:00",
-    "excerpt": "Anyone self-hosting ASP.NET Core apps on small Linux servers? How do you monitor them?",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ydrn5i/anyone_selfhosting_aspnet_core_apps_on_small/",
-    "externalUrl": "https://pvrlabs.xyz/statlite/demo.html?target=spring&range=24h&via=rdotnet",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "ffda2bdc02c6aca2",
-    "identityId": "reddit:fuzhongkai",
-    "author": "fuzhongkai",
-    "handle": "fuzhongkai",
-    "platform": "reddit",
-    "publishedAt": "2026-12-05T19:42:55+00:00",
-    "excerpt": "Serving Qwen4 from .NET: ~870 aggregate tok/s at 16 concurrent requests, plus 256K-context and quality benchmarks",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ydqci8/serving_qwen4_from_net_870_aggregate_toks_at_16/",
-    "externalUrl": "https://github.com/zhongkaifu/TensorSharp/blob/main/eng/validation/qwen4/README.md",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "1dc86bc16bb4a771",
-    "identityId": "reddit:Plus_Tumbleweed_3987",
-    "author": "Plus_Tumbleweed_3987",
-    "handle": "Plus_Tumbleweed_3987",
-    "platform": "reddit",
-    "publishedAt": "2026-12-05T16:55:37+00:00",
-    "excerpt": "Burn It After v1.0: one-time secret sharing on .NET 10 (Blazor WASM couldn't do the AES-GCM I needed)",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ydmfws/burn_it_after_v10_onetime_secret_sharing_on_net/",
-    "externalUrl": "https://www.burnitafter.com/",
     "topics": [
       ".NET"
     ]
