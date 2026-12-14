@@ -359,19 +359,5 @@
     "topics": [
       ".NET"
     ]
-  },
-  {
-    "id": "a1003718a3e06e3a",
-    "identityId": "reddit:MarcTron17",
-    "author": "MarcTron17",
-    "handle": "MarcTron17",
-    "platform": "reddit",
-    "publishedAt": "2026-12-06T23:17:05+00:00",
-    "excerpt": "BeeAppie: a backend for MAUI and .NET apps (and much more)",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yeno7a/beeappie_a_backend_for_maui_and_net_apps_and_much/",
-    "externalUrl": "https://beeappie.com/",
-    "topics": [
-      ".NET"
-    ]
   }
 ]

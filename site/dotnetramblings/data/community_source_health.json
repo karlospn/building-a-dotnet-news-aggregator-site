@@ -9,10 +9,9 @@
   {
     "identityId": "dotnet",
     "platform": "mastodon",
-    "status": "error",
-    "candidates": 0,
-    "published": 0,
-    "error": "HTTP 522"
+    "status": "ok",
+    "candidates": 20,
+    "published": 0
   },
   {
     "identityId": "andrew-lock",
@@ -38,10 +37,9 @@
   {
     "identityId": "mark-downie",
     "platform": "mastodon",
-    "status": "error",
-    "candidates": 0,
-    "published": 0,
-    "error": "HTTP 522"
+    "status": "ok",
+    "candidates": 18,
+    "published": 1
   },
   {
     "identityId": "shawn-wildermuth",
@@ -67,10 +65,9 @@
   {
     "identityId": "tanner-gooding",
     "platform": "mastodon",
-    "status": "error",
-    "candidates": 0,
-    "published": 0,
-    "error": "HTTP 522"
+    "status": "ok",
+    "candidates": 10,
+    "published": 1
   },
   {
     "identityId": "avalonia",
@@ -82,10 +79,9 @@
   {
     "identityId": "avalonia",
     "platform": "mastodon",
-    "status": "error",
-    "candidates": 0,
-    "published": 2,
-    "error": "HTTP 522"
+    "status": "ok",
+    "candidates": 16,
+    "published": 2
   },
   {
     "identityId": "khalid-abuhakmeh",
@@ -120,7 +116,7 @@
     "platform": "reddit",
     "status": "error",
     "error": "HTTP 422",
-    "published": 17
+    "published": 16
   },
   {
     "identityId": "hacker-news",
