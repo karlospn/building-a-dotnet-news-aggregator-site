@@ -1,5 +1,82 @@
 [
   {
+    "id": "2f1c16dd37d90a6b",
+    "identityId": "dotnet",
+    "author": ".NET",
+    "handle": "dot.net",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-14T17:00:01.078000+00:00",
+    "excerpt": ".NET 10 & 11 December 2026 updates include critical security fixes. .NET 8 & 9 are out of support—upgrade now to stay secure. 🔗 Check advisories, release notes, and downloads here: msft.it/63327xpv7W",
+    "postUrl": "https://bsky.app/profile/dot.net/post/3n4nfwixasu2k",
+    "externalUrl": "https://msft.it/63327xpv7W",
+    "topics": [
+      ".NET",
+      "Security"
+    ]
+  },
+  {
+    "id": "d42f994ac05b9e38",
+    "identityId": "shawn-wildermuth",
+    "author": "Shawn Wildermuth",
+    "handle": "wildermuth.com",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-14T16:30:23+00:00",
+    "excerpt": "Stories I like: Azure SQL Database vs SQL Server on Azure VM: Cost Comparison (2026)",
+    "postUrl": "https://bsky.app/profile/wildermuth.com/post/3n4nebk3dn42r",
+    "externalUrl": "https://dev.to/lingamsuyambu/azure-sql-database-vs-sql-server-on-azure-vm-cost-comparison-2026-5cfn",
+    "topics": [
+      ".NET",
+      "Azure",
+      "Data"
+    ],
+    "alsoOn": [
+      {
+        "platform": "mastodon",
+        "postUrl": "https://fosstodon.org/@shawnwildermuth/117785613008124459"
+      }
+    ]
+  },
+  {
+    "id": "39a59e0c5f2546bd",
+    "identityId": "shawn-wildermuth",
+    "author": "Shawn Wildermuth",
+    "handle": "wildermuth.com",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-14T15:59:10+00:00",
+    "excerpt": "ICYMI: From My Blog: Slowly Adapting AI for Code Generation #claude #ai #codegen",
+    "postUrl": "https://bsky.app/profile/wildermuth.com/post/3n4ncjpng222c",
+    "externalUrl": "https://blog.wildermuth.com/2026/12/10/slowly-adopting-ai-for-code-generation",
+    "topics": [
+      ".NET",
+      "AI"
+    ],
+    "alsoOn": [
+      {
+        "platform": "mastodon",
+        "postUrl": "https://fosstodon.org/@shawnwildermuth/117785490240284211"
+      },
+      {
+        "platform": "mastodon",
+        "postUrl": "https://fosstodon.org/@shawnwildermuth/117768265988850965"
+      }
+    ]
+  },
+  {
+    "id": "7ee5e411d9e74be4",
+    "identityId": "khalid-abuhakmeh",
+    "author": "Khalid Abuhakmeh",
+    "handle": "Khalid ⚡",
+    "platform": "mastodon",
+    "publishedAt": "2026-12-14T15:07:20+00:00",
+    "excerpt": "“Titanic captain insists it isn't sinking” @ nilay_patel https://www. theverge.com/podcast/1049447/s tack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+    "postUrl": "https://mastodon.social/@khalidabuhakmeh/117785286454774510",
+    "externalUrl": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+    "topics": [
+      ".NET",
+      "AI"
+    ]
+  },
+  {
     "id": "394aaf13df852312",
     "identityId": "shawn-wildermuth",
     "author": "Shawn Wildermuth",
@@ -60,27 +137,6 @@
       {
         "platform": "mastodon",
         "postUrl": "https://fosstodon.org/@shawnwildermuth/117768626450701153"
-      }
-    ]
-  },
-  {
-    "id": "35b2886f7ceda7cc",
-    "identityId": "shawn-wildermuth",
-    "author": "Shawn Wildermuth",
-    "handle": "wildermuth.com",
-    "platform": "bluesky",
-    "publishedAt": "2026-12-11T14:58:48+00:00",
-    "excerpt": "Slowly Adopting AI for Code Generation blog.wildermuth.com/...",
-    "postUrl": "https://bsky.app/profile/wildermuth.com/post/3n4fnqypz5r25",
-    "externalUrl": "https://blog.wildermuth.com/2026/12/10/slowly-adopting-ai-for-code-generation",
-    "topics": [
-      ".NET",
-      "AI"
-    ],
-    "alsoOn": [
-      {
-        "platform": "mastodon",
-        "postUrl": "https://fosstodon.org/@shawnwildermuth/117768265988850965"
       }
     ]
   },
@@ -156,89 +212,6 @@
       {
         "platform": "bluesky",
         "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n46drajehy2g"
-      },
-      {
-        "platform": "bluesky",
-        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n45p3u5tww23"
-      }
-    ]
-  },
-  {
-    "id": "cc49b05eee88b499",
-    "identityId": "shawn-wildermuth",
-    "author": "Shawn Wildermuth",
-    "handle": "wildermuth.com",
-    "platform": "bluesky",
-    "publishedAt": "2026-12-08T03:07:22.013000+00:00",
-    "excerpt": "Not a fan of AI at until I am: www.tiktok.com/t/ZPNv59JQF/",
-    "postUrl": "https://bsky.app/profile/wildermuth.com/post/3n44um3hbf22k",
-    "externalUrl": "https://www.tiktok.com/t/ZPNv59JQF",
-    "topics": [
-      ".NET",
-      "AI"
-    ]
-  },
-  {
-    "id": "5d1e62cd4a139692",
-    "identityId": "dotnet",
-    "author": ".NET",
-    "handle": "dot.net",
-    "platform": "bluesky",
-    "publishedAt": "2026-12-07T23:11:37.497000+00:00",
-    "excerpt": "Explore how to add semantic search to Jellyfin using the .NET AI stack, enabling mood-based media discovery even in scanned PDFs. Dive into the plugin, AI services, and vector search tech powering this open-source solution. Read more: msft.it/63327xTPC3",
-    "postUrl": "https://bsky.app/profile/dot.net/post/3n44hgkbcrd2c",
-    "externalUrl": "https://msft.it/63327xTPC3",
-    "topics": [
-      ".NET",
-      "AI"
-    ]
-  },
-  {
-    "id": "ba6bd788b75ed7c7",
-    "identityId": "dotnet",
-    "author": ".NET",
-    "handle": "dot.net",
-    "platform": "bluesky",
-    "publishedAt": "2026-12-07T22:31:01.550000+00:00",
-    "excerpt": "Join us for a deep dive into BlazorKit, an open-source project template for building real-world Blazor apps on .NET 11. Tune in tomorrow, Tuesday, December 8th at 10 am pacific for the next .NET Blazor Community Standup with Daniel Roth and Shaun Walker 🎬 msft.it/63328xrCJO",
-    "postUrl": "https://bsky.app/profile/dot.net/post/3n44f5xd4qj2g",
-    "externalUrl": "https://msft.it/63328xrCJO",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "12a8b3bd6eb6e296",
-    "identityId": "scott-hanselman",
-    "author": "Scott Hanselman",
-    "handle": "scott.hanselman.com",
-    "platform": "bluesky",
-    "publishedAt": "2026-12-07T17:14:28.083000+00:00",
-    "excerpt": "My talk with @markrussinovich.bsky.social from Microsoft Ignite is on YouTube! We cover frontier models, private local inference, agentic coding, autonomous system limits, where it fails, and how devs stay in control. www.youtube.com/watch?v=xovJ...",
-    "postUrl": "https://bsky.app/profile/scott.hanselman.com/post/3n43thvj4ds2k",
-    "externalUrl": "https://www.youtube.com/watch?v=xovJYj-tGnQ",
-    "topics": [
-      ".NET",
-      "AI"
-    ]
-  },
-  {
-    "id": "e974e301ba230aff",
-    "identityId": "shawn-wildermuth",
-    "author": "Shawn Wildermuth",
-    "handle": "wildermuth.com",
-    "platform": "bluesky",
-    "publishedAt": "2026-12-07T16:30:22+00:00",
-    "excerpt": "Stories I like: DEV Community => Search Results",
-    "postUrl": "https://bsky.app/profile/wildermuth.com/post/3n43qz2kp5q2k",
-    "externalUrl": "https://dev.to/search?utf8=%E2%9C%93&q=azure",
-    "topics": [
-      ".NET"
-    ],
-    "alsoOn": [
-      {
-        "platform": "mastodon",
-        "postUrl": "https://fosstodon.org/@shawnwildermuth/117745976746498978"
       }
     ]
   }

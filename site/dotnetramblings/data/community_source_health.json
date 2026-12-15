@@ -4,7 +4,7 @@
     "platform": "bluesky",
     "status": "ok",
     "candidates": 29,
-    "published": 2
+    "published": 1
   },
   {
     "identityId": "dotnet",
@@ -45,8 +45,8 @@
     "identityId": "shawn-wildermuth",
     "platform": "bluesky",
     "status": "ok",
-    "candidates": 9,
-    "published": 6
+    "candidates": 11,
+    "published": 5
   },
   {
     "identityId": "shawn-wildermuth",
@@ -87,8 +87,8 @@
     "identityId": "khalid-abuhakmeh",
     "platform": "mastodon",
     "status": "ok",
-    "candidates": 0,
-    "published": 0
+    "candidates": 1,
+    "published": 1
   },
   {
     "identityId": "brad-wilson",
@@ -102,7 +102,7 @@
     "platform": "bluesky",
     "status": "ok",
     "candidates": 7,
-    "published": 1
+    "published": 0
   },
   {
     "identityId": "david-fowler",
@@ -114,14 +114,13 @@
   {
     "identityId": "reddit-dotnet",
     "platform": "reddit",
-    "status": "error",
-    "error": "HTTP 422",
-    "published": 16
+    "status": "ok",
+    "published": 24
   },
   {
     "identityId": "hacker-news",
     "platform": "hacker-news",
     "status": "ok",
-    "published": 9
+    "published": 8
   }
 ]

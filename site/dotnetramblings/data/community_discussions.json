@@ -1,5 +1,163 @@
 [
   {
+    "id": "0918af47726de221",
+    "identityId": "reddit:Xenoprimate2",
+    "author": "Xenoprimate2",
+    "handle": "Xenoprimate2",
+    "platform": "reddit",
+    "publishedAt": "2026-12-15T03:00:34+00:00",
+    "excerpt": "OnlySpans: The advanced C# I used to make TinyFFR fast",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yl5tj6/onlyspans_the_advanced_c_i_used_to_make_tinyffr/",
+    "externalUrl": "https://benbowen.blog/post/advanced-csharp-used-to-make-tinyffr",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "c6277e4cc80385ad",
+    "identityId": "reddit:dbForge",
+    "author": "dbForge",
+    "handle": "dbForge",
+    "platform": "reddit",
+    "publishedAt": "2026-12-14T13:18:38+00:00",
+    "excerpt": "Building a C# MCP server for a database: start from scratch or use an existing sample?",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ykmqcy/building_a_c_mcp_server_for_a_database_start_from/",
+    "externalUrl": "https://www.devart.com/dotconnect",
+    "topics": [
+      ".NET",
+      "Data"
+    ]
+  },
+  {
+    "id": "6f4d896321c2198f",
+    "identityId": "reddit:FereshKh",
+    "author": "FereshKh",
+    "handle": "FereshKh",
+    "platform": "reddit",
+    "publishedAt": "2026-12-14T02:17:39+00:00",
+    "excerpt": "C# Series(Intermediate and Advanced)",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ykbmkm/c_seriesintermediate_and_advanced/",
+    "externalUrl": "https://youtube.com/playlist?list=PLZTs0JBNZMek&si=JVNqxq426ol51zDr",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "f1dd02950224561c",
+    "identityId": "reddit:Nanushu",
+    "author": "Nanushu",
+    "handle": "Nanushu",
+    "platform": "reddit",
+    "publishedAt": "2026-12-14T01:58:43+00:00",
+    "excerpt": "I built an open-source agents platform in C# to avoid fragmented tool sets, this is how it's built and what I've learned.",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ykb9g0/i_built_an_opensource_agents_platform_in_c_to/",
+    "externalUrl": "https://github.com/nanush-net/spondere",
+    "topics": [
+      ".NET",
+      "AI"
+    ]
+  },
+  {
+    "id": "a7e757069b630a8c",
+    "identityId": "reddit:somarajn",
+    "author": "somarajn",
+    "handle": "somarajn",
+    "platform": "reddit",
+    "publishedAt": "2026-12-13T16:30:50+00:00",
+    "excerpt": "I open-sourced Taskist, a task/bug tracker built on .NET 10 + EF Core 10 (MIT). Here's how it's put together",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yjywwv/i_opensourced_taskist_a_taskbug_tracker_built_on/",
+    "externalUrl": "https://github.com/Taskist/taskist",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "bb3e4fff67fe2269",
+    "identityId": "reddit:Darex97",
+    "author": "Darex97",
+    "handle": "Darex97",
+    "platform": "reddit",
+    "publishedAt": "2026-12-13T09:09:53+00:00",
+    "excerpt": "Browser audit logs into your own database",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yjqs48/browser_audit_logs_into_your_own_database/",
+    "externalUrl": "https://www.nuget.org/packages/AuditLogLib.AspNetCore",
+    "topics": [
+      ".NET",
+      "Data"
+    ]
+  },
+  {
+    "id": "94f6b60cd70eb0ff",
+    "identityId": "reddit:No-Laugh-8002",
+    "author": "No-Laugh-8002",
+    "handle": "No-Laugh-8002",
+    "platform": "reddit",
+    "publishedAt": "2026-12-13T05:58:17+00:00",
+    "excerpt": "Released Version 4.0.0 of my Non Boxing Unions Generator",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yjnriy/released_version_400_of_my_non_boxing_unions/",
+    "externalUrl": "https://www.nuget.org/packages/NonBoxingUnions.Generator/4.0.0",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "1cc08a4c8d5c7383",
+    "identityId": "reddit:No_Editor9595",
+    "author": "No_Editor9595",
+    "handle": "No_Editor9595",
+    "platform": "reddit",
+    "publishedAt": "2026-12-13T05:27:10+00:00",
+    "excerpt": "NativeSockets 1.8.0 – pure C# UDP sockets, no native binaries required",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yjn8uu/nativesockets_180_pure_c_udp_sockets_no_native/",
+    "externalUrl": "https://www.nuget.org/packages/NativeSockets/1.8.0",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "6aae45642bd4dd6f",
+    "identityId": "reddit:brminnick",
+    "author": "brminnick",
+    "handle": "brminnick",
+    "platform": "reddit",
+    "publishedAt": "2026-12-12T23:54:05+00:00",
+    "excerpt": ".NET MAUI Community Toolkit v18.0.0",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yjh6so/net_maui_community_toolkit_v1800/",
+    "externalUrl": "https://github.com/CommunityToolkit/Maui/releases",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "30cad7fa806f57f9",
+    "identityId": "reddit:ManIsTheMeasure1",
+    "author": "ManIsTheMeasure1",
+    "handle": "ManIsTheMeasure1",
+    "platform": "reddit",
+    "publishedAt": "2026-12-12T23:52:25+00:00",
+    "excerpt": "I created a drop-in ChatGPT-style AI component for .NET (WinForms and ASP.NET Core) and made it free for commercial use.",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yjh5lo/i_created_a_dropin_chatgptstyle_ai_component_for/",
+    "externalUrl": "https://github.com/cprtech/PlatoAIAssistantDemonstration",
+    "topics": [
+      ".NET",
+      "AI"
+    ]
+  },
+  {
+    "id": "2632c16e3aa17cb1",
+    "identityId": "reddit:Xenoprimate2",
+    "author": "Xenoprimate2",
+    "handle": "Xenoprimate2",
+    "platform": "reddit",
+    "publishedAt": "2026-12-12T23:36:58+00:00",
+    "excerpt": "TinyFFR (.NET 3D Rendering Lib) v1.1 now released with vast performance improvements specifically for Avalonia (& WPF)",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yjgv0i/tinyffr_net_3d_rendering_lib_v11_now_released/",
+    "externalUrl": "https://tinyffr.dev/changelog",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
     "id": "d67db6f4b985df1c",
     "identityId": "hacker-news:feldrim",
     "author": "feldrim",
@@ -14,32 +172,17 @@
     ]
   },
   {
-    "id": "c593241bac5eca3a",
-    "identityId": "reddit:Unlikely_Brief5833",
-    "author": "Unlikely_Brief5833",
-    "handle": "Unlikely_Brief5833",
+    "id": "f0eb53c81c8471b7",
+    "identityId": "reddit:adsfWEFSDF",
+    "author": "adsfWEFSDF",
+    "handle": "adsfWEFSDF",
     "platform": "reddit",
-    "publishedAt": "2026-12-12T08:53:40+00:00",
-    "excerpt": "NetWasm.UI 0.21: SSR and hydration, typed C# Web Workers, and headless components",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yizhbg/netwasmui_021_ssr_and_hydration_typed_c_web/",
-    "externalUrl": "https://github.com/matengo/NetWasm.UI/blob/main/docs/compatibility.md",
+    "publishedAt": "2026-12-12T17:36:25+00:00",
+    "excerpt": "Version 4 of my WinUI 3 file manager: .NET 8 to .NET 10 and a new file core",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yj96b8/version_4_of_my_winui_3_file_manager_net_8_to_net/",
+    "externalUrl": "https://www.sfiles.app/blog/s-files-pro-x-4",
     "topics": [
       ".NET"
-    ]
-  },
-  {
-    "id": "44c919cf52b0e521",
-    "identityId": "reddit:OkLead2859",
-    "author": "OkLead2859",
-    "handle": "OkLead2859",
-    "platform": "reddit",
-    "publishedAt": "2026-12-12T00:05:06+00:00",
-    "excerpt": "Chargehand — Open-source C# / .NET orchestrator for AI",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yiqc65/chargehand_opensource_c_net_orchestrator_for_ai/",
-    "externalUrl": "https://hrabovskyi.online/projects/chargehand",
-    "topics": [
-      ".NET",
-      "AI"
     ]
   },
   {
@@ -314,50 +457,6 @@
     "topics": [
       ".NET",
       "AI"
-    ]
-  },
-  {
-    "id": "e00048048362b537",
-    "identityId": "reddit:golden_radiance",
-    "author": "golden_radiance",
-    "handle": "golden_radiance",
-    "platform": "reddit",
-    "publishedAt": "2026-12-07T20:09:13+00:00",
-    "excerpt": "Osfx: a thin layer over .NET 11 and Aspire that I made for my coding agent. Feedback welcome",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yfd9i0/osfx_a_thin_layer_over_net_11_and_aspire_that_i/",
-    "externalUrl": "https://github.com/iosama/osfx-cli",
-    "topics": [
-      ".NET",
-      "AI"
-    ]
-  },
-  {
-    "id": "cb3a279c8883decd",
-    "identityId": "hacker-news:northlondoner",
-    "author": "northlondoner",
-    "handle": "northlondoner",
-    "platform": "hacker-news",
-    "publishedAt": "2026-12-07T16:44:04+00:00",
-    "excerpt": "C# NATS: C# AI and distributed computing",
-    "postUrl": "https://news.ycombinator.com/item?id=50797314",
-    "externalUrl": "https://github.com/nats-io/nats.net",
-    "topics": [
-      ".NET",
-      "AI"
-    ]
-  },
-  {
-    "id": "4dc1055f138dc33e",
-    "identityId": "reddit:sdrapkin",
-    "author": "sdrapkin",
-    "handle": "sdrapkin",
-    "platform": "reddit",
-    "publishedAt": "2026-12-07T15:45:14+00:00",
-    "excerpt": "Slug – a small .NET library for compact, human-friendly identifiers",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yf6fa5/slug_a_small_net_library_for_compact/",
-    "externalUrl": "https://github.com/sdrapkin/SecurityDriven.Slug",
-    "topics": [
-      ".NET"
     ]
   }
 ]
