@@ -1,5 +1,43 @@
 [
   {
+    "id": "awaescher/OllamaSharp:482274123",
+    "product": "OllamaSharp",
+    "version": "5.5.3",
+    "tagName": "5.5.3",
+    "changeType": "sdk-release",
+    "publishedAt": "2026-12-14T20:46:09+00:00",
+    "title": "OllamaSharp 5.5.3",
+    "summary": "fix(streaming): aborts immediately when CancellationToken fires by @jetelain in https://github.com/awaescher/OllamaSharp/pull/400 feat: add net11.0 target framework by @awaescher in https://github.com/awaescher/OllamaSharp/pull/402 Full Changelog:…",
+    "breaking": false,
+    "technologies": [
+      ".NET",
+      "Local Models",
+      "SDKs"
+    ],
+    "sourceUrl": "https://github.com/awaescher/OllamaSharp/releases/tag/5.5.3",
+    "repository": "awaescher/OllamaSharp",
+    "official": false
+  },
+  {
+    "id": "anthropics/anthropic-sdk-csharp:482236075",
+    "product": "Anthropic C# SDK",
+    "version": "13.21.0",
+    "tagName": "Anthropic-v13.21.0",
+    "changeType": "sdk-release",
+    "publishedAt": "2026-12-14T20:14:03+00:00",
+    "title": "Anthropic C# SDK 13.21.0",
+    "summary": "api: add skillid, messagebatchid and similar fields to delete responses and deprecate their id api: add allowonchatsandsessions to Project tag keys api: add chat and session tags to the usage and cost reports api: add Claude Meetings to the product filter of the usage and cost…",
+    "breaking": false,
+    "technologies": [
+      ".NET",
+      "Anthropic",
+      "SDKs"
+    ],
+    "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v13.21.0",
+    "repository": "anthropics/anthropic-sdk-csharp",
+    "official": true
+  },
+  {
     "id": "anthropics/anthropic-sdk-csharp:477097359",
     "product": "Anthropic C# SDK",
     "version": "13.20.0",
@@ -798,11 +836,11 @@
     "product": "Anthropic C# SDK",
     "version": "13.0.0",
     "tagName": "Anthropic-v13.0.0",
-    "changeType": "major-release",
+    "changeType": "sdk-release",
     "publishedAt": "2026-10-21T15:51:24+00:00",
     "title": "Anthropic C# SDK 13.0.0",
     "summary": "api: add support for new API version 2026-10-21 api: add a workspaceid filter and the usagetier scope type to list spend limits api: add support for new API version 2026-10-21 api: remove outdated system role note from messages description",
-    "breaking": true,
+    "breaking": false,
     "technologies": [
       ".NET",
       "Anthropic",
@@ -829,25 +867,6 @@
     ],
     "sourceUrl": "https://github.com/modelcontextprotocol/csharp-sdk/releases/tag/v2.3.0",
     "repository": "modelcontextprotocol/csharp-sdk",
-    "official": true
-  },
-  {
-    "id": "anthropics/anthropic-sdk-csharp:418935729",
-    "product": "Anthropic C# SDK",
-    "version": "12.60.0",
-    "tagName": "Anthropic-v12.60.0",
-    "changeType": "sdk-release",
-    "publishedAt": "2026-10-20T22:15:42+00:00",
-    "title": "Anthropic C# SDK 12.60.0",
-    "summary": "api: add org webhook endpoints and user profile enforcement events",
-    "breaking": false,
-    "technologies": [
-      ".NET",
-      "Anthropic",
-      "SDKs"
-    ],
-    "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v12.60.0",
-    "repository": "anthropics/anthropic-sdk-csharp",
     "official": true
   },
   {
