@@ -1,5 +1,67 @@
 [
   {
+    "id": "c3c45ad7503ce65e",
+    "identityId": "reddit:Single_Bumblebee_692",
+    "author": "Single_Bumblebee_692",
+    "handle": "Single_Bumblebee_692",
+    "platform": "reddit",
+    "publishedAt": "2026-12-16T07:47:12+00:00",
+    "excerpt": "I built a C# source generator that turns an existing ASP.NET Core API into an MCP server",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ym41rx/i_built_a_c_source_generator_that_turns_an/",
+    "externalUrl": "https://github.com/Kebechet/Api.ToMcp",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
+    "id": "40465ef97de827fb",
+    "identityId": "reddit:RemigiuszZalewski",
+    "author": "RemigiuszZalewski",
+    "handle": "RemigiuszZalewski",
+    "platform": "reddit",
+    "publishedAt": "2026-12-15T17:24:36+00:00",
+    "excerpt": "Why Your SQL Queries Are Slow (Database Indexes Explained with EF Core)",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yllvgn/why_your_sql_queries_are_slow_database_indexes/",
+    "externalUrl": "https://youtu.be/9bacCC_4xFY",
+    "topics": [
+      ".NET",
+      "Data"
+    ]
+  },
+  {
+    "id": "05b05a5e17d5fa79",
+    "identityId": "reddit:YardenPath",
+    "author": "YardenPath",
+    "handle": "YardenPath",
+    "platform": "reddit",
+    "publishedAt": "2026-12-15T17:01:10+00:00",
+    "excerpt": "Why my Postgres timestamp tests passed on a Mac and failed on Linux",
+    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yllaf7/why_my_postgres_timestamp_tests_passed_on_a_mac/",
+    "externalUrl": "https://www.jereme.net/writings/postgres-timestamp-precision-dotnet",
+    "topics": [
+      ".NET",
+      "Data"
+    ],
+    "alsoOn": [
+      {
+        "id": "3f96137fe99d92bf",
+        "identityId": "hacker-news:jeremee",
+        "author": "jeremee",
+        "handle": "jeremee",
+        "platform": "hacker-news",
+        "publishedAt": "2026-12-15T16:52:49+00:00",
+        "excerpt": "Postgres timestamp precision in .NET: from bug to AI guardrail",
+        "postUrl": "https://news.ycombinator.com/item?id=50907290",
+        "externalUrl": "https://www.jereme.net/writings/postgres-timestamp-precision-dotnet",
+        "topics": [
+          ".NET",
+          "AI",
+          "Data"
+        ]
+      }
+    ]
+  },
+  {
     "id": "0918af47726de221",
     "identityId": "reddit:Xenoprimate2",
     "author": "Xenoprimate2",
@@ -384,79 +446,6 @@
     "topics": [
       ".NET",
       "Security"
-    ]
-  },
-  {
-    "id": "94104a18194ffed9",
-    "identityId": "reddit:kantorcodes1",
-    "author": "kantorcodes1",
-    "handle": "kantorcodes1",
-    "platform": "reddit",
-    "publishedAt": "2026-12-08T22:30:32+00:00",
-    "excerpt": "Microsoft IIS / ASP.NET Framework: one unauthenticated request runs code on a default install (NemesIIS, CVE-2026-142748)",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yga98j/microsoft_iis_aspnet_framework_one/",
-    "externalUrl": "https://hol.org/blog/cve-2026-142748-nemesiis-iis-rce",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "c971fdeb1c95c30f",
-    "identityId": "hacker-news:praseodym",
-    "author": "praseodym",
-    "handle": "praseodym",
-    "platform": "hacker-news",
-    "publishedAt": "2026-12-08T20:40:56+00:00",
-    "excerpt": "NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET",
-    "postUrl": "https://news.ycombinator.com/item?id=50814270",
-    "externalUrl": "https://www.slcyber.io/research/nemesiis",
-    "topics": [
-      ".NET",
-      "Security"
-    ]
-  },
-  {
-    "id": "1f71ed5bd9764d9a",
-    "identityId": "reddit:ReelBolt",
-    "author": "ReelBolt",
-    "handle": "ReelBolt",
-    "platform": "reddit",
-    "publishedAt": "2026-12-08T20:36:53+00:00",
-    "excerpt": "OtioSharp 0.1.0: OpenTimelineIO bindings for .NET (no Python, native libs per RID)",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yg7n9m/otiosharp_010_opentimelineio_bindings_for_net_no/",
-    "externalUrl": "https://github.com/vecchiotom/otiosharp",
-    "topics": [
-      ".NET",
-      "Python"
-    ]
-  },
-  {
-    "id": "aa3c2e720c861728",
-    "identityId": "reddit:VegetableRadiant3965",
-    "author": "VegetableRadiant3965",
-    "handle": "VegetableRadiant3965",
-    "platform": "reddit",
-    "publishedAt": "2026-12-08T20:17:48+00:00",
-    "excerpt": "TypeScript, C# and Turbo Pascal with Anders Hejlsberg",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yg77qv/typescript_c_and_turbo_pascal_with_anders/",
-    "externalUrl": "https://newsletter.pragmaticengineer.com/p/typescript-c-and-turbo-pascal-with",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "876ed76bad37b590",
-    "identityId": "reddit:ManIsTheMeasure1",
-    "author": "ManIsTheMeasure1",
-    "handle": "ManIsTheMeasure1",
-    "platform": "reddit",
-    "publishedAt": "2026-12-08T15:47:31+00:00",
-    "excerpt": "I built a drop-in ChatGPT-style AI component for .NET (WinForms and ASP.NET Core) and made it free for commercial use.",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yg0gxq/i_built_a_dropin_chatgptstyle_ai_component_for/",
-    "externalUrl": "http://asp.net/",
-    "topics": [
-      ".NET",
-      "AI"
     ]
   }
 ]

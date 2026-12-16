@@ -174,45 +174,5 @@
     "topics": [
       ".NET"
     ]
-  },
-  {
-    "id": "a362dabc8ed9bbaf",
-    "identityId": "tanner-gooding",
-    "author": "Tanner Gooding",
-    "handle": "tannergooding.bsky.social",
-    "platform": "bluesky",
-    "publishedAt": "2026-12-08T23:58:12.809000+00:00",
-    "excerpt": "After more than 14 years with the .NET team in one capacity or another, I’ve decided to take the voluntary exit offer. My last day at Microsoft will be Dec 31, 2026 lnkd.in/p/gA9uhWKJ",
-    "postUrl": "https://bsky.app/profile/tannergooding.bsky.social/post/3n472irhvbs23",
-    "externalUrl": "https://lnkd.in/p/gA9uhWKJ",
-    "topics": [
-      ".NET"
-    ],
-    "alsoOn": [
-      {
-        "platform": "mastodon",
-        "postUrl": "https://dotnet.social/@tannergooding/117753398832101266"
-      }
-    ]
-  },
-  {
-    "id": "4b3f97972f49b241",
-    "identityId": "avalonia",
-    "author": "Avalonia UI",
-    "handle": "Avalonia UI",
-    "platform": "mastodon",
-    "publishedAt": "2026-12-08T17:11:24+00:00",
-    "excerpt": "Tomorrow we open Avalonia Conf 2026 with a keynote from Mike James, CEO of Avalonia UI, on where Avalonia stands today and what comes next. Join us at 09:15 CET. Free and online, Wednesday 9 December. Sign up at https:// avaloniaui.net/conf",
-    "postUrl": "https://dotnet.social/@avaloniaui/117751800455384757",
-    "externalUrl": "https://avaloniaui.net/conf",
-    "topics": [
-      ".NET"
-    ],
-    "alsoOn": [
-      {
-        "platform": "bluesky",
-        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n46drajehy2g"
-      }
-    ]
   }
 ]
