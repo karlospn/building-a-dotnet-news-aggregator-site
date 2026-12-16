@@ -1,5 +1,24 @@
 [
   {
+    "id": "anthropics/anthropic-sdk-csharp:485133461",
+    "product": "Anthropic C# SDK",
+    "version": "13.22.0",
+    "tagName": "Anthropic-v13.22.0",
+    "changeType": "deprecation",
+    "publishedAt": "2026-12-16T16:44:27+00:00",
+    "title": "Anthropic C# SDK 13.22.0",
+    "summary": "api: add IAM user and root user caller types for Amazon Bedrock api: add plugin IDs to organization plugin analytics api: add support for telemetry destinations outside beta api: remove deprecated fields from beta telemetry destinations The beta telemetry destinations resource no…",
+    "breaking": true,
+    "technologies": [
+      ".NET",
+      "Anthropic",
+      "SDKs"
+    ],
+    "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v13.22.0",
+    "repository": "anthropics/anthropic-sdk-csharp",
+    "official": true
+  },
+  {
     "id": "awaescher/OllamaSharp:482274123",
     "product": "OllamaSharp",
     "version": "5.5.3",
@@ -828,25 +847,6 @@
       "SDKs"
     ],
     "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v13.1.0",
-    "repository": "anthropics/anthropic-sdk-csharp",
-    "official": true
-  },
-  {
-    "id": "anthropics/anthropic-sdk-csharp:419753839",
-    "product": "Anthropic C# SDK",
-    "version": "13.0.0",
-    "tagName": "Anthropic-v13.0.0",
-    "changeType": "sdk-release",
-    "publishedAt": "2026-10-21T15:51:24+00:00",
-    "title": "Anthropic C# SDK 13.0.0",
-    "summary": "api: add support for new API version 2026-10-21 api: add a workspaceid filter and the usagetier scope type to list spend limits api: add support for new API version 2026-10-21 api: remove outdated system role note from messages description",
-    "breaking": false,
-    "technologies": [
-      ".NET",
-      "Anthropic",
-      "SDKs"
-    ],
-    "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v13.0.0",
     "repository": "anthropics/anthropic-sdk-csharp",
     "official": true
   },
