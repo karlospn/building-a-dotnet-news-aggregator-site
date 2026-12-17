@@ -9,13 +9,12 @@
   <span class="sr-only">Search</span>
   <input type="search" data-news-search placeholder="{{ $placeholder }}">
 </label>
-<details class="filter-disclosure" open>
+<details class="filter-disclosure">
   <summary>
     <span>{{ $label }}</span>
     <span class="filter-disclosure__hint">Refine results</span>
   </summary>
   <div class="discovery-panel" data-discovery-controls>
-    <span class="toolbar-label">{{ $label }}</span>
   {{ if not $videoOnly }}
     <label class="select-control">
       <span>Type</span>
@@ -30,9 +29,9 @@
     <label class="select-control">
       <span>Coverage</span>
       <select data-relevance-select>
-        <option value="dotnet" selected>Building AI with .NET</option>
+        <option value="dotnet">Building AI with .NET</option>
         <option value="general">Broader AI news</option>
-        <option value="all">All AI coverage</option>
+        <option value="all" selected>All AI coverage</option>
       </select>
     </label>
     <label class="select-control ai-subtopic-control">

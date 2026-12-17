@@ -56,10 +56,11 @@
   };
 
   const setButtonFeedback = function (button, message) {
-    const originalText = button.textContent;
-    button.textContent = message;
+    const label = button.querySelector("[data-action-label]") || button;
+    const originalText = label.textContent;
+    label.textContent = message;
     window.setTimeout(function () {
-      button.textContent = originalText;
+      label.textContent = originalText;
     }, 1500);
   };
 
@@ -167,16 +168,24 @@
               <button type="button" data-bookmark aria-label="Bookmark ${escapeHtml(item.title)}">☆</button>
               <details class="share-control">
                 <summary aria-label="More actions">•••</summary>
-                <div class="share-menu">
+                <div class="share-menu" role="group" aria-label="Story actions">
                   <div class="share-menu__header">
-                    <strong>Share</strong>
-                    <button type="button" data-close-share aria-label="Close share menu">×</button>
+                    <strong>Story actions</strong>
+                    <button type="button" data-close-share aria-label="Close story actions">×</button>
                   </div>
-                  <a href="https://www.linkedin.com/sharing/share-offsite/?url=${encodedLink}" target="_blank" rel="noopener">LinkedIn</a>
-                  <a href="https://twitter.com/intent/tweet?url=${encodedLink}&text=${encodedTitle}" target="_blank" rel="noopener">X</a>
-                  <a href="mailto:?subject=${encodedTitle}&body=${encodedLink}">Email</a>
-                  <button type="button" data-copy-link>Copy link</button>
-                  <button type="button" data-hide-source>Hide ${escapeHtml(source)}</button>
+                  <button type="button" class="share-menu__copy" data-copy-link>
+                    <svg class="share-menu__icon" aria-hidden="true"><use href="#copy"></use></svg>
+                    <span data-action-label aria-live="polite">Copy link</span>
+                  </button>
+                  <p class="share-menu__label">Share via</p>
+                  <div class="share-menu__links">
+                    <a href="https://www.linkedin.com/sharing/share-offsite/?url=${encodedLink}" target="_blank" rel="noopener"><svg class="share-menu__icon" aria-hidden="true"><use href="#linkedin"></use></svg><span>LinkedIn</span></a>
+                    <a href="https://twitter.com/intent/tweet?url=${encodedLink}&text=${encodedTitle}" target="_blank" rel="noopener"><span class="share-menu__icon share-menu__icon--letter" aria-hidden="true">X</span><span>X</span></a>
+                    <a href="mailto:?subject=${encodedTitle}&body=${encodedLink}"><svg class="share-menu__icon" aria-hidden="true"><use href="#mail"></use></svg><span>Email</span></a>
+                  </div>
+                  <div class="share-menu__source">
+                    <button type="button" data-hide-source><span class="share-menu__icon share-menu__icon--letter" aria-hidden="true">−</span><span>Hide ${escapeHtml(source)}</span></button>
+                  </div>
                 </div>
               </details>
             </div>
@@ -193,26 +202,84 @@
     }
   }, true);
 
+  let activeShare = null;
+  let shareMenuSequence = 0;
+  const closeShareControl = function (control) {
+    if (!control) return;
+    control.open = false;
+    if (!activeShare || activeShare.control !== control) return;
+    const { menu, summary } = activeShare;
+    const restoreFocus = menu.contains(document.activeElement);
+    control.appendChild(menu);
+    menu.classList.remove("share-menu--floating");
+    ["top", "left", "max-height", "max-width"].forEach(function (property) {
+      menu.style.removeProperty(property);
+    });
+    activeShare = null;
+    if (restoreFocus && summary.isConnected) summary.focus({ preventScroll: true });
+  };
+  const closeShareMenus = function (except) {
+    if (activeShare && activeShare.control !== except) closeShareControl(activeShare.control);
+    document.querySelectorAll(".share-control[open]").forEach(function (control) {
+      if (control !== except) closeShareControl(control);
+    });
+  };
+  const shareControlForAction = function (element) {
+    return element.closest(".share-control")
+      || (activeShare && activeShare.menu.contains(element) ? activeShare.control : null);
+  };
+  const storyCardForAction = function (element) {
+    return element.closest("[data-news-card]")
+      || (activeShare && activeShare.menu.contains(element) ? activeShare.card : null);
+  };
+  document.addEventListener("toggle", function (event) {
+    const control = event.target;
+    if (!(control instanceof HTMLDetailsElement) || !control.matches(".share-control")) return;
+    if (!control.open) {
+      closeShareControl(control);
+      return;
+    }
+    if (activeShare && activeShare.control === control) return;
+    closeShareMenus(control);
+    const menu = control.querySelector(".share-menu");
+    const summary = control.querySelector("summary");
+    const card = control.closest("[data-news-card]");
+    if (!menu || !summary || !card) return;
+    menu.id = menu.id || `story-actions-${++shareMenuSequence}`;
+    summary.setAttribute("aria-controls", menu.id);
+    activeShare = { control, menu, summary, card };
+    // Escape card clipping and hover-created positioning contexts.
+    document.body.appendChild(menu);
+    menu.classList.add("share-menu--floating");
+    const margin = 16;
+    const viewportWidth = document.documentElement.clientWidth || window.innerWidth;
+    const viewportHeight = window.innerHeight;
+    menu.style.maxWidth = `${Math.max(0, viewportWidth - margin * 2)}px`;
+    menu.style.maxHeight = `${Math.max(0, viewportHeight - margin * 2)}px`;
+    const anchor = summary.getBoundingClientRect();
+    const bounds = menu.getBoundingClientRect();
+    const left = Math.max(margin, Math.min(anchor.right - bounds.width, viewportWidth - bounds.width - margin));
+    const preferredTop = anchor.top >= bounds.height + margin + 8
+      ? anchor.top - bounds.height - 8
+      : anchor.bottom + 8;
+    const top = Math.max(margin, Math.min(preferredTop, viewportHeight - bounds.height - margin));
+    menu.style.left = `${left}px`;
+    menu.style.top = `${top}px`;
+    const firstAction = menu.querySelector("[data-copy-link]");
+    if (firstAction) firstAction.focus({ preventScroll: true });
+  }, true);
+  window.addEventListener("resize", function () { closeShareMenus(); });
+  document.addEventListener("scroll", function (event) {
+    if (activeShare && event.target instanceof Node && activeShare.menu.contains(event.target)) return;
+    closeShareMenus();
+  }, true);
+
   const mediaQuery = function (query) {
     return typeof window.matchMedia === "function"
       ? window.matchMedia(query)
       : { matches: false };
   };
   const reducedMotion = mediaQuery("(prefers-reduced-motion: reduce)");
-  const mobileViewport = mediaQuery("(max-width: 620px)");
-  const filterDisclosures = Array.from(
-    document.querySelectorAll(".filter-disclosure")
-  );
-  const syncFilterDisclosures = function () {
-    filterDisclosures.forEach(function (disclosure) {
-      disclosure.open = !mobileViewport.matches;
-    });
-  };
-  syncFilterDisclosures();
-  if (mobileViewport.addEventListener) {
-    mobileViewport.addEventListener("change", syncFilterDisclosures);
-  }
-
   const scrollToGrid = function (grid) {
     grid.scrollIntoView({
       behavior: reducedMotion.matches ? "auto" : "smooth",
@@ -393,13 +460,14 @@
       date.setUTCHours(0, 0, 0, 0);
       return date.toISOString().slice(0, 10);
     };
+    const currentWeek = weekKey(Date.now());
 
     const populateWeeks = function (items) {
       if (!weekSelect) return;
       const weeks = Array.from(
         new Set(items.map(function (item) {
           return weekKey(item.date);
-        }).filter(Boolean))
+        }).filter(function (week) { return week && week < currentWeek; }))
       ).sort().reverse();
       const requestedWeek = new URLSearchParams(location.search).get("week");
       selectedWeek = weeks.includes(requestedWeek) ? requestedWeek : weeks[0] || null;
@@ -417,6 +485,8 @@
         return `<option value="${week}">${escapeHtml(label)}</option>`;
       }).join("");
       if (selectedWeek) weekSelect.value = selectedWeek;
+      weekSelect.disabled = weeks.length === 0;
+      if (!weeks.length) weekSelect.innerHTML = '<option value="">No previous weeks available</option>';
     };
 
     const populateAISubtopics = function (items) {
@@ -475,6 +545,7 @@
         matchesType &&
         (activeTopic === "all" || topics.includes(activeTopic)) &&
         (activeAISubtopic === "all" || aiSubtopics.includes(activeAISubtopic)) &&
+        (!weekSelect || weekKey(item.date) < currentWeek) &&
         (!selectedWeek || weekKey(item.date) === selectedWeek) &&
         (!showNew || new Date(item.date).getTime() > visitBaseline) &&
         (!query || text.includes(query)) &&
@@ -507,6 +578,7 @@
     };
 
     const renderArchive = function () {
+      closeShareMenus();
       const matches = archiveItems.filter(matchesFilters);
       if (grid.dataset.prioritizeDotnet === "true" && discoveryFilters.relevance === "all") {
         matches.sort(function (a, b) { return Number(b.aiRelevance === "dotnet") - Number(a.aiRelevance === "dotnet"); });
@@ -560,6 +632,7 @@
     };
 
     const updateCards = function () {
+      closeShareMenus();
       updateFilterControls();
       if (archiveItems) {
         renderArchive();
@@ -623,11 +696,9 @@
       }
       const closeShareButton = event.target.closest("[data-close-share]");
       if (closeShareButton) {
-        closeShareButton.closest("details").open = false;
-      } else if (!event.target.closest(".share-control")) {
-        document.querySelectorAll(".share-control[open]").forEach(function (menu) {
-          menu.open = false;
-        });
+        closeShareControl(shareControlForAction(closeShareButton));
+      } else if (!event.target.closest(".share-control, .share-menu")) {
+        closeShareMenus();
       }
 
       const closeSettingsButton = event.target.closest("[data-close-settings]");
@@ -700,7 +771,7 @@
 
       const hideButton = event.target.closest("[data-hide-source]");
       if (hideButton) {
-        const source = hideButton.closest("[data-news-card]").dataset.source;
+        const source = storyCardForAction(hideButton).dataset.source;
         hiddenSources.add(source);
         storage.set("newsHiddenSources", Array.from(hiddenSources));
         updateCards();
@@ -708,12 +779,13 @@
 
       const copyButton = event.target.closest("[data-copy-link]");
       if (copyButton) {
-        const card = copyButton.closest("[data-news-card]");
+        const card = storyCardForAction(copyButton);
+        const control = shareControlForAction(copyButton);
         copyLink(card.dataset.url).then(function (copied) {
           setButtonFeedback(copyButton, copied ? "Copied" : "Copy failed");
           if (copied) {
             window.setTimeout(function () {
-              copyButton.closest("details").open = false;
+              closeShareControl(control);
             }, 800);
           }
         });
@@ -755,9 +827,7 @@
 
     document.addEventListener("keydown", function (event) {
       if (event.key === "Escape") {
-        document.querySelectorAll(".share-control[open]").forEach(function (menu) {
-          menu.open = false;
-        });
+        closeShareMenus();
         document.querySelectorAll(".browser-settings[open]").forEach(function (settings) {
           settings.open = false;
         });

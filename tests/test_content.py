@@ -4,7 +4,7 @@ import shutil
 import subprocess
 import tempfile
 import unittest
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
@@ -65,7 +65,7 @@ class ShareLinkTests(unittest.TestCase):
             for _, title, link, thumbnail in stories:
                 with self.subTest(title=title):
                     shares = {
-                        anchor.get_text(): parse_qs(urlsplit(anchor["href"]).query)
+                        anchor.select_one("span:not([aria-hidden])").get_text(): parse_qs(urlsplit(anchor["href"]).query)
                         for anchor in cards[link].select(".share-menu a")
                     }
                     self.assertEqual(shares["LinkedIn"], {"url": [link]})
@@ -73,6 +73,10 @@ class ShareLinkTests(unittest.TestCase):
                     self.assertEqual(shares["Email"], {"subject": [title], "body": [link]})
                     expected_image = "/images/topics/dotnet.svg" if "gravatar.com" in thumbnail else thumbnail
                     self.assertEqual(cards[link].select_one("img")["src"], expected_image)
+                    menu = cards[link].select_one(".share-menu")
+                    self.assertEqual(menu.select_one(".share-menu__header strong").get_text(), "Story actions")
+                    self.assertTrue(menu.select_one(":scope > button").has_attr("data-copy-link"))
+                    self.assertIsNotNone(menu.select_one(".share-menu__source [data-hide-source]"))
 
 
 @unittest.skipUnless(shutil.which("hugo"), "Hugo is required to build discovery archives")
@@ -158,18 +162,62 @@ class DiscoveryArchiveTests(unittest.TestCase):
                 partials / "discovery-controls.html",
             )
             (site / "layouts" / "index.html").write_text(
-                '{{ partial "discovery-controls" (dict "label" "Filters") }}',
+                '{{ partial "discovery-controls" (dict "label" "Filters" "showAISubtopics" true) }}',
                 encoding="utf-8",
             )
             result = subprocess.run(["hugo", "--source", str(site)], capture_output=True, text=True)
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
             html = BeautifulSoup((site / "public" / "index.html").read_text(), "html.parser")
             self.assertEqual(len(html.select("[data-news-search]")), 1)
+            self.assertFalse(html.select_one(".filter-disclosure").has_attr("open"))
+            self.assertEqual(html.select_one("[data-relevance-select] option[selected]")["value"], "all")
             for selector in ("[data-news-search]", "[data-active-filters]", "[data-archive-status]"):
                 with self.subTest(selector=selector):
                     self.assertIsNone(html.select_one(selector).find_parent("details"))
             self.assertIsNotNone(html.select_one("[data-clear-filters]"))
             self.assertIsNotNone(html.select_one("[data-archive-retry]"))
+
+    def test_weekly_fallback_and_structured_data_show_the_previous_calendar_week(self):
+        now = datetime.now(timezone.utc)
+        monday = now.replace(hour=0, minute=0, second=0, microsecond=0) - timedelta(days=now.weekday())
+        with tempfile.TemporaryDirectory() as directory:
+            site = Path(directory)
+            (site / "hugo.toml").write_text('baseURL = "https://example.org/"\ntitle = "Test"\n')
+            partials = site / "layouts" / "partials"
+            partials.mkdir(parents=True)
+            for name in ("week-start", "news-card", "story-thumbnail", "discovery-controls", "discovery-archive", "seo-structured-data"):
+                shutil.copyfile(
+                    f"site/dotnetramblings/layouts/partials/{name}.html",
+                    partials / f"{name}.html",
+                )
+            (site / "layouts" / "_default").mkdir()
+            (site / "layouts" / "_default" / "baseof.html").write_text(
+                '<html><head>{{ partial "seo-structured-data" . }}</head><body>{{ block "main" . }}{{ end }}</body></html>',
+                encoding="utf-8",
+            )
+            (site / "layouts" / "digest").mkdir()
+            shutil.copyfile("site/dotnetramblings/layouts/digest/list.html", site / "layouts" / "digest" / "list.html")
+            (site / "content" / "digest").mkdir(parents=True)
+            (site / "content" / "digest" / "_index.md").write_text('---\ntitle: Weekly archive\n---\n')
+            content = site / "content" / "post"
+            content.mkdir()
+            for title, date in (("Current week", now), ("Previous week", monday - timedelta(days=1)), ("Older week", monday - timedelta(days=8))):
+                metadata = {
+                    "title": title, "date": date.isoformat(), "link": f"https://example.com/{title.replace(' ', '-')}",
+                    "topics": [".NET"], "contentType": "article",
+                }
+                (content / f"{title.replace(' ', '-')}.md").write_text(
+                    f"---\n{json.dumps(metadata)}\n---\nSummary",
+                    encoding="utf-8",
+                )
+            (site / "static").mkdir()
+            (site / "static" / "archive.json").write_text("[]")
+            result = subprocess.run(["hugo", "--source", str(site)], capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            html = BeautifulSoup((site / "public" / "digest" / "index.html").read_text(encoding="utf-8"), "html.parser")
+            self.assertEqual([card.get_text(strip=True) for card in html.select(".news-card h3")], ["Previous week"])
+            graph = json.loads(html.select_one('script[type="application/ld+json"]').string)
+            self.assertEqual([item["name"] for item in graph["@graph"][0]["itemListElement"]], ["Previous week"])
 
 
 class GeneratedContentTests(unittest.TestCase):

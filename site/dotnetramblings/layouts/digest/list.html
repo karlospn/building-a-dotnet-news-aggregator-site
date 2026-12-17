@@ -1,19 +1,22 @@
 {{ define "main" }}
   {{- $sections := slice "post" "videos" }}
-  {{- $cutoff := now.AddDate 0 0 -7 }}
+  {{- $weekStart := partial "week-start" now }}
+  {{- $cutoff := $weekStart.AddDate 0 0 -7 }}
   {{- $all := where site.RegularPages "Section" "in" $sections }}
   {{- $recent := where $all "Date" "ge" $cutoff }}
+  {{- $recent = where $recent "Date" "lt" $weekStart }}
   {{- $recent = sort $recent "Date" "desc" }}
   <div class="news-shell wrap">
     <header class="directory-header">
       <p class="eyebrow">Up to 180 days of history</p>
-      <h1>Browse by week</h1>
+      <h1>Browse previous weeks</h1>
+      <p>Find older articles and videos by week. For this week's news, visit <a href="/">Home</a>.</p>
       <p><span data-digest-count>{{ len $recent }}</span> articles and videos in the selected week.</p>
     </header>
     <div class="week-picker">
       <label for="week-select">Choose a week</label>
       <select id="week-select" data-week-select>
-        <option>Loading available weeks…</option>
+        <option>Loading previous weeks…</option>
       </select>
     </div>
     {{ partial "discovery-controls" (dict "label" "Filter this week" "placeholder" "Search this week") }}

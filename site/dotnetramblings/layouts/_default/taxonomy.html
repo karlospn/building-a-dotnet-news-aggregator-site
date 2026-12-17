@@ -6,7 +6,6 @@
   {{- end }}
   {{- $isAI := eq .Title "AI" }}
   {{- $allCount := len $pages }}
-  {{- if $isAI }}{{ $pages = where $pages "Params.aiRelevance" "dotnet" }}{{ end }}
   <div class="news-shell wrap">
     <header class="directory-header{{ if $isAI }} ai-hub-header{{ end }}">
       <p class="eyebrow">{{ if $isAI }}Practical AI engineering{{ else }}.NET community topic{{ end }}</p>
@@ -28,7 +27,7 @@
           <span><span data-hub-item-count>{{ $allCount }}</span> items across all AI coverage</span>
         </div>
         <div class="hub-section__body">
-          <p class="hub-section__description">Start with AI applied to .NET. Switch Coverage to explore broader AI news, or search up to 180 days of articles and videos. Video length and format filters show videos only.</p>
+          <p class="hub-section__description">Browse all AI coverage, or use Coverage to focus on building AI with .NET. Search up to 180 days of articles and videos. Video length and format filters show videos only.</p>
     {{ end }}
     {{ partial "discovery-controls" (dict
       "topicLocked" true
@@ -40,7 +39,7 @@
       Showing <span id="rendered-count">{{ math.Min 24 (len $pages) }}</span>
       of <span id="visible-count">{{ len $pages }}</span> <span id="result-label">stories</span>
     </p>
-    <div class="news-grid" id="news-grid" data-archive-url="{{ partialCached "discovery-archive" (dict "scope" "topic" "topic" .Title) "topic" .Title }}" data-page-size="24" data-topic-scope="{{ .Title | urlize }}" {{ if $isAI }}data-default-relevance="dotnet"{{ end }}>
+    <div class="news-grid" id="news-grid" data-archive-url="{{ partialCached "discovery-archive" (dict "scope" "topic" "topic" .Title) "topic" .Title }}" data-page-size="24" data-topic-scope="{{ .Title | urlize }}">
       {{ range first 24 $pages }}
         {{ partial "news-card" (dict "page" .) }}
       {{ end }}

@@ -1,6 +1,6 @@
 {{- $scope := .scope | default "all" }}
 {{- $topic := .topic | default "" }}
-{{- $archive := readFile "static/archive.json" | unmarshal }}
+{{- $archive := resources.FromString "discovery-source.json" (readFile "static/archive.json") | unmarshal }}
 {{- $items := slice }}
 {{- range $archive }}
   {{- $topics := .topics | default slice }}

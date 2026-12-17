@@ -1,0 +1,4 @@
+{{- $date := .UTC }}
+{{- $midnight := time.AsTime ($date.Format "2006-01-02") }}
+{{- $offsets := dict "Monday" 0 "Tuesday" 1 "Wednesday" 2 "Thursday" 3 "Friday" 4 "Saturday" 5 "Sunday" 6 }}
+{{- return ($midnight.AddDate 0 0 (int (mul -1 (index $offsets ($date.Format "Monday"))))) }}

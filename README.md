@@ -16,11 +16,13 @@ The site is automatically updated every 3 hours with the latest news from variou
 
 Hugo builds fingerprinted discovery indexes for Home, Videos, and each topic, excluding unrelated stories and unused metadata. Weekly browsing uses the complete discovery index. Full summaries remain searchable, and the original metadata archive is retained for content maintenance.
 
+Weekly is an archive for older articles and videos. It lists previous calendar weeks (Monday to Sunday, UTC), omits the current week, and opens on the most recent previous week with available content.
+
 There is also a lot of interesting .NET content on YouTube, so the site contains a dedicated videos section. This section is scheduled to update once every day at 07:15 UTC with recent videos. GitHub Actions schedules are best-effort and can start later than the configured time.
 
 Readers can filter by topic and content type, bookmark stories, hide sources, track read items, and choose a compact layout. These preferences stay in the browser and require no account. The complete site exposes a free RSS feed from the navigation bar.
 
-The AI hub opens with **Building AI with .NET** coverage, with broader AI news available through the Coverage filter. Videos prioritize .NET content and can be filtered by language, duration, and format. Audio language comes from YouTube when supplied; otherwise a conservative text estimate is labeled as estimated, or left unknown. Formats are inferred from descriptions and duration. The AI learning paths include prerequisites, estimated effort, ordered exercises, and review dates.
+The AI hub opens with **All AI coverage**, with **Building AI with .NET** available through the Coverage filter. Videos prioritize .NET content and can be filtered by language, duration, and format. Audio language comes from YouTube when supplied; otherwise a conservative text estimate is labeled as estimated, or left unknown. Formats are inferred from descriptions and duration. The AI learning paths include prerequisites, estimated effort, ordered exercises, and review dates.
 
 The **Community Pulse** page collects technical links from selected .NET accounts on Bluesky and Mastodon, up to four external links per day from r/dotnet, and Hacker News stories with an external link, a .NET term in the title, and at least one comment. It covers the past seven days and excludes discussion links already featured in the news or shared by selected accounts. When Reddit and Hacker News discuss the same link or GitHub project, one card links to both threads and appears under either platform filter.
 

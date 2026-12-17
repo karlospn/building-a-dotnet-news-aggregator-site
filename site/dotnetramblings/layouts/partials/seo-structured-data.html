@@ -5,7 +5,9 @@
   {{- $pages = .Pages }}
 {{- else if eq .Section "digest" }}
   {{- $all := where site.RegularPages "Section" "in" (slice "post" "videos") }}
-  {{- $pages = where $all "Date" "ge" (now.AddDate 0 0 -7) }}
+  {{- $weekStart := partial "week-start" now }}
+  {{- $pages = where $all "Date" "ge" ($weekStart.AddDate 0 0 -7) }}
+  {{- $pages = where $pages "Date" "lt" $weekStart }}
 {{- else if and (eq .Data.Plural "topics") (ne .Title "Topics") }}
   {{- $pages = .Pages }}
 {{- end }}
