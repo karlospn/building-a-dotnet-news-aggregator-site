@@ -1,0 +1,28 @@
+{{- $scope := .scope | default "all" }}
+{{- $topic := .topic | default "" }}
+{{- $archive := readFile "static/archive.json" | unmarshal }}
+{{- $items := slice }}
+{{- range $archive }}
+  {{- $topics := .topics | default slice }}
+  {{- $include := true }}
+  {{- if eq $scope "home" }}
+    {{- $include = or (not (in $topics "AI")) (in $topics ".NET") }}
+  {{- else if eq $scope "videos" }}
+    {{- $include = eq .contentType "video" }}
+  {{- else if eq $scope "topic" }}
+    {{- $include = in $topics $topic }}
+  {{- end }}
+  {{- if $include }}
+    {{- $item := dict }}
+    {{- range $key, $value := . }}
+      {{- if not (in (slice "sourceUrl" "rank" "whyItMatters") $key) }}
+        {{- $item = merge $item (dict $key $value) }}
+      {{- end }}
+    {{- end }}
+    {{- $items = $items | append $item }}
+  {{- end }}
+{{- end }}
+{{- $name := $scope }}
+{{- if eq $scope "topic" }}{{ $name = printf "topic-%s" ($topic | urlize) }}{{ end }}
+{{- $resource := resources.FromString (printf "archives/%s.json" $name) ($items | jsonify) | fingerprint }}
+{{- return $resource.RelPermalink }}

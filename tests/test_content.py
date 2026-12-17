@@ -1,12 +1,129 @@
 import glob
 import json
+import shutil
+import subprocess
+import tempfile
 import unittest
 from datetime import datetime
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 
 import yaml
+from bs4 import BeautifulSoup
 
 from common import canonicalize_url, normalize_title, normalize_title_key, parse_yml_files
+
+
+@unittest.skipUnless(shutil.which("hugo"), "Hugo is required to render share links")
+class ShareLinkTests(unittest.TestCase):
+    def test_rendered_share_links_round_trip_urls_and_titles(self):
+        stories = [
+            ("post", "C# + .NET: RAG & agents", "https://example.com/c%23?tag=.NET&next=a%2Bb#setup"),
+            ("videos", 'Caf\u00e9: "tips" + 100%', "https://example.com/watch?v=abc&title=caf%C3%A9"),
+        ]
+        with tempfile.TemporaryDirectory() as directory:
+            site = Path(directory)
+            (site / "hugo.toml").write_text(
+                'baseURL = "https://example.org/"\n', encoding="utf-8"
+            )
+            partials = site / "layouts" / "partials"
+            partials.mkdir(parents=True)
+            shutil.copyfile(
+                "site/dotnetramblings/layouts/partials/news-card.html",
+                partials / "news-card.html",
+            )
+            (site / "layouts" / "index.html").write_text(
+                '{{ range site.RegularPages }}{{ partial "news-card" (dict "page" .) }}{{ end }}',
+                encoding="utf-8",
+            )
+            for section, title, link in stories:
+                content = site / "content" / section
+                content.mkdir(parents=True)
+                metadata = {"title": title, "link": link, "date": "2026-12-17"}
+                (content / "story.md").write_text(
+                    f"---\n{json.dumps(metadata)}\n---\nA technical summary.",
+                    encoding="utf-8",
+                )
+            result = subprocess.run(
+                ["hugo", "--source", str(site), "--environment", "development"],
+                capture_output=True, text=True,
+            )
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            html = BeautifulSoup(
+                (site / "public" / "index.html").read_text(encoding="utf-8"),
+                "html.parser",
+            )
+            cards = {card["data-url"]: card for card in html.select("[data-news-card]")}
+            for _, title, link in stories:
+                with self.subTest(title=title):
+                    shares = {
+                        anchor.get_text(): parse_qs(urlsplit(anchor["href"]).query)
+                        for anchor in cards[link].select(".share-menu a")
+                    }
+                    self.assertEqual(shares["LinkedIn"], {"url": [link]})
+                    self.assertEqual(shares["X"], {"url": [link], "text": [title]})
+                    self.assertEqual(shares["Email"], {"subject": [title], "body": [link]})
+
+
+@unittest.skipUnless(shutil.which("hugo"), "Hugo is required to build discovery archives")
+class DiscoveryArchiveTests(unittest.TestCase):
+    def test_scoped_archives_preserve_search_metadata_and_refresh_fingerprints(self):
+        stories = [
+            {"title": "Old .NET AI article", "contentType": "article", "topics": [".NET", "AI"]},
+            {"title": "General AI video", "contentType": "video", "topics": ["AI"]},
+            {"title": "Azure video", "contentType": "video", "topics": ["Azure"]},
+        ]
+        for story in stories:
+            story.update({
+                "link": f"https://example.com/{len(story['title'])}",
+                "date": "2026-07-01T00:00:00Z",
+                "summary": "Searchable details " * 40,
+                "author": "Example author",
+                "sourceUrl": "https://example.com",
+                "rank": 1,
+                "whyItMatters": "Not displayed",
+            })
+        with tempfile.TemporaryDirectory() as directory:
+            site = Path(directory)
+            (site / "hugo.toml").write_text('baseURL = "https://example.org/"\n')
+            (site / "static").mkdir()
+            archive_path = site / "static" / "archive.json"
+            archive_path.write_text(json.dumps(stories), encoding="utf-8")
+            partials = site / "layouts" / "partials"
+            partials.mkdir(parents=True)
+            shutil.copyfile(
+                "site/dotnetramblings/layouts/partials/discovery-archive.html",
+                partials / "discovery-archive.html",
+            )
+            scopes = [("home", ""), ("videos", ""), ("topic", "AI"), ("topic", "Testing"), ("all", "")]
+            (site / "layouts" / "index.html").write_text(
+                "".join(
+                    f'<a href="{{{{ partial "discovery-archive" (dict "scope" "{scope}" "topic" "{topic}") }}}}">{scope}:{topic}</a>'
+                    for scope, topic in scopes
+                ),
+                encoding="utf-8",
+            )
+            def build():
+                result = subprocess.run(["hugo", "--source", str(site)], capture_output=True, text=True)
+                self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+                html = BeautifulSoup((site / "public" / "index.html").read_text(), "html.parser")
+                return {anchor.get_text(): anchor["href"] for anchor in html.select("a")}
+
+            links = build()
+            expected = {"home:": [0, 2], "videos:": [1, 2], "topic:AI": [0, 1], "topic:Testing": [], "all:": [0, 1, 2]}
+            for scope, indices in expected.items():
+                with self.subTest(scope=scope):
+                    resource = (site / "public").joinpath(*urlsplit(links[scope]).path.lstrip("/").split("/"))
+                    items = json.loads(resource.read_text(encoding="utf-8"))
+                    self.assertEqual(items, [
+                        {key: value for key, value in stories[index].items() if key not in {"sourceUrl", "rank", "whyItMatters"}}
+                        for index in indices
+                    ])
+            stories[0]["summary"] += " Updated."
+            archive_path.write_text(json.dumps(stories), encoding="utf-8")
+            updated_links = build()
+            self.assertNotEqual(links["home:"], updated_links["home:"])
+            self.assertEqual(links["videos:"], updated_links["videos:"])
 
 
 class GeneratedContentTests(unittest.TestCase):

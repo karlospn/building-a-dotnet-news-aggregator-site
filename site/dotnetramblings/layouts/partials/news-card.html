@@ -10,6 +10,9 @@
 {{- $summary := index (split $page.RawContent "\n\n- ") 0 | plainify | truncate 180 }}
 {{- $shareURL := $page.Params.link | urlquery }}
 {{- $shareTitle := $page.Title | urlquery }}
+{{- $linkedinURL := printf "https://www.linkedin.com/sharing/share-offsite/?url=%s" $shareURL }}
+{{- $twitterURL := printf "https://twitter.com/intent/tweet?url=%s&text=%s" $shareURL $shareTitle }}
+{{- $emailURL := printf "mailto:?subject=%s&body=%s" $shareTitle $shareURL }}
 <article
   class="news-card{{ if $isFeatured }} news-card--featured{{ end }}"
   data-news-card
@@ -67,9 +70,9 @@
               <strong>Share</strong>
               <button type="button" data-close-share aria-label="Close share menu">×</button>
             </div>
-            <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ $shareURL }}" target="_blank" rel="noopener">LinkedIn</a>
-            <a href="https://twitter.com/intent/tweet?url={{ $shareURL }}&text={{ $shareTitle }}" target="_blank" rel="noopener">X</a>
-            <a href="mailto:?subject={{ $shareTitle }}&body={{ $shareURL }}">Email</a>
+            <a href="{{ $linkedinURL }}" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="{{ $twitterURL }}" target="_blank" rel="noopener">X</a>
+            <a href="{{ $emailURL }}">Email</a>
             <button type="button" data-copy-link>Copy link</button>
             <button type="button" data-hide-source>Hide {{ $source }}</button>
           </div>

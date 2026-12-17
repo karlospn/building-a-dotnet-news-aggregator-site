@@ -28,7 +28,7 @@
         of <span id="visible-count">{{ len $homeArticles }}</span> <span id="result-label">articles</span>
       </p>
 
-      <div class="news-grid" id="news-grid" data-archive-url="/archive.json" data-page-size="24" data-default-type="article" data-home-relevance="true">
+      <div class="news-grid" id="news-grid" data-archive-url="{{ partialCached "discovery-archive" (dict "scope" "home") "home" }}" data-page-size="24" data-default-type="article" data-home-relevance="true">
         {{ range first 24 $homeArticles }}
           {{ partial "news-card" (dict "page" .) }}
         {{ end }}

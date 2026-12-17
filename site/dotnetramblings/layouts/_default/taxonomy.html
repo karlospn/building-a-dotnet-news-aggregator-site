@@ -40,7 +40,7 @@
       Showing <span id="rendered-count">{{ math.Min 24 (len $pages) }}</span>
       of <span id="visible-count">{{ len $pages }}</span> <span id="result-label">stories</span>
     </p>
-    <div class="news-grid" id="news-grid" data-archive-url="/archive.json" data-page-size="24" data-topic-scope="{{ .Title | urlize }}" {{ if $isAI }}data-default-relevance="dotnet"{{ end }}>
+    <div class="news-grid" id="news-grid" data-archive-url="{{ partialCached "discovery-archive" (dict "scope" "topic" "topic" .Title) "topic" .Title }}" data-page-size="24" data-topic-scope="{{ .Title | urlize }}" {{ if $isAI }}data-default-relevance="dotnet"{{ end }}>
       {{ range first 24 $pages }}
         {{ partial "news-card" (dict "page" .) }}
       {{ end }}

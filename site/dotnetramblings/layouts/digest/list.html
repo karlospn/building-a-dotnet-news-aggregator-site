@@ -17,7 +17,7 @@
       </select>
     </div>
     {{ partial "discovery-controls" (dict "label" "Filter this week" "placeholder" "Search this week") }}
-    <div class="news-grid" id="news-grid" data-archive-url="/archive.json" data-page-size="24" data-week-mode="true">
+    <div class="news-grid" id="news-grid" data-archive-url="{{ partialCached "discovery-archive" (dict "scope" "all") "all" }}" data-page-size="24" data-week-mode="true">
       {{ range first 24 $recent }}
         {{ partial "news-card" (dict "page" .) }}
       {{ end }}

@@ -14,6 +14,8 @@ This site is an automated news aggregator. It fetches news from multiple RSS fee
 
 The site is automatically updated every 3 hours with the latest news from various RSS feeds. Hugo pages are retained for eight days, while a compact metadata index is retained for 180 days so readers can search and filter the full archive without slowing down the site.
 
+Hugo builds fingerprinted discovery indexes for Home, Videos, and each topic, excluding unrelated stories and unused metadata. Weekly browsing uses the complete discovery index. Full summaries remain searchable, and the original metadata archive is retained for content maintenance.
+
 There is also a lot of interesting .NET content on YouTube, so the site contains a dedicated videos section. This section is scheduled to update once every day at 07:15 UTC with recent videos. GitHub Actions schedules are best-effort and can start later than the configured time.
 
 Readers can filter by topic and content type, bookmark stories, hide sources, track read items, and choose a compact layout. These preferences stay in the browser and require no account. The complete site exposes a free RSS feed from the navigation bar.
