@@ -36,8 +36,8 @@
     "status": "healthy"
   },
   "aws-youtube": {
-    "checkedAt": "2026-12-16T02:56:11.061519+00:00",
-    "itemCount": 8,
+    "checkedAt": "2026-12-17T14:20:05.234331+00:00",
+    "itemCount": 13,
     "message": "",
     "status": "healthy"
   },
@@ -120,8 +120,8 @@
     "status": "healthy"
   },
   "dotnet-youtube": {
-    "checkedAt": "2026-12-15T03:35:29.240851+00:00",
-    "itemCount": 2,
+    "checkedAt": "2026-12-17T14:20:07.486642+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -210,8 +210,8 @@
     "status": "healthy"
   },
   "jetbrains-tv": {
-    "checkedAt": "2026-12-16T02:56:27.909034+00:00",
-    "itemCount": 7,
+    "checkedAt": "2026-12-17T14:20:03.916226+00:00",
+    "itemCount": 6,
     "message": "",
     "status": "healthy"
   },
@@ -240,8 +240,8 @@
     "status": "healthy"
   },
   "langchain": {
-    "checkedAt": "2026-12-16T17:57:29.241409+00:00",
-    "itemCount": 3,
+    "checkedAt": "2026-12-17T14:20:20.041266+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -330,8 +330,8 @@
     "status": "healthy"
   },
   "ndc": {
-    "checkedAt": "2026-12-12T00:28:19.275616+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-17T14:20:16.524917+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -348,8 +348,8 @@
     "status": "healthy"
   },
   "nick-chapsas": {
-    "checkedAt": "2026-12-16T02:56:23.167078+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-17T14:20:10.174016+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -372,14 +372,14 @@
     "status": "healthy"
   },
   "scott-hanselman": {
-    "checkedAt": "2026-12-15T03:35:21.994145+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-17T14:20:17.112980+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
   "sswtv": {
-    "checkedAt": "2026-12-16T17:57:25.415027+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-17T14:20:15.956237+00:00",
+    "itemCount": 3,
     "message": "",
     "status": "healthy"
   },
@@ -408,8 +408,8 @@
     "status": "healthy"
   },
   "visualstudio": {
-    "checkedAt": "2026-12-15T03:35:24.582099+00:00",
-    "itemCount": 2,
+    "checkedAt": "2026-12-17T14:20:06.760902+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
