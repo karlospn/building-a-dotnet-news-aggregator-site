@@ -1,5 +1,26 @@
 [
   {
+    "id": "dbba66533d5f6f40",
+    "identityId": "shawn-wildermuth",
+    "author": "Shawn Wildermuth",
+    "handle": "wildermuth.com",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-17T18:29:07+00:00",
+    "excerpt": "ICYMI: New Blog Post: Conversions with Claude #ai #codegeneration #conversions #csharp #vue #typescript",
+    "postUrl": "https://bsky.app/profile/wildermuth.com/post/3n4v4cmxgsc2c",
+    "externalUrl": "https://blog.wildermuth.com/2026/12/15/conversions-with-claude",
+    "topics": [
+      ".NET",
+      "AI"
+    ],
+    "alsoOn": [
+      {
+        "platform": "mastodon",
+        "postUrl": "https://fosstodon.org/@shawnwildermuth/117803066795704503"
+      }
+    ]
+  },
+  {
     "id": "8de7c6f22bef4c12",
     "identityId": "scott-hanselman",
     "author": "Scott Hanselman",

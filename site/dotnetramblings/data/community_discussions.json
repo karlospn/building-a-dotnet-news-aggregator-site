@@ -330,33 +330,5 @@
     "topics": [
       ".NET"
     ]
-  },
-  {
-    "id": "276b0d070593406e",
-    "identityId": "reddit:FereshtehKh1373",
-    "author": "FereshtehKh1373",
-    "handle": "FereshtehKh1373",
-    "platform": "reddit",
-    "publishedAt": "2026-12-10T19:49:47+00:00",
-    "excerpt": "C# Basic",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yhrsjn/c_basic/",
-    "externalUrl": "https://youtube.com/playlist?list=PLRhCKXNXiBtQ&si=m0WlQgdnedQTDzPJ",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "69dc013ad86d23f9",
-    "identityId": "reddit:waynethompson",
-    "author": "waynethompson",
-    "handle": "waynethompson",
-    "platform": "reddit",
-    "publishedAt": "2026-12-10T17:20:05+00:00",
-    "excerpt": "Please critique my open source .NET SaaS starter template",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yho58k/please_critique_my_open_source_net_saas_starter/",
-    "externalUrl": "https://github.com/LibreSharp/saas-starter",
-    "topics": [
-      ".NET"
-    ]
   }
 ]
