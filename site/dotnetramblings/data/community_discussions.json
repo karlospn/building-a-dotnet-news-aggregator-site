@@ -358,19 +358,5 @@
     "topics": [
       ".NET"
     ]
-  },
-  {
-    "id": "d2a19dd0e3e6725b",
-    "identityId": "reddit:jitbitter",
-    "author": "jitbitter",
-    "handle": "jitbitter",
-    "platform": "reddit",
-    "publishedAt": "2026-12-10T13:27:20+00:00",
-    "excerpt": ".NET CVE patches are late to linux package managers, help me draw MS attention",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yhip4s/net_cve_patches_are_late_to_linux_package/",
-    "externalUrl": "https://github.com/dotnet/runtime/issues/139042",
-    "topics": [
-      ".NET"
-    ]
   }
 ]

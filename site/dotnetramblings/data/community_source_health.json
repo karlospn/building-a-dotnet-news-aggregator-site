@@ -101,8 +101,8 @@
     "identityId": "scott-hanselman",
     "platform": "bluesky",
     "status": "ok",
-    "candidates": 7,
-    "published": 0
+    "candidates": 8,
+    "published": 1
   },
   {
     "identityId": "david-fowler",
@@ -115,7 +115,7 @@
     "identityId": "reddit-dotnet",
     "platform": "reddit",
     "status": "ok",
-    "published": 23
+    "published": 22
   },
   {
     "identityId": "hacker-news",

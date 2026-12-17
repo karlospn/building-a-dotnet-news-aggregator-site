@@ -1,5 +1,19 @@
 [
   {
+    "id": "8de7c6f22bef4c12",
+    "identityId": "scott-hanselman",
+    "author": "Scott Hanselman",
+    "handle": "scott.hanselman.com",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-17T08:20:31.065000+00:00",
+    "excerpt": "Test this out for me and offer feedback. \"Windows Widgets worth turning back on.\" widgetcanvas.net",
+    "postUrl": "https://bsky.app/profile/scott.hanselman.com/post/3n4u2cdaey22j",
+    "externalUrl": "https://widgetcanvas.net/",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
     "id": "c32cb35cf6e83cae",
     "identityId": "shawn-wildermuth",
     "author": "Shawn Wildermuth",
