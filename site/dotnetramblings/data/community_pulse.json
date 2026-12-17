@@ -170,26 +170,5 @@
         "postUrl": "https://fosstodon.org/@shawnwildermuth/117768626450701153"
       }
     ]
-  },
-  {
-    "id": "6c631e854d5c077e",
-    "identityId": "avalonia",
-    "author": "Avalonia UI",
-    "handle": "Avalonia UI",
-    "platform": "mastodon",
-    "publishedAt": "2026-12-10T06:16:03+00:00",
-    "excerpt": "34 .NET apps built by AI agents from a single prompt, all running live in your browser via WebAssembly. We've shared the prompt, the agent and the source code. https:// avaloniaui.net/ai/one-shots",
-    "postUrl": "https://dotnet.social/@avaloniaui/117760548084199953",
-    "externalUrl": "https://avaloniaui.net/ai/one-shots",
-    "topics": [
-      ".NET",
-      "AI"
-    ],
-    "alsoOn": [
-      {
-        "platform": "bluesky",
-        "postUrl": "https://bsky.app/profile/avaloniaui.net/post/3n4ca3bsuya2y"
-      }
-    ]
   }
 ]

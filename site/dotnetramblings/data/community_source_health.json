@@ -74,14 +74,14 @@
     "platform": "bluesky",
     "status": "ok",
     "candidates": 18,
-    "published": 1
+    "published": 0
   },
   {
     "identityId": "avalonia",
     "platform": "mastodon",
     "status": "ok",
     "candidates": 16,
-    "published": 1
+    "published": 0
   },
   {
     "identityId": "khalid-abuhakmeh",
@@ -115,12 +115,12 @@
     "identityId": "reddit-dotnet",
     "platform": "reddit",
     "status": "ok",
-    "published": 22
+    "published": 23
   },
   {
     "identityId": "hacker-news",
     "platform": "hacker-news",
     "status": "ok",
-    "published": 4
+    "published": 3
   }
 ]
