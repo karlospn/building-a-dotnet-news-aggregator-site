@@ -30,8 +30,8 @@
     "status": "healthy"
   },
   "aws-ml-blog": {
-    "checkedAt": "2026-12-17T12:06:34.749463+00:00",
-    "itemCount": 3,
+    "checkedAt": "2026-12-17T19:28:29.126786+00:00",
+    "itemCount": 8,
     "message": "",
     "status": "healthy"
   },
@@ -48,8 +48,8 @@
     "status": "healthy"
   },
   "azure-blog": {
-    "checkedAt": "2026-12-11T22:41:13.749481+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-17T19:30:55.101071+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -114,8 +114,8 @@
     "status": "healthy"
   },
   "docker": {
-    "checkedAt": "2026-12-11T05:00:00.393234+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-17T19:28:29.741080+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -198,8 +198,8 @@
     "status": "healthy"
   },
   "jeremydmiller": {
-    "checkedAt": "2026-12-15T09:10:44.050964+00:00",
-    "itemCount": 2,
+    "checkedAt": "2026-12-17T19:30:56.139407+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -360,8 +360,8 @@
     "status": "healthy"
   },
   "openai": {
-    "checkedAt": "2026-12-17T12:08:56.850004+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-17T19:30:57.800061+00:00",
+    "itemCount": 2,
     "message": "",
     "status": "healthy"
   },
