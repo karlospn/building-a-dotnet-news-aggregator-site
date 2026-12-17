@@ -1,5 +1,62 @@
 [
   {
+    "id": "awaescher/OllamaSharp:486310734",
+    "product": "OllamaSharp",
+    "version": "5.5.6",
+    "tagName": "5.5.6",
+    "changeType": "sdk-release",
+    "publishedAt": "2026-12-17T12:07:32+00:00",
+    "title": "OllamaSharp 5.5.6",
+    "summary": "Round-trip tool call ids through the Microsoft.Extensions.AI mapping by @sarankumar1325 in https://github.com/awaescher/OllamaSharp/pull/405 Full Changelog: https://github.com/awaescher/OllamaSharp/compare/5.5.5...5.5.6",
+    "breaking": false,
+    "technologies": [
+      ".NET",
+      "Local Models",
+      "SDKs"
+    ],
+    "sourceUrl": "https://github.com/awaescher/OllamaSharp/releases/tag/5.5.6",
+    "repository": "awaescher/OllamaSharp",
+    "official": false
+  },
+  {
+    "id": "awaescher/OllamaSharp:486288894",
+    "product": "OllamaSharp",
+    "version": "5.5.5",
+    "tagName": "5.5.5",
+    "changeType": "sdk-release",
+    "publishedAt": "2026-12-17T11:49:45+00:00",
+    "title": "OllamaSharp 5.5.5",
+    "summary": "Deserialize model capabilities from /api/tags by @sarankumar1325 in https://github.com/awaescher/OllamaSharp/pull/407 Expose promptevalcachedcount and map it to CachedInputTokenCount by @sarankumar1325 in https://github.com/awaescher/OllamaSharp/pull/406 @sarankumar1325 made…",
+    "breaking": false,
+    "technologies": [
+      ".NET",
+      "Local Models",
+      "SDKs"
+    ],
+    "sourceUrl": "https://github.com/awaescher/OllamaSharp/releases/tag/5.5.5",
+    "repository": "awaescher/OllamaSharp",
+    "official": false
+  },
+  {
+    "id": "awaescher/OllamaSharp:486283222",
+    "product": "OllamaSharp",
+    "version": "5.5.4",
+    "tagName": "5.5.4",
+    "changeType": "sdk-release",
+    "publishedAt": "2026-12-17T11:44:58+00:00",
+    "title": "OllamaSharp 5.5.4",
+    "summary": "Add IDecisionClient support for System One (AsIDecisionClient) and images in SystemOneRequest by @luisquintanilla in https://github.com/awaescher/OllamaSharp/pull/408 @luisquintanilla made their first contribution in https://github.com/awaescher/OllamaSharp/pull/408 Full…",
+    "breaking": false,
+    "technologies": [
+      ".NET",
+      "Local Models",
+      "SDKs"
+    ],
+    "sourceUrl": "https://github.com/awaescher/OllamaSharp/releases/tag/5.5.4",
+    "repository": "awaescher/OllamaSharp",
+    "official": false
+  },
+  {
     "id": "anthropics/anthropic-sdk-csharp:485133461",
     "product": "Anthropic C# SDK",
     "version": "13.22.0",
