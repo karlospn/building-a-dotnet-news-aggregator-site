@@ -158,3 +158,6 @@ cython_debug/
 
 # Hugo public
 **/public/
+
+# Frontend test dependencies
+node_modules/

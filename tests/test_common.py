@@ -15,6 +15,7 @@ from common import (
     convert_rss_data_to_md,
     deduplicate_video_items,
     enrich_item,
+    extract_entry_image,
     normalize_title,
     normalize_title_key,
     parse_yml_files,
@@ -149,6 +150,30 @@ class CommonTests(unittest.TestCase):
             "",
         )
         self.assertEqual(_valid_image_url("data:image/png;base64,abc"), "")
+
+    def test_image_url_validation_rejects_avatars_but_keeps_article_covers(self):
+        for url in (
+            "https://0.gravatar.com/avatar/abc?s=96",
+            "https://avatars.githubusercontent.com/u/123",
+            "https://example.com/images/author-avatar.jpg",
+            "https://example.com/avatars/person.png",
+        ):
+            with self.subTest(url=url):
+                self.assertEqual(_valid_image_url(url), "")
+        cover = "https://example.com/covers/using-gravatar-in-dotnet.jpg"
+        self.assertEqual(_valid_image_url(cover), cover)
+
+    @patch("common._extract_open_graph_image")
+    def test_feed_image_selection_skips_avatars_and_uses_the_article_image(self, open_graph):
+        entry = {
+            "media_thumbnail": [{"url": "https://0.gravatar.com/avatar/abc"}],
+            "summary": '<img src="/images/author-avatar.jpg"><img src="/covers/article.jpg">',
+        }
+        self.assertEqual(
+            extract_entry_image(entry, "https://example.com/post"),
+            "https://example.com/covers/article.jpg",
+        )
+        open_graph.assert_not_called()
 
     def test_source_urls_without_a_scheme_are_normalized(self):
         with TemporaryDirectory() as directory:

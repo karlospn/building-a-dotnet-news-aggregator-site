@@ -272,6 +272,9 @@
     });
     let selectedWeek = null;
     const newFilterButton = document.querySelector("[data-new-filter]");
+    const search = document.querySelector("[data-news-search]");
+    const activeFilters = document.querySelector("[data-active-filters]");
+    const filterChips = document.querySelector("[data-filter-chips]");
 
     if (!["all", "article", "video", "bookmarks"].includes(activeType)) activeType = "all";
     if (contentScope && activeType !== "bookmarks") activeType = "all";
@@ -287,6 +290,100 @@
     if (requestedTopic && availableTopics.includes(requestedTopic)) {
       activeTopic = requestedTopic;
     }
+
+    const optionLabel = function (select, value) {
+      const option = select && Array.from(select.options).find(function (candidate) {
+        return candidate.value === value;
+      });
+      return option ? option.dataset.label || option.textContent : value;
+    };
+
+    const updateFilterControls = function () {
+      if (typeSelect) typeSelect.value = activeType === "bookmarks" ? "all" : activeType;
+      if (topicSelect) topicSelect.value = activeTopic;
+      if (aiSubtopicSelect) aiSubtopicSelect.value = activeAISubtopic;
+      Object.keys(discoverySelects).forEach(function (key) {
+        if (discoverySelects[key]) discoverySelects[key].value = discoveryFilters[key];
+      });
+      document.querySelectorAll("[data-type-filter]").forEach(function (button) {
+        const active = button.dataset.typeFilter === activeType;
+        button.classList.toggle("is-active", active);
+        button.setAttribute("aria-pressed", String(active));
+      });
+      if (newFilterButton) {
+        newFilterButton.classList.toggle("is-active", showNew);
+        newFilterButton.setAttribute("aria-pressed", String(showNew));
+      }
+      if (!filterChips || !activeFilters) return;
+      filterChips.replaceChildren();
+      const addChip = function (key, label, value) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "filter-chip";
+        button.dataset.removeFilter = key;
+        if (value) button.dataset.filterValue = value;
+        button.textContent = `${label} ×`;
+        button.setAttribute("aria-label", `Remove filter: ${label}`);
+        filterChips.appendChild(button);
+      };
+      if (query) addChip("search", `Search: ${search ? search.value.trim() : query}`);
+      if (activeType !== "all") {
+        addChip("type", activeType === "bookmarks" ? "Saved stories" : optionLabel(typeSelect, activeType));
+      }
+      if (activeTopic !== "all") addChip("topic", `Topic: ${optionLabel(topicSelect, activeTopic)}`);
+      if (activeAISubtopic !== "all") addChip("aiSubtopic", `AI focus: ${optionLabel(aiSubtopicSelect, activeAISubtopic)}`);
+      Object.keys(discoverySelects).forEach(function (key) {
+        if (discoverySelects[key] && discoveryFilters[key] !== "all") {
+          addChip(key, optionLabel(discoverySelects[key], discoveryFilters[key]));
+        }
+      });
+      if (showNew) addChip("new", "New since your last visit");
+      hiddenSources.forEach(function (sourceId) {
+        const item = archiveItems && archiveItems.find(function (candidate) {
+          return candidate.sourceId === sourceId;
+        });
+        const card = cards.find(function (candidate) { return candidate.dataset.source === sourceId; });
+        const sourceName = item ? item.source : card && card.querySelector(".source-line span");
+        addChip("source", `Hidden source: ${typeof sourceName === "string" ? sourceName : sourceName ? sourceName.textContent : sourceId}`, sourceId);
+      });
+      activeFilters.hidden = filterChips.childElementCount === 0;
+    };
+
+    const removeFilter = function (key, value) {
+      if (key === "search" || key === "all") {
+        query = "";
+        if (search) search.value = "";
+      }
+      if (key === "type" || key === "all") {
+        activeType = key === "type" && activeType === "bookmarks" ? previousType : "all";
+        previousType = activeType;
+      }
+      if (key === "topic" || key === "all") activeTopic = "all";
+      if (key === "aiSubtopic" || key === "all") activeAISubtopic = "all";
+      if (key === "new" || key === "all") showNew = false;
+      Object.keys(discoveryFilters).forEach(function (filter) {
+        if (key === filter || key === "all") discoveryFilters[filter] = "all";
+      });
+      if (key === "source" || key === "all") {
+        if (key === "all") hiddenSources.clear();
+        else hiddenSources.delete(value);
+        storage.set("newsHiddenSources", Array.from(hiddenSources));
+      }
+      const url = new URL(location.href);
+      ["topic", "relevance", "language", "duration", "format"].forEach(function (filter) {
+        if (key === filter || key === "all") url.searchParams.delete(filter);
+      });
+      if (activeType !== "bookmarks" && url.hash === "#bookmarks") url.hash = "";
+      history.replaceState(null, "", `${url.pathname}${url.search}${url.hash}`);
+      currentPage = 1;
+      updateCards();
+      const control = key === "type" ? typeSelect
+        : key === "topic" ? topicSelect
+          : key === "aiSubtopic" ? aiSubtopicSelect
+            : discoverySelects[key] || search;
+      if (control && !control.closest(".filter-disclosure:not([open])")) control.focus();
+      else if (search) search.focus();
+    };
 
     const weekKey = function (value) {
       const date = new Date(value);
@@ -454,34 +551,16 @@
     const updateNewCount = function (items) {
       if (!newFilterButton) return;
       const count = items.filter(function (item) {
-        return (
-          NewsDiscovery.matches(item, discoveryFilters) &&
-          (!contentScope || item.contentType === contentScope) &&
-          (!topicScope || (item.topics || []).map(function (topic) {
-            return String(topic).toLowerCase().replace(/\s+/g, "-");
-          }).includes(topicScope)) &&
-          (
-            !homeRelevance
-            || !(item.topics || []).includes("AI")
-            || (item.topics || []).includes(".NET")
-          ) &&
-          (
-            activeAISubtopic === "all"
-            || (item.aiSubtopics || []).map(function (value) {
-              return String(value).toLowerCase().replace(/\s+/g, "-");
-            }).includes(activeAISubtopic)
-          ) &&
-          (!selectedWeek || weekKey(item.date) === selectedWeek) &&
-          new Date(item.date).getTime() > visitBaseline
-        );
+        return matchesFilters(item) && new Date(item.date).getTime() > visitBaseline;
       }).length;
       const countElement = newFilterButton.querySelector("[data-new-count]");
       if (countElement) countElement.textContent = count ? String(count) : "";
       newFilterButton.hidden = count === 0 && !showNew;
-      newFilterButton.disabled = count === 0;
+      newFilterButton.disabled = count === 0 && !showNew;
     };
 
     const updateCards = function () {
+      updateFilterControls();
       if (archiveItems) {
         renderArchive();
         return;
@@ -489,6 +568,7 @@
 
       updateFeaturedCards();
       let visible = 0;
+      const currentItems = [];
       cards.forEach(function (card) {
         const item = {
           title: card.textContent,
@@ -505,6 +585,7 @@
           link: card.dataset.url,
           date: card.dataset.date
         };
+        currentItems.push(item);
         const isVisible = matchesFilters(item);
         card.hidden = !isVisible;
         card.classList.toggle("is-filtered-out", !isVisible);
@@ -527,9 +608,19 @@
       if (renderedCount) renderedCount.textContent = String(visible);
       const empty = document.querySelector("#empty-state");
       if (empty) empty.hidden = visible !== 0;
+      updateNewCount(currentItems);
     };
 
     document.addEventListener("click", function (event) {
+      const removeButton = event.target.closest("[data-remove-filter]");
+      if (removeButton) {
+        removeFilter(removeButton.dataset.removeFilter, removeButton.dataset.filterValue);
+        return;
+      }
+      if (event.target.closest("[data-clear-filters]")) {
+        removeFilter("all");
+        return;
+      }
       const closeShareButton = event.target.closest("[data-close-share]");
       if (closeShareButton) {
         closeShareButton.closest("details").open = false;
@@ -673,7 +764,6 @@
       }
     });
 
-    const search = document.querySelector("[data-news-search]");
     Object.keys(discoverySelects).forEach(function (key) {
       const select = discoverySelects[key];
       if (!select) return;
@@ -770,45 +860,67 @@
     document.querySelectorAll("[data-topic-filter]").forEach(function (button) {
       button.classList.toggle("is-active", button.dataset.topicFilter === activeTopic);
     });
-    updateNewCount(
-      cards.map(function (card) {
-        return {
-          contentType: card.dataset.contentType,
-          date: card.dataset.date
-        };
-      })
-    );
     updateCards();
 
-    if (grid.dataset.archiveUrl && typeof window.fetch === "function") {
-      window.fetch(grid.dataset.archiveUrl, { credentials: "same-origin" })
-        .then(function (response) {
-          if (!response.ok) throw new Error(`Archive request failed: ${response.status}`);
-          return response.json();
-        })
-        .then(function (items) {
-          if (!Array.isArray(items)) throw new Error("Archive response is not an array");
-          archiveItems = items;
-          populateWeeks(items);
-          populateAISubtopics(items);
-          if (discoverySelects.language) {
-            const languages = Array.from(new Set(items.filter(function (item) {
-              return (!contentScope || item.contentType === contentScope) && (!topicScope || (item.topics || []).some(function (topic) { return topic.toLowerCase() === topicScope; }));
-            }).map(function (item) { return item.language || "und"; }))).sort();
-            discoverySelects.language.innerHTML = '<option value="all">All languages</option>' + languages.map(function (code) {
-              return `<option value="${escapeHtml(code)}">${escapeHtml(NewsDiscovery.languageName(code))}</option>`;
-            }).join("");
-            const requestedLanguage = requestedFilters.get("language");
-            if (languages.includes(requestedLanguage)) discoveryFilters.language = requestedLanguage;
-            if (discoveryFilters.language !== "all" && !languages.includes(discoveryFilters.language)) discoveryFilters.language = "all";
-            discoverySelects.language.value = discoveryFilters.language;
-          }
-          currentPage = 1;
-          updateCards();
-        })
-        .catch(function (error) {
-          console.warn("Using the current page because the archive could not be loaded.", error);
-        });
+    const archiveStatus = document.querySelector("[data-archive-status]");
+    const archiveMessage = document.querySelector("[data-archive-message]");
+    const archiveRetry = document.querySelector("[data-archive-retry]");
+    let archiveLoading = false;
+    const setArchiveStatus = function (message, retry) {
+      if (archiveStatus) archiveStatus.hidden = !message;
+      if (archiveMessage) archiveMessage.textContent = message;
+      if (archiveRetry) {
+        archiveRetry.hidden = !retry;
+        archiveRetry.disabled = archiveLoading;
+      }
+      grid.setAttribute("aria-busy", String(archiveLoading));
+    };
+    const loadArchive = async function () {
+      if (archiveLoading) return;
+      archiveLoading = true;
+      setArchiveStatus("Loading the full archive. Results currently cover only stories on this page.", false);
+      try {
+        const response = await window.fetch(grid.dataset.archiveUrl, { credentials: "same-origin" });
+        if (!response.ok) throw new Error(`Archive request failed: ${response.status}`);
+        const items = await response.json();
+        if (!Array.isArray(items)) throw new Error("Archive response is not an array");
+        if (items.some(function (item) {
+          return !item || typeof item !== "object" || !Array.isArray(item.topics);
+        })) throw new Error("Archive contains invalid stories");
+        populateWeeks(items);
+        populateAISubtopics(items);
+        if (discoverySelects.language) {
+          const languages = Array.from(new Set(items.filter(function (item) {
+            return (!contentScope || item.contentType === contentScope) && (!topicScope || (item.topics || []).some(function (topic) { return topic.toLowerCase() === topicScope; }));
+          }).map(function (item) { return item.language || "und"; }))).sort();
+          discoverySelects.language.innerHTML = '<option value="all">All languages</option>' + languages.map(function (code) {
+            return `<option value="${escapeHtml(code)}">${escapeHtml(NewsDiscovery.languageName(code))}</option>`;
+          }).join("");
+          const requestedLanguage = new URLSearchParams(location.search).get("language");
+          if (languages.includes(requestedLanguage)) discoveryFilters.language = requestedLanguage;
+          if (discoveryFilters.language !== "all" && !languages.includes(discoveryFilters.language)) discoveryFilters.language = "all";
+          discoverySelects.language.value = discoveryFilters.language;
+        }
+        archiveItems = items;
+        currentPage = 1;
+        updateCards();
+        archiveLoading = false;
+        setArchiveStatus("", false);
+      } catch (error) {
+        console.warn("Using the current page because the archive could not be loaded.", error);
+        archiveItems = null;
+        updateCards();
+        archiveLoading = false;
+        setArchiveStatus("The full archive could not be loaded. Search and filters currently cover only stories on this page.", true);
+      }
+    };
+    if (grid.dataset.archiveUrl) {
+      if (typeof window.fetch === "function") {
+        if (archiveRetry) archiveRetry.addEventListener("click", loadArchive);
+        loadArchive();
+      } else {
+        setArchiveStatus("Full archive browsing is unavailable in this browser. Results cover only stories on this page.", false);
+      }
     }
   }
 

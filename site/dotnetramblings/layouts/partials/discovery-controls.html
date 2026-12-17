@@ -5,17 +5,17 @@
 {{- $defaultType := default "all" .defaultType }}
 {{- $showAISubtopics := default false .showAISubtopics }}
 {{- $homeContext := default false .homeContext }}
+<label class="search-control discovery-search">
+  <span class="sr-only">Search</span>
+  <input type="search" data-news-search placeholder="{{ $placeholder }}">
+</label>
 <details class="filter-disclosure" open>
   <summary>
     <span>{{ $label }}</span>
-    <span class="filter-disclosure__hint">Search and refine</span>
+    <span class="filter-disclosure__hint">Refine results</span>
   </summary>
   <div class="discovery-panel" data-discovery-controls>
     <span class="toolbar-label">{{ $label }}</span>
-  <label class="search-control">
-    <span class="sr-only">Search</span>
-    <input type="search" data-news-search placeholder="{{ $placeholder }}">
-  </label>
   {{ if not $videoOnly }}
     <label class="select-control">
       <span>Type</span>
@@ -94,3 +94,12 @@
     </details>
   </div>
 </details>
+<div class="active-filters" data-active-filters hidden>
+  <span class="sr-only">Active filters</span>
+  <div data-filter-chips></div>
+  <button type="button" class="text-button" data-clear-filters>Clear all</button>
+</div>
+<div class="archive-status" data-archive-status role="status" hidden>
+  <span data-archive-message></span>
+  <button type="button" class="text-button" data-archive-retry hidden>Retry</button>
+</div>

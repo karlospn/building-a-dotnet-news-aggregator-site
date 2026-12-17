@@ -734,6 +734,57 @@ span.topic-badge {
   padding: 0.85rem 0;
 }
 
+.discovery-search {
+  margin-bottom: 0.75rem;
+}
+
+.discovery-search input {
+  min-height: 2.75rem;
+  width: 100%;
+}
+
+.active-filters,
+.active-filters [data-filter-chips],
+.archive-status {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.active-filters,
+.archive-status {
+  font-size: 0.8rem;
+  margin-bottom: 1.25rem;
+}
+
+.active-filters [data-filter-chips] {
+  flex: 1;
+}
+
+.active-filters .filter-chip {
+  background: var(--news-accent-soft);
+  min-height: 2.75rem;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+
+.active-filters .text-button,
+.archive-status .text-button {
+  min-height: 2.75rem;
+}
+
+.archive-status {
+  background: var(--news-surface);
+  border: 1px solid var(--news-border);
+  border-radius: 0.55rem;
+  padding: 0.5rem 0.85rem;
+}
+
+.archive-status span {
+  flex: 1 1 16rem;
+}
+
 .filter-disclosure > summary {
   display: none;
 }

@@ -1,0 +1,6 @@
+{{- $image := .image | default .fallback | default "images/topics/general.svg" }}
+{{- $avatarPattern := "(?i)(^https?://([^/]+\\.)?gravatar\\.com/avatar/|^https?://avatars\\.githubusercontent\\.com/|/(author[-_])?avatars?([/._-]))" }}
+{{- if and (ne .contentType "video") (findRE $avatarPattern $image) }}
+  {{- $image = .fallback | default "images/topics/general.svg" }}
+{{- end }}
+{{- return $image }}

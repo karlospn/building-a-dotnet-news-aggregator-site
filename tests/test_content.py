@@ -18,8 +18,9 @@ from common import canonicalize_url, normalize_title, normalize_title_key, parse
 class ShareLinkTests(unittest.TestCase):
     def test_rendered_share_links_round_trip_urls_and_titles(self):
         stories = [
-            ("post", "C# + .NET: RAG & agents", "https://example.com/c%23?tag=.NET&next=a%2Bb#setup"),
-            ("videos", 'Caf\u00e9: "tips" + 100%', "https://example.com/watch?v=abc&title=caf%C3%A9"),
+            ("post", "C# + .NET: RAG & agents", "https://example.com/c%23?tag=.NET&next=a%2Bb#setup", "https://0.gravatar.com/avatar/abc"),
+            ("videos", 'Caf\u00e9: "tips" + 100%', "https://example.com/watch?v=abc&title=caf%C3%A9", "https://i.ytimg.com/vi/abc/hqdefault.jpg"),
+            ("post", "A genuine cover", "https://example.com/cover", "https://example.com/images/article.jpg"),
         ]
         with tempfile.TemporaryDirectory() as directory:
             site = Path(directory)
@@ -32,15 +33,22 @@ class ShareLinkTests(unittest.TestCase):
                 "site/dotnetramblings/layouts/partials/news-card.html",
                 partials / "news-card.html",
             )
+            shutil.copyfile(
+                "site/dotnetramblings/layouts/partials/story-thumbnail.html",
+                partials / "story-thumbnail.html",
+            )
             (site / "layouts" / "index.html").write_text(
                 '{{ range site.RegularPages }}{{ partial "news-card" (dict "page" .) }}{{ end }}',
                 encoding="utf-8",
             )
-            for section, title, link in stories:
+            for index, (section, title, link, thumbnail) in enumerate(stories):
                 content = site / "content" / section
-                content.mkdir(parents=True)
-                metadata = {"title": title, "link": link, "date": "2026-12-17"}
-                (content / "story.md").write_text(
+                content.mkdir(parents=True, exist_ok=True)
+                metadata = {
+                    "title": title, "link": link, "date": "2026-12-17",
+                    "thumbnail": thumbnail, "fallbackThumbnail": "images/topics/dotnet.svg",
+                }
+                (content / f"story-{index}.md").write_text(
                     f"---\n{json.dumps(metadata)}\n---\nA technical summary.",
                     encoding="utf-8",
                 )
@@ -54,7 +62,7 @@ class ShareLinkTests(unittest.TestCase):
                 "html.parser",
             )
             cards = {card["data-url"]: card for card in html.select("[data-news-card]")}
-            for _, title, link in stories:
+            for _, title, link, thumbnail in stories:
                 with self.subTest(title=title):
                     shares = {
                         anchor.get_text(): parse_qs(urlsplit(anchor["href"]).query)
@@ -63,6 +71,8 @@ class ShareLinkTests(unittest.TestCase):
                     self.assertEqual(shares["LinkedIn"], {"url": [link]})
                     self.assertEqual(shares["X"], {"url": [link], "text": [title]})
                     self.assertEqual(shares["Email"], {"subject": [title], "body": [link]})
+                    expected_image = "/images/topics/dotnet.svg" if "gravatar.com" in thumbnail else thumbnail
+                    self.assertEqual(cards[link].select_one("img")["src"], expected_image)
 
 
 @unittest.skipUnless(shutil.which("hugo"), "Hugo is required to build discovery archives")
@@ -83,6 +93,10 @@ class DiscoveryArchiveTests(unittest.TestCase):
                 "rank": 1,
                 "whyItMatters": "Not displayed",
             })
+        stories[0].update({
+            "thumbnail": "https://avatars.githubusercontent.com/u/123",
+            "fallbackThumbnail": "images/topics/dotnet.svg",
+        })
         with tempfile.TemporaryDirectory() as directory:
             site = Path(directory)
             (site / "hugo.toml").write_text('baseURL = "https://example.org/"\n')
@@ -94,6 +108,10 @@ class DiscoveryArchiveTests(unittest.TestCase):
             shutil.copyfile(
                 "site/dotnetramblings/layouts/partials/discovery-archive.html",
                 partials / "discovery-archive.html",
+            )
+            shutil.copyfile(
+                "site/dotnetramblings/layouts/partials/story-thumbnail.html",
+                partials / "story-thumbnail.html",
             )
             scopes = [("home", ""), ("videos", ""), ("topic", "AI"), ("topic", "Testing"), ("all", "")]
             (site / "layouts" / "index.html").write_text(
@@ -115,15 +133,43 @@ class DiscoveryArchiveTests(unittest.TestCase):
                 with self.subTest(scope=scope):
                     resource = (site / "public").joinpath(*urlsplit(links[scope]).path.lstrip("/").split("/"))
                     items = json.loads(resource.read_text(encoding="utf-8"))
-                    self.assertEqual(items, [
+                    expected_items = [
                         {key: value for key, value in stories[index].items() if key not in {"sourceUrl", "rank", "whyItMatters"}}
                         for index in indices
-                    ])
+                    ]
+                    for item in expected_items:
+                        if "thumbnail" in item:
+                            item["thumbnail"] = item["fallbackThumbnail"]
+                    self.assertEqual(items, expected_items)
             stories[0]["summary"] += " Updated."
             archive_path.write_text(json.dumps(stories), encoding="utf-8")
             updated_links = build()
             self.assertNotEqual(links["home:"], updated_links["home:"])
             self.assertEqual(links["videos:"], updated_links["videos:"])
+
+    def test_search_and_filter_feedback_are_outside_the_disclosure(self):
+        with tempfile.TemporaryDirectory() as directory:
+            site = Path(directory)
+            (site / "hugo.toml").write_text('baseURL = "https://example.org/"\n')
+            partials = site / "layouts" / "partials"
+            partials.mkdir(parents=True)
+            shutil.copyfile(
+                "site/dotnetramblings/layouts/partials/discovery-controls.html",
+                partials / "discovery-controls.html",
+            )
+            (site / "layouts" / "index.html").write_text(
+                '{{ partial "discovery-controls" (dict "label" "Filters") }}',
+                encoding="utf-8",
+            )
+            result = subprocess.run(["hugo", "--source", str(site)], capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            html = BeautifulSoup((site / "public" / "index.html").read_text(), "html.parser")
+            self.assertEqual(len(html.select("[data-news-search]")), 1)
+            for selector in ("[data-news-search]", "[data-active-filters]", "[data-archive-status]"):
+                with self.subTest(selector=selector):
+                    self.assertIsNone(html.select_one(selector).find_parent("details"))
+            self.assertIsNotNone(html.select_one("[data-clear-filters]"))
+            self.assertIsNotNone(html.select_one("[data-archive-retry]"))
 
 
 class GeneratedContentTests(unittest.TestCase):

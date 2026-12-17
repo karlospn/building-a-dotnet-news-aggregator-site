@@ -7,6 +7,7 @@
 {{- $topics := $page.Params.topics | default (slice "General") }}
 {{- $image := default "images/misc.png" $page.Params.thumbnail }}
 {{- $fallbackImage := default "images/topics/general.svg" $page.Params.fallbackThumbnail }}
+{{- $image = partial "story-thumbnail" (dict "image" $image "fallback" $fallbackImage "contentType" $type) }}
 {{- $summary := index (split $page.RawContent "\n\n- ") 0 | plainify | truncate 180 }}
 {{- $shareURL := $page.Params.link | urlquery }}
 {{- $shareTitle := $page.Title | urlquery }}

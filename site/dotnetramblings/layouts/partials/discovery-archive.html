@@ -19,6 +19,10 @@
         {{- $item = merge $item (dict $key $value) }}
       {{- end }}
     {{- end }}
+    {{- if isset . "thumbnail" }}
+      {{- $image := partial "story-thumbnail" (dict "image" .thumbnail "fallback" .fallbackThumbnail "contentType" .contentType) }}
+      {{- $item = merge $item (dict "thumbnail" $image) }}
+    {{- end }}
     {{- $items = $items | append $item }}
   {{- end }}
 {{- end }}

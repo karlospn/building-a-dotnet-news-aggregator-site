@@ -40,4 +40,4 @@ Story topics use titles and cleaned excerpts, independently of publisher special
 
 After changing rules or overrides, run `python refresh-content.py` to refresh both retained Markdown pages and the complete metadata archive without fetching or deleting stories. Run `python feeds.py` after editing source descriptions or specialties. Update guided paths in `site/dotnetramblings/data/learning_paths.yml`, including their review dates when reviewed.
 
-Validate with `python -m unittest discover -s tests`, `node --test tests/discovery.test.js`, and `hugo --source site/dotnetramblings --environment development`. Browser previews need an absolute local `--baseURL` so the theme loads its assets and initializes correctly.
+Validate with `python -m unittest discover -s tests`, `npm test` (run `npm ci` first to install the frontend test dependencies), and `hugo --source site/dotnetramblings --environment development`. Browser previews need an absolute local `--baseURL` so the theme loads its assets and initializes correctly.

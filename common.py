@@ -163,12 +163,12 @@ def extract_entry_image(entry, article_url):
             if candidate:
                 return candidate
 
-    summary_image = BeautifulSoup(
+    summary_images = BeautifulSoup(
         entry.get("summary") or entry.get("description") or "", "html.parser"
-    ).find("img")
-    if summary_image and summary_image.get("src"):
+    ).find_all("img")
+    for summary_image in summary_images:
         candidate = _valid_image_url(
-            summary_image["src"],
+            summary_image.get("src", ""),
             article_url,
             summary_image.get("width"),
             summary_image.get("height"),
@@ -507,6 +507,13 @@ def _valid_image_url(value, base_url="", width=None, height=None):
     if parsed.scheme.lower() not in {"http", "https"} or not parsed.netloc:
         return ""
     path = parsed.path.lower()
+    hostname = (parsed.hostname or "").lower()
+    if (
+        ((hostname == "gravatar.com" or hostname.endswith(".gravatar.com")) and path.startswith("/avatar/"))
+        or hostname == "avatars.githubusercontent.com"
+        or re.search(r"/(?:author[-_])?avatars?(?:[/._-])", path)
+    ):
+        return ""
     if any(marker in path for marker in ("/pixel", "tracking", "spacer", "1x1")):
         return ""
     return candidate
