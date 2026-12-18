@@ -1,5 +1,36 @@
 [
   {
+    "id": "24c2a4402af36a4f",
+    "identityId": "hacker-news:fircelik",
+    "author": "fircelik",
+    "handle": "fircelik",
+    "platform": "hacker-news",
+    "publishedAt": "2026-12-18T09:42:45+00:00",
+    "excerpt": "Show HN: 6 languages (Go, Rust, Python, Java, .NET, Julia) on a messy pipeline",
+    "postUrl": "https://news.ycombinator.com/item?id=50949132",
+    "externalUrl": "https://github.com/firfircelik/six-language-pipeline-bench",
+    "topics": [
+      ".NET",
+      "DevOps",
+      "Python"
+    ]
+  },
+  {
+    "id": "71c3d9537dde1fad",
+    "identityId": "hacker-news:goloroden",
+    "author": "goloroden",
+    "handle": "goloroden",
+    "platform": "hacker-news",
+    "publishedAt": "2026-12-18T05:47:43+00:00",
+    "excerpt": "ArchitectureKit for .NET",
+    "postUrl": "https://news.ycombinator.com/item?id=50947463",
+    "externalUrl": "https://www.eventfoundation.io/resources/blog/architecturekit-ddd-cqrs-and-event-sourcing-for-dotnet",
+    "topics": [
+      ".NET",
+      "Architecture"
+    ]
+  },
+  {
     "id": "305f33262478d4af",
     "identityId": "hacker-news:amir734jj",
     "author": "amir734jj",
@@ -300,34 +331,6 @@
     "excerpt": "Improving CoreCLR + R2R Startup of a Blazor Hybrid App on MAUI",
     "postUrl": "https://www.reddit.com/r/dotnet/comments/1yiojq8/improving_coreclr_r2r_startup_of_a_blazor_hybrid/",
     "externalUrl": "https://fusion.actuallab.net/posts/261206-coreclr-readytorun-startup-blazor-hybrid-maui",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "f358e4177eb95f27",
-    "identityId": "reddit:Competitive-Hold-115",
-    "author": "Competitive-Hold-115",
-    "handle": "Competitive-Hold-115",
-    "platform": "reddit",
-    "publishedAt": "2026-12-11T12:37:36+00:00",
-    "excerpt": "A WPF / .NET 10 dock and widget bar for Windows 11, open source and looking for contributors",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yiahz8/a_wpf_net_10_dock_and_widget_bar_for_windows_11/",
-    "externalUrl": "https://github.com/tigrisloop/dockhaven",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "5e339d0d715526e7",
-    "identityId": "reddit:fiseni",
-    "author": "fiseni",
-    "handle": "fiseni",
-    "platform": "reddit",
-    "publishedAt": "2026-12-11T11:43:40+00:00",
-    "excerpt": "NuSeal 0.8.0 – offline, build-time license validation for commercial NuGet packages",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yi9j29/nuseal_080_offline_buildtime_license_validation/",
-    "externalUrl": "https://github.com/fiseni/NuSeal",
     "topics": [
       ".NET"
     ]
