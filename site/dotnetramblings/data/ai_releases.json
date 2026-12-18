@@ -1,5 +1,24 @@
 [
   {
+    "id": "modelcontextprotocol/csharp-sdk:487248991",
+    "product": "MCP C# SDK",
+    "version": "2.5.0",
+    "tagName": "v2.5.0",
+    "changeType": "breaking-change",
+    "publishedAt": "2026-12-18T01:12:43+00:00",
+    "title": "MCP C# SDK 2.5.0",
+    "summary": "2.5.0 moves the 2.x SDK to the currently supported .NET versions: it adds net11.0 and retires the out-of-support net8.0 and net9.0 targets. It also includes protocol robustness and interop fixes, and a new experimental API that lets hosts control what McpClientTool.InvokeAsync…",
+    "breaking": true,
+    "technologies": [
+      ".NET",
+      "MCP",
+      "SDKs"
+    ],
+    "sourceUrl": "https://github.com/modelcontextprotocol/csharp-sdk/releases/tag/v2.5.0",
+    "repository": "modelcontextprotocol/csharp-sdk",
+    "official": true
+  },
+  {
     "id": "awaescher/OllamaSharp:486310734",
     "product": "OllamaSharp",
     "version": "5.5.6",
