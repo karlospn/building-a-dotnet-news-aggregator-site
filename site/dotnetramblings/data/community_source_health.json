@@ -115,12 +115,12 @@
     "identityId": "reddit-dotnet",
     "platform": "reddit",
     "status": "ok",
-    "published": 20
+    "published": 19
   },
   {
     "identityId": "hacker-news",
     "platform": "hacker-news",
     "status": "ok",
-    "published": 3
+    "published": 4
   }
 ]

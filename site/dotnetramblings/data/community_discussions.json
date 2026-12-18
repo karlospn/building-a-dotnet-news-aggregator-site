@@ -1,5 +1,20 @@
 [
   {
+    "id": "305f33262478d4af",
+    "identityId": "hacker-news:amir734jj",
+    "author": "amir734jj",
+    "handle": "amir734jj",
+    "platform": "hacker-news",
+    "publishedAt": "2026-12-17T22:21:41+00:00",
+    "excerpt": "Show HN: SQL Query Builder in C# with AOT + LINQ Expression support",
+    "postUrl": "https://news.ycombinator.com/item?id=50943769",
+    "externalUrl": "https://sql-builder.hesamian.com/",
+    "topics": [
+      ".NET",
+      "Data"
+    ]
+  },
+  {
     "id": "ea086d0f0977e3b2",
     "identityId": "reddit:craftsman-lembos",
     "author": "craftsman-lembos",
@@ -313,20 +328,6 @@
     "excerpt": "NuSeal 0.8.0 – offline, build-time license validation for commercial NuGet packages",
     "postUrl": "https://www.reddit.com/r/dotnet/comments/1yi9j29/nuseal_080_offline_buildtime_license_validation/",
     "externalUrl": "https://github.com/fiseni/NuSeal",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "1f2755bbab1e1fb7",
-    "identityId": "reddit:alexyakunin",
-    "author": "alexyakunin",
-    "handle": "alexyakunin",
-    "platform": "reddit",
-    "publishedAt": "2026-12-10T23:16:27+00:00",
-    "excerpt": ".NET 11: CoreCLR + ReadyToRun Beats Native AOT on Mobile",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yhwghd/net_11_coreclr_readytorun_beats_native_aot_on/",
-    "externalUrl": "https://fusion.actuallab.net/posts/261205-dotnet-11-coreclr-readytorun-vs-native-aot-mobile",
     "topics": [
       ".NET"
     ]
