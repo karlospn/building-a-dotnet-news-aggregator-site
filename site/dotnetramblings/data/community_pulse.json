@@ -126,10 +126,6 @@
       {
         "platform": "mastodon",
         "postUrl": "https://fosstodon.org/@shawnwildermuth/117785490240284211"
-      },
-      {
-        "platform": "mastodon",
-        "postUrl": "https://fosstodon.org/@shawnwildermuth/117768265988850965"
       }
     ]
   },
@@ -167,42 +163,6 @@
       {
         "platform": "mastodon",
         "postUrl": "https://fosstodon.org/@shawnwildermuth/117774363470131051"
-      }
-    ]
-  },
-  {
-    "id": "0c9f6d7f6a242a4b",
-    "identityId": "mark-downie",
-    "author": "Mark Downie",
-    "handle": "poppastring.com",
-    "platform": "bluesky",
-    "publishedAt": "2026-12-11T19:53:15.277000+00:00",
-    "excerpt": "I have so many concerns about AI. But my deeper concern is that we think we can hold it by the ear. www.poppastring.com/blog/we-have...",
-    "postUrl": "https://bsky.app/profile/poppastring.com/post/3n4g67j6yqc2t",
-    "externalUrl": "https://www.poppastring.com/blog/we-have-the-wolf-by-the-ear",
-    "topics": [
-      "Visual Studio",
-      ".NET",
-      "AI"
-    ]
-  },
-  {
-    "id": "07ffa0c5a793a538",
-    "identityId": "shawn-wildermuth",
-    "author": "Shawn Wildermuth",
-    "handle": "wildermuth.com",
-    "platform": "bluesky",
-    "publishedAt": "2026-12-11T16:30:29+00:00",
-    "excerpt": "Stories I like: How to hire Vue.js developers: a practical guide",
-    "postUrl": "https://bsky.app/profile/wildermuth.com/post/3n4fsuyj4cs2q",
-    "externalUrl": "https://dev.to/silver_scintilla_617290b2/how-to-hire-vuejs-developers-a-practical-guide-3c2a",
-    "topics": [
-      ".NET"
-    ],
-    "alsoOn": [
-      {
-        "platform": "mastodon",
-        "postUrl": "https://fosstodon.org/@shawnwildermuth/117768626450701153"
       }
     ]
   }
