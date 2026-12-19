@@ -48,8 +48,8 @@
     "status": "healthy"
   },
   "azure-blog": {
-    "checkedAt": "2026-12-18T21:26:43.902432+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-19T03:10:58.872434+00:00",
+    "itemCount": 2,
     "message": "",
     "status": "healthy"
   },
@@ -264,8 +264,8 @@
     "status": "healthy"
   },
   "meziantou": {
-    "checkedAt": "2026-12-18T00:02:31.555356+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-19T03:10:42.004661+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -306,8 +306,8 @@
     "status": "healthy"
   },
   "milanjovanovic": {
-    "checkedAt": "2026-12-13T20:38:22.924951+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-19T03:11:00.052630+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -360,8 +360,8 @@
     "status": "healthy"
   },
   "openai": {
-    "checkedAt": "2026-12-18T21:26:32.366071+00:00",
-    "itemCount": 5,
+    "checkedAt": "2026-12-19T03:10:41.599271+00:00",
+    "itemCount": 8,
     "message": "",
     "status": "healthy"
   },
