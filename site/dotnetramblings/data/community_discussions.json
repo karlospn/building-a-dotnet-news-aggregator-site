@@ -306,33 +306,5 @@
     "topics": [
       ".NET"
     ]
-  },
-  {
-    "id": "adb82fc2f269af72",
-    "identityId": "hacker-news:northlondoner",
-    "author": "northlondoner",
-    "handle": "northlondoner",
-    "platform": "hacker-news",
-    "publishedAt": "2026-12-11T23:29:30+00:00",
-    "excerpt": "Research into post-quantum cryptography: SHA-3M-DSA in C#, C and Rust",
-    "postUrl": "https://news.ycombinator.com/item?id=50860767",
-    "externalUrl": "https://github.com/cienvita/pqc",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "01b254a35a21bb1f",
-    "identityId": "reddit:alexyakunin",
-    "author": "alexyakunin",
-    "handle": "alexyakunin",
-    "platform": "reddit",
-    "publishedAt": "2026-12-11T22:41:33+00:00",
-    "excerpt": "Improving CoreCLR + R2R Startup of a Blazor Hybrid App on MAUI",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yiojq8/improving_coreclr_r2r_startup_of_a_blazor_hybrid/",
-    "externalUrl": "https://fusion.actuallab.net/posts/261206-coreclr-readytorun-startup-blazor-hybrid-maui",
-    "topics": [
-      ".NET"
-    ]
   }
 ]
