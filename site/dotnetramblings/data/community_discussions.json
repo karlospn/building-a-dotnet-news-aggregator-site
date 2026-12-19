@@ -292,19 +292,5 @@
     "topics": [
       ".NET"
     ]
-  },
-  {
-    "id": "f0eb53c81c8471b7",
-    "identityId": "reddit:adsfWEFSDF",
-    "author": "adsfWEFSDF",
-    "handle": "adsfWEFSDF",
-    "platform": "reddit",
-    "publishedAt": "2026-12-12T17:36:25+00:00",
-    "excerpt": "Version 4 of my WinUI 3 file manager: .NET 8 to .NET 10 and a new file core",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yj96b8/version_4_of_my_winui_3_file_manager_net_8_to_net/",
-    "externalUrl": "https://www.sfiles.app/blog/s-files-pro-x-4",
-    "topics": [
-      ".NET"
-    ]
   }
 ]
