@@ -192,34 +192,5 @@
     "topics": [
       ".NET"
     ]
-  },
-  {
-    "id": "bb3e4fff67fe2269",
-    "identityId": "reddit:Darex97",
-    "author": "Darex97",
-    "handle": "Darex97",
-    "platform": "reddit",
-    "publishedAt": "2026-12-13T09:09:53+00:00",
-    "excerpt": "Browser audit logs into your own database",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yjqs48/browser_audit_logs_into_your_own_database/",
-    "externalUrl": "https://www.nuget.org/packages/AuditLogLib.AspNetCore",
-    "topics": [
-      ".NET",
-      "Data"
-    ]
-  },
-  {
-    "id": "94f6b60cd70eb0ff",
-    "identityId": "reddit:No-Laugh-8002",
-    "author": "No-Laugh-8002",
-    "handle": "No-Laugh-8002",
-    "platform": "reddit",
-    "publishedAt": "2026-12-13T05:58:17+00:00",
-    "excerpt": "Released Version 4.0.0 of my Non Boxing Unions Generator",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yjnriy/released_version_400_of_my_non_boxing_unions/",
-    "externalUrl": "https://www.nuget.org/packages/NonBoxingUnions.Generator/4.0.0",
-    "topics": [
-      ".NET"
-    ]
   }
 ]
