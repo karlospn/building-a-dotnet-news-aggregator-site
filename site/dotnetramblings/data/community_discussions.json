@@ -178,19 +178,5 @@
       ".NET",
       "AI"
     ]
-  },
-  {
-    "id": "a7e757069b630a8c",
-    "identityId": "reddit:somarajn",
-    "author": "somarajn",
-    "handle": "somarajn",
-    "platform": "reddit",
-    "publishedAt": "2026-12-13T16:30:50+00:00",
-    "excerpt": "I open-sourced Taskist, a task/bug tracker built on .NET 10 + EF Core 10 (MIT). Here's how it's put together",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yjywwv/i_opensourced_taskist_a_taskbug_tracker_built_on/",
-    "externalUrl": "https://github.com/Taskist/taskist",
-    "topics": [
-      ".NET"
-    ]
   }
 ]
