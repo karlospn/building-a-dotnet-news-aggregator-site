@@ -30,8 +30,8 @@
     "status": "healthy"
   },
   "aws-ml-blog": {
-    "checkedAt": "2026-12-18T00:02:34.309114+00:00",
-    "itemCount": 9,
+    "checkedAt": "2026-12-20T02:54:29.462776+00:00",
+    "itemCount": 3,
     "message": "",
     "status": "healthy"
   },
@@ -48,8 +48,8 @@
     "status": "healthy"
   },
   "azure-blog": {
-    "checkedAt": "2026-12-19T03:10:58.872434+00:00",
-    "itemCount": 2,
+    "checkedAt": "2026-12-20T02:54:38.084547+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -114,8 +114,8 @@
     "status": "healthy"
   },
   "docker": {
-    "checkedAt": "2026-12-18T21:29:03.853762+00:00",
-    "itemCount": 3,
+    "checkedAt": "2026-12-20T02:54:42.566046+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -150,9 +150,9 @@
     "status": "healthy"
   },
   "goatreview": {
-    "checkedAt": "2026-12-16T16:32:19.658887+00:00",
+    "checkedAt": "2026-12-20T02:54:41.017272+00:00",
     "itemCount": 0,
-    "message": "<urlopen error [Errno 110] Connection timed out>",
+    "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'goatreview.com'. (_ssl.c:1148)>",
     "status": "error"
   },
   "greg-kamradt": {
@@ -360,8 +360,8 @@
     "status": "healthy"
   },
   "openai": {
-    "checkedAt": "2026-12-19T03:10:41.599271+00:00",
-    "itemCount": 8,
+    "checkedAt": "2026-12-20T02:54:27.806146+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
