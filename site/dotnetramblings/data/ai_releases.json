@@ -1,5 +1,24 @@
 [
   {
+    "id": "SciSharp/LLamaSharp:489409215",
+    "product": "LLamaSharp",
+    "version": "1.1.2",
+    "tagName": "v1.1.2",
+    "changeType": "major-release",
+    "publishedAt": "2026-12-19T20:07:35+00:00",
+    "title": "LLamaSharp 1.1.2",
+    "summary": "Update llama.cpp bindings to v0.9.0 by @sven-n in https://github.com/SciSharp/LLamaSharp/pull/1485 Update llama.cpp bindings to v1.0.0 by @sven-n in https://github.com/SciSharp/LLamaSharp/pull/1486 Update llama.cpp to v1.1.1 by @zsogitbe in…",
+    "breaking": true,
+    "technologies": [
+      ".NET",
+      "Local Models",
+      "SDKs"
+    ],
+    "sourceUrl": "https://github.com/SciSharp/LLamaSharp/releases/tag/v1.1.2",
+    "repository": "SciSharp/LLamaSharp",
+    "official": false
+  },
+  {
     "id": "anthropics/anthropic-sdk-csharp:488327796",
     "product": "Anthropic C# SDK",
     "version": "13.23.0",
