@@ -30,8 +30,8 @@
     "status": "healthy"
   },
   "aws-ml-blog": {
-    "checkedAt": "2026-12-20T02:54:29.462776+00:00",
-    "itemCount": 3,
+    "checkedAt": "2026-12-20T08:53:27.224303+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -48,8 +48,8 @@
     "status": "healthy"
   },
   "azure-blog": {
-    "checkedAt": "2026-12-20T02:54:38.084547+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-20T08:53:30.250605+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -114,8 +114,8 @@
     "status": "healthy"
   },
   "docker": {
-    "checkedAt": "2026-12-20T02:54:42.566046+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-20T08:55:49.692395+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -132,8 +132,8 @@
     "status": "healthy"
   },
   "dotnettips": {
-    "checkedAt": "2026-12-15T09:10:40.944653+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-20T08:53:33.202713+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -150,9 +150,9 @@
     "status": "healthy"
   },
   "goatreview": {
-    "checkedAt": "2026-12-20T02:54:41.017272+00:00",
+    "checkedAt": "2026-12-20T08:55:48.260726+00:00",
     "itemCount": 0,
-    "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'goatreview.com'. (_ssl.c:1148)>",
+    "message": "<urlopen error [Errno 110] Connection timed out>",
     "status": "error"
   },
   "greg-kamradt": {
