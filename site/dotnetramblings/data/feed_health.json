@@ -36,8 +36,8 @@
     "status": "healthy"
   },
   "aws-youtube": {
-    "checkedAt": "2026-12-19T13:13:58.041784+00:00",
-    "itemCount": 2,
+    "checkedAt": "2026-12-20T13:17:01.577251+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -120,8 +120,8 @@
     "status": "healthy"
   },
   "dotnet-youtube": {
-    "checkedAt": "2026-12-18T13:50:45.949761+00:00",
-    "itemCount": 2,
+    "checkedAt": "2026-12-20T13:17:06.894537+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -174,8 +174,8 @@
     "status": "healthy"
   },
   "infoq": {
-    "checkedAt": "2026-12-19T13:14:00.411508+00:00",
-    "itemCount": 2,
+    "checkedAt": "2026-12-20T13:17:03.796207+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -210,8 +210,8 @@
     "status": "healthy"
   },
   "jetbrains-tv": {
-    "checkedAt": "2026-12-18T13:50:43.916575+00:00",
-    "itemCount": 7,
+    "checkedAt": "2026-12-20T13:17:05.087593+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -240,8 +240,8 @@
     "status": "healthy"
   },
   "langchain": {
-    "checkedAt": "2026-12-18T13:50:44.614163+00:00",
-    "itemCount": 3,
+    "checkedAt": "2026-12-20T13:17:05.684418+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -294,14 +294,14 @@
     "status": "healthy"
   },
   "microsoft-developer": {
-    "checkedAt": "2026-12-18T13:50:50.820917+00:00",
-    "itemCount": 3,
+    "checkedAt": "2026-12-20T13:17:11.331077+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
   "microsoft-reactor": {
-    "checkedAt": "2026-12-19T13:13:57.374151+00:00",
-    "itemCount": 3,
+    "checkedAt": "2026-12-20T13:17:00.956692+00:00",
+    "itemCount": 2,
     "message": "",
     "status": "healthy"
   },
@@ -312,8 +312,8 @@
     "status": "healthy"
   },
   "milanjovanovic-youtube": {
-    "checkedAt": "2026-12-13T22:50:03.646936+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-20T13:17:07.487196+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -342,8 +342,8 @@
     "status": "healthy"
   },
   "ned-in-the-cloud": {
-    "checkedAt": "2026-12-16T02:56:19.316050+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-20T13:16:56.263167+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -372,14 +372,14 @@
     "status": "healthy"
   },
   "scott-hanselman": {
-    "checkedAt": "2026-12-18T13:50:47.799061+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-20T13:17:08.572596+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
   "sswtv": {
-    "checkedAt": "2026-12-19T13:14:11.867444+00:00",
-    "itemCount": 4,
+    "checkedAt": "2026-12-20T13:17:14.839921+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -408,8 +408,8 @@
     "status": "healthy"
   },
   "visualstudio": {
-    "checkedAt": "2026-12-19T13:14:06.553992+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-20T13:17:09.579980+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
