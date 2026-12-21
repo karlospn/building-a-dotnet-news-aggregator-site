@@ -78,10 +78,10 @@
     "status": "healthy"
   },
   "code4it": {
-    "checkedAt": "2026-12-21T00:06:36.932652+00:00",
+    "checkedAt": "2026-12-21T09:54:46.322011+00:00",
     "itemCount": 0,
-    "message": "<unknown>:2:0: syntax error",
-    "status": "error"
+    "message": "",
+    "status": "healthy"
   },
   "codeopinion": {
     "checkedAt": "2026-12-11T22:41:12.560764+00:00",
@@ -102,8 +102,8 @@
     "status": "healthy"
   },
   "damienbod": {
-    "checkedAt": "2026-12-04T03:44:20.622528+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-21T09:55:00.021099+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -150,9 +150,9 @@
     "status": "healthy"
   },
   "goatreview": {
-    "checkedAt": "2026-12-20T08:55:48.260726+00:00",
+    "checkedAt": "2026-12-21T09:54:58.795290+00:00",
     "itemCount": 0,
-    "message": "<urlopen error [Errno 110] Connection timed out>",
+    "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'goatreview.com'. (_ssl.c:1148)>",
     "status": "error"
   },
   "greg-kamradt": {
@@ -246,8 +246,8 @@
     "status": "healthy"
   },
   "mark-seemann": {
-    "checkedAt": "2026-12-16T05:24:59.626601+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-21T09:54:59.147828+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
