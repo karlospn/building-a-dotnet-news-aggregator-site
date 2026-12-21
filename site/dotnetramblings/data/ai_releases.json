@@ -1,5 +1,24 @@
 [
   {
+    "id": "awaescher/OllamaSharp:490437912",
+    "product": "OllamaSharp",
+    "version": "5.5.7",
+    "tagName": "5.5.7",
+    "changeType": "sdk-release",
+    "publishedAt": "2026-12-20T21:49:15+00:00",
+    "title": "OllamaSharp 5.5.7",
+    "summary": "Throw ResponseError for error lines in chat and generate streams by @alialrikabi313 in https://github.com/awaescher/OllamaSharp/pull/409 @alialrikabi313 made their first contribution in https://github.com/awaescher/OllamaSharp/pull/409 Full Changelog:…",
+    "breaking": false,
+    "technologies": [
+      ".NET",
+      "Local Models",
+      "SDKs"
+    ],
+    "sourceUrl": "https://github.com/awaescher/OllamaSharp/releases/tag/5.5.7",
+    "repository": "awaescher/OllamaSharp",
+    "official": false
+  },
+  {
     "id": "SciSharp/LLamaSharp:489409215",
     "product": "LLamaSharp",
     "version": "1.1.2",
