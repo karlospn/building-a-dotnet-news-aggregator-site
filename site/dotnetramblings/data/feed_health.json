@@ -78,10 +78,10 @@
     "status": "healthy"
   },
   "code4it": {
-    "checkedAt": "2026-09-30T17:16:24.314390+00:00",
+    "checkedAt": "2026-12-21T00:06:36.932652+00:00",
     "itemCount": 0,
-    "message": "",
-    "status": "healthy"
+    "message": "<unknown>:2:0: syntax error",
+    "status": "error"
   },
   "codeopinion": {
     "checkedAt": "2026-12-11T22:41:12.560764+00:00",
@@ -306,8 +306,8 @@
     "status": "healthy"
   },
   "milanjovanovic": {
-    "checkedAt": "2026-12-19T03:11:00.052630+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-21T00:06:34.167602+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
