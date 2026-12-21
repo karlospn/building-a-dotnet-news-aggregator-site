@@ -149,34 +149,5 @@
       ".NET",
       "Data"
     ]
-  },
-  {
-    "id": "6f4d896321c2198f",
-    "identityId": "reddit:FereshKh",
-    "author": "FereshKh",
-    "handle": "FereshKh",
-    "platform": "reddit",
-    "publishedAt": "2026-12-14T02:17:39+00:00",
-    "excerpt": "C# Series(Intermediate and Advanced)",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ykbmkm/c_seriesintermediate_and_advanced/",
-    "externalUrl": "https://youtube.com/playlist?list=PLZTs0JBNZMek&si=JVNqxq426ol51zDr",
-    "topics": [
-      ".NET"
-    ]
-  },
-  {
-    "id": "f1dd02950224561c",
-    "identityId": "reddit:Nanushu",
-    "author": "Nanushu",
-    "handle": "Nanushu",
-    "platform": "reddit",
-    "publishedAt": "2026-12-14T01:58:43+00:00",
-    "excerpt": "I built an open-source agents platform in C# to avoid fragmented tool sets, this is how it's built and what I've learned.",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ykb9g0/i_built_an_opensource_agents_platform_in_c_to/",
-    "externalUrl": "https://github.com/nanush-net/spondere",
-    "topics": [
-      ".NET",
-      "AI"
-    ]
   }
 ]
