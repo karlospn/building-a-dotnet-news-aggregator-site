@@ -134,20 +134,5 @@
     "topics": [
       ".NET"
     ]
-  },
-  {
-    "id": "c6277e4cc80385ad",
-    "identityId": "reddit:dbForge",
-    "author": "dbForge",
-    "handle": "dbForge",
-    "platform": "reddit",
-    "publishedAt": "2026-12-14T13:18:38+00:00",
-    "excerpt": "Building a C# MCP server for a database: start from scratch or use an existing sample?",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ykmqcy/building_a_c_mcp_server_for_a_database_start_from/",
-    "externalUrl": "https://www.devart.com/dotconnect",
-    "topics": [
-      ".NET",
-      "Data"
-    ]
   }
 ]

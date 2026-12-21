@@ -107,41 +107,5 @@
         "postUrl": "https://fosstodon.org/@shawnwildermuth/117785613008124459"
       }
     ]
-  },
-  {
-    "id": "39a59e0c5f2546bd",
-    "identityId": "shawn-wildermuth",
-    "author": "Shawn Wildermuth",
-    "handle": "wildermuth.com",
-    "platform": "bluesky",
-    "publishedAt": "2026-12-14T15:59:10+00:00",
-    "excerpt": "ICYMI: From My Blog: Slowly Adapting AI for Code Generation #claude #ai #codegen",
-    "postUrl": "https://bsky.app/profile/wildermuth.com/post/3n4ncjpng222c",
-    "externalUrl": "https://blog.wildermuth.com/2026/12/10/slowly-adopting-ai-for-code-generation",
-    "topics": [
-      ".NET",
-      "AI"
-    ],
-    "alsoOn": [
-      {
-        "platform": "mastodon",
-        "postUrl": "https://fosstodon.org/@shawnwildermuth/117785490240284211"
-      }
-    ]
-  },
-  {
-    "id": "7ee5e411d9e74be4",
-    "identityId": "khalid-abuhakmeh",
-    "author": "Khalid Abuhakmeh",
-    "handle": "Khalid ⚡",
-    "platform": "mastodon",
-    "publishedAt": "2026-12-14T15:07:20+00:00",
-    "excerpt": "“Titanic captain insists it isn't sinking” @ nilay_patel https://www. theverge.com/podcast/1049447/s tack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-    "postUrl": "https://mastodon.social/@khalidabuhakmeh/117785286454774510",
-    "externalUrl": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-    "topics": [
-      ".NET",
-      "AI"
-    ]
   }
 ]
