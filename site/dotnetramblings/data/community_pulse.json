@@ -70,42 +70,5 @@
       "Azure",
       "AI"
     ]
-  },
-  {
-    "id": "2f1c16dd37d90a6b",
-    "identityId": "dotnet",
-    "author": ".NET",
-    "handle": "dot.net",
-    "platform": "bluesky",
-    "publishedAt": "2026-12-14T17:00:01.078000+00:00",
-    "excerpt": ".NET 10 & 11 December 2026 updates include critical security fixes. .NET 8 & 9 are out of support—upgrade now to stay secure. 🔗 Check advisories, release notes, and downloads here: msft.it/63327xpv7W",
-    "postUrl": "https://bsky.app/profile/dot.net/post/3n4nfwixasu2k",
-    "externalUrl": "https://msft.it/63327xpv7W",
-    "topics": [
-      ".NET",
-      "Security"
-    ]
-  },
-  {
-    "id": "d42f994ac05b9e38",
-    "identityId": "shawn-wildermuth",
-    "author": "Shawn Wildermuth",
-    "handle": "wildermuth.com",
-    "platform": "bluesky",
-    "publishedAt": "2026-12-14T16:30:23+00:00",
-    "excerpt": "Stories I like: Azure SQL Database vs SQL Server on Azure VM: Cost Comparison (2026)",
-    "postUrl": "https://bsky.app/profile/wildermuth.com/post/3n4nebk3dn42r",
-    "externalUrl": "https://dev.to/lingamsuyambu/azure-sql-database-vs-sql-server-on-azure-vm-cost-comparison-2026-5cfn",
-    "topics": [
-      ".NET",
-      "Azure",
-      "Data"
-    ],
-    "alsoOn": [
-      {
-        "platform": "mastodon",
-        "postUrl": "https://fosstodon.org/@shawnwildermuth/117785613008124459"
-      }
-    ]
   }
 ]
