@@ -120,19 +120,5 @@
         ]
       }
     ]
-  },
-  {
-    "id": "0918af47726de221",
-    "identityId": "reddit:Xenoprimate2",
-    "author": "Xenoprimate2",
-    "handle": "Xenoprimate2",
-    "platform": "reddit",
-    "publishedAt": "2026-12-15T03:00:34+00:00",
-    "excerpt": "OnlySpans: The advanced C# I used to make TinyFFR fast",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yl5tj6/onlyspans_the_advanced_c_i_used_to_make_tinyffr/",
-    "externalUrl": "https://benbowen.blog/post/advanced-csharp-used-to-make-tinyffr",
-    "topics": [
-      ".NET"
-    ]
   }
 ]
