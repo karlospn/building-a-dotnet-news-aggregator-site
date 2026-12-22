@@ -210,8 +210,8 @@
     "status": "healthy"
   },
   "jetbrains-tv": {
-    "checkedAt": "2026-12-21T16:51:22.061963+00:00",
-    "itemCount": 3,
+    "checkedAt": "2026-12-22T14:59:20.344129+00:00",
+    "itemCount": 4,
     "message": "",
     "status": "healthy"
   },
@@ -282,8 +282,8 @@
     "status": "healthy"
   },
   "microsoft-azure": {
-    "checkedAt": "2026-12-21T16:51:21.335705+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-22T14:59:16.138580+00:00",
+    "itemCount": 2,
     "message": "",
     "status": "healthy"
   },
@@ -294,14 +294,14 @@
     "status": "healthy"
   },
   "microsoft-developer": {
-    "checkedAt": "2026-12-20T13:17:11.331077+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-22T14:59:19.536406+00:00",
+    "itemCount": 2,
     "message": "",
     "status": "healthy"
   },
   "microsoft-reactor": {
-    "checkedAt": "2026-12-21T16:51:17.458114+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-22T14:59:12.569606+00:00",
+    "itemCount": 6,
     "message": "",
     "status": "healthy"
   },
@@ -312,8 +312,8 @@
     "status": "healthy"
   },
   "milanjovanovic-youtube": {
-    "checkedAt": "2026-12-21T16:51:24.566609+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-22T14:59:18.891770+00:00",
+    "itemCount": 2,
     "message": "",
     "status": "healthy"
   },
@@ -396,8 +396,8 @@
     "status": "healthy"
   },
   "techworld-with-nana": {
-    "checkedAt": "2026-12-16T17:57:23.655985+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-22T14:59:24.726187+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
