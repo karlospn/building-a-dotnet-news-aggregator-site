@@ -72,53 +72,5 @@
     "topics": [
       ".NET"
     ]
-  },
-  {
-    "id": "40465ef97de827fb",
-    "identityId": "reddit:RemigiuszZalewski",
-    "author": "RemigiuszZalewski",
-    "handle": "RemigiuszZalewski",
-    "platform": "reddit",
-    "publishedAt": "2026-12-15T17:24:36+00:00",
-    "excerpt": "Why Your SQL Queries Are Slow (Database Indexes Explained with EF Core)",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yllvgn/why_your_sql_queries_are_slow_database_indexes/",
-    "externalUrl": "https://youtu.be/9bacCC_4xFY",
-    "topics": [
-      ".NET",
-      "Data"
-    ]
-  },
-  {
-    "id": "05b05a5e17d5fa79",
-    "identityId": "reddit:YardenPath",
-    "author": "YardenPath",
-    "handle": "YardenPath",
-    "platform": "reddit",
-    "publishedAt": "2026-12-15T17:01:10+00:00",
-    "excerpt": "Why my Postgres timestamp tests passed on a Mac and failed on Linux",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1yllaf7/why_my_postgres_timestamp_tests_passed_on_a_mac/",
-    "externalUrl": "https://www.jereme.net/writings/postgres-timestamp-precision-dotnet",
-    "topics": [
-      ".NET",
-      "Data"
-    ],
-    "alsoOn": [
-      {
-        "id": "3f96137fe99d92bf",
-        "identityId": "hacker-news:jeremee",
-        "author": "jeremee",
-        "handle": "jeremee",
-        "platform": "hacker-news",
-        "publishedAt": "2026-12-15T16:52:49+00:00",
-        "excerpt": "Postgres timestamp precision in .NET: from bug to AI guardrail",
-        "postUrl": "https://news.ycombinator.com/item?id=50907290",
-        "externalUrl": "https://www.jereme.net/writings/postgres-timestamp-precision-dotnet",
-        "topics": [
-          ".NET",
-          "AI",
-          "Data"
-        ]
-      }
-    ]
   }
 ]

@@ -1,5 +1,34 @@
 [
   {
+    "id": "9494081f2f4a1968",
+    "identityId": "dotnet",
+    "author": ".NET",
+    "handle": ".NET",
+    "platform": "mastodon",
+    "publishedAt": "2026-12-22T17:10:04+00:00",
+    "excerpt": "📰 What’s new for AI in .NET 11 The .NET AI building blocks grew beyond chat in the .NET 11 release cycle. See what's new for models, decisions, documents, vector data, speech, tools, and MCP. https:// devblogs.microsoft.com/dotnet/ whats-new-for-ai-dotnet-11/ # dotnet",
+    "postUrl": "https://dotnet.social/@dotnet/117831067559707936",
+    "externalUrl": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11",
+    "topics": [
+      ".NET",
+      "AI"
+    ]
+  },
+  {
+    "id": "c1b84da920c3d631",
+    "identityId": "dotnet",
+    "author": ".NET",
+    "handle": "dot.net",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-22T17:00:01.380000+00:00",
+    "excerpt": "Explore IDecisionClient in msft.it/63329xZiWS: a new .NET API for decision models that return probabilities for options, helping apps decide when to act autonomously or escalate. Try it with hosted or local models in C#. 🔗 msft.it/63327xZiWU",
+    "postUrl": "https://bsky.app/profile/dot.net/post/3n5bjnv23xr2s",
+    "externalUrl": "https://msft.it/63327xZiWU",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
     "id": "dbba66533d5f6f40",
     "identityId": "shawn-wildermuth",
     "author": "Shawn Wildermuth",
