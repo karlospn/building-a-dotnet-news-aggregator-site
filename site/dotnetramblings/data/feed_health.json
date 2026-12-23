@@ -30,8 +30,8 @@
     "status": "healthy"
   },
   "aws-ml-blog": {
-    "checkedAt": "2026-12-22T18:31:38.232346+00:00",
-    "itemCount": 8,
+    "checkedAt": "2026-12-23T00:53:49.521369+00:00",
+    "itemCount": 14,
     "message": "",
     "status": "healthy"
   },
@@ -102,8 +102,8 @@
     "status": "healthy"
   },
   "damienbod": {
-    "checkedAt": "2026-12-21T09:55:00.021099+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-23T00:53:55.987599+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -246,8 +246,8 @@
     "status": "healthy"
   },
   "mark-seemann": {
-    "checkedAt": "2026-12-21T09:54:59.147828+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-23T00:53:55.311092+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -264,8 +264,8 @@
     "status": "healthy"
   },
   "meziantou": {
-    "checkedAt": "2026-12-21T20:37:00.550556+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-23T00:53:47.513048+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -360,8 +360,8 @@
     "status": "healthy"
   },
   "openai": {
-    "checkedAt": "2026-12-22T18:31:35.163087+00:00",
-    "itemCount": 2,
+    "checkedAt": "2026-12-23T00:53:47.179524+00:00",
+    "itemCount": 4,
     "message": "",
     "status": "healthy"
   },
@@ -402,8 +402,8 @@
     "status": "healthy"
   },
   "visual-studio-blog": {
-    "checkedAt": "2026-12-12T13:00:47.440028+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-23T00:53:47.410974+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
