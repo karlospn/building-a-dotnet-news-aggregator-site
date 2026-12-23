@@ -62,42 +62,5 @@
     "topics": [
       ".NET"
     ]
-  },
-  {
-    "id": "c32cb35cf6e83cae",
-    "identityId": "shawn-wildermuth",
-    "author": "Shawn Wildermuth",
-    "handle": "Shawn Wildermuth (🇺🇦++)",
-    "platform": "mastodon",
-    "publishedAt": "2026-12-16T15:30:18+00:00",
-    "excerpt": "Stories I like: Speed Up Your .NET Core Web API by 99% with Redis Cache https://www. youtube.com/watch?v=Ut9EpewEOH I&t=245s",
-    "postUrl": "https://fosstodon.org/@shawnwildermuth/117796701360836347",
-    "externalUrl": "https://www.youtube.com/watch?v=Ut9EpewEOHI&t=245s",
-    "topics": [
-      ".NET",
-      "Data"
-    ],
-    "alsoOn": [
-      {
-        "platform": "bluesky",
-        "postUrl": "https://bsky.app/profile/wildermuth.com/post/3n4sbtvly5q2g"
-      }
-    ]
-  },
-  {
-    "id": "bb67223cf1ac9deb",
-    "identityId": "dotnet",
-    "author": ".NET",
-    "handle": "dot.net",
-    "platform": "bluesky",
-    "publishedAt": "2026-12-16T14:46:01.300000+00:00",
-    "excerpt": "Explore how to serve open AI models with vLLM, .NET, and Aspire. Learn to run fast, GPU-optimized open models on your infrastructure or Azure serverless GPUs, including chat, vision-language, and embeddings. 👷🏼Start building today: msft.it/63329xkSYz",
-    "postUrl": "https://bsky.app/profile/dot.net/post/3n4s7eqjx7g2f",
-    "externalUrl": "https://msft.it/63329xkSYz",
-    "topics": [
-      ".NET",
-      "Azure",
-      "AI"
-    ]
   }
 ]

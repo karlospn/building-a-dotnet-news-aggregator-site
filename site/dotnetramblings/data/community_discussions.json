@@ -44,19 +44,5 @@
       ".NET",
       "Data"
     ]
-  },
-  {
-    "id": "ea086d0f0977e3b2",
-    "identityId": "reddit:craftsman-lembos",
-    "author": "craftsman-lembos",
-    "handle": "craftsman-lembos",
-    "platform": "reddit",
-    "publishedAt": "2026-12-16T22:12:07+00:00",
-    "excerpt": "Lembos: an open-source internal developer platform on .NET 10 — Hot Chocolate, Blazor, Temporal and Aspire",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ymm5xu/lembos_an_opensource_internal_developer_platform/",
-    "externalUrl": "https://github.com/lembosproj/platform",
-    "topics": [
-      ".NET"
-    ]
   }
 ]
