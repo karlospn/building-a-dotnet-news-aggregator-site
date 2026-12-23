@@ -58,19 +58,5 @@
     "topics": [
       ".NET"
     ]
-  },
-  {
-    "id": "c3c45ad7503ce65e",
-    "identityId": "reddit:Single_Bumblebee_692",
-    "author": "Single_Bumblebee_692",
-    "handle": "Single_Bumblebee_692",
-    "platform": "reddit",
-    "publishedAt": "2026-12-16T07:47:12+00:00",
-    "excerpt": "I built a C# source generator that turns an existing ASP.NET Core API into an MCP server",
-    "postUrl": "https://www.reddit.com/r/dotnet/comments/1ym41rx/i_built_a_c_source_generator_that_turns_an/",
-    "externalUrl": "https://github.com/Kebechet/Api.ToMcp",
-    "topics": [
-      ".NET"
-    ]
   }
 ]
