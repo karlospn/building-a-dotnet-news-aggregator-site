@@ -101,7 +101,7 @@
     "identityId": "scott-hanselman",
     "platform": "bluesky",
     "status": "ok",
-    "candidates": 8,
+    "candidates": 9,
     "published": 1
   },
   {
@@ -114,8 +114,7 @@
   {
     "identityId": "reddit-dotnet",
     "platform": "reddit",
-    "status": "error",
-    "error": "HTTP 500",
+    "status": "ok",
     "published": 2
   },
   {
