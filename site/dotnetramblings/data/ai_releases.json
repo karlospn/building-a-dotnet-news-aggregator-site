@@ -1,5 +1,24 @@
 [
   {
+    "id": "anthropics/anthropic-sdk-csharp:493336355",
+    "product": "Anthropic C# SDK",
+    "version": "13.25.0",
+    "tagName": "Anthropic-v13.25.0",
+    "changeType": "sdk-release",
+    "publishedAt": "2026-12-22T18:33:31+00:00",
+    "title": "Anthropic C# SDK 13.25.0",
+    "summary": "api: add schemaenforcementfailed to the beta stopdetails types api: add support for Claude Tag Bundle credentials and domains api: add support for creating and renaming Claude Tag Bundles api: add support for resumption and server timeouts Send the resumption-2026-10-08 beta and…",
+    "breaking": false,
+    "technologies": [
+      ".NET",
+      "Anthropic",
+      "SDKs"
+    ],
+    "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v13.25.0",
+    "repository": "anthropics/anthropic-sdk-csharp",
+    "official": true
+  },
+  {
     "id": "anthropics/anthropic-sdk-csharp:491729559",
     "product": "Anthropic C# SDK",
     "version": "13.24.0",
@@ -943,25 +962,6 @@
     ],
     "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.26.0",
     "repository": "microsoft/agent-framework",
-    "official": true
-  },
-  {
-    "id": "anthropics/anthropic-sdk-csharp:421856424",
-    "product": "Anthropic C# SDK",
-    "version": "13.2.0",
-    "tagName": "Anthropic-v13.2.0",
-    "changeType": "sdk-release",
-    "publishedAt": "2026-10-23T13:08:58+00:00",
-    "title": "Anthropic C# SDK 13.2.0",
-    "summary": "api: add support for message threads api: add usage and cost reports by dimension, mark older reports legacy tools: restore the released tool runner behavior when the caller changes its state tools: throw again when a stream of the tool runner is not read to its end docs: fix…",
-    "breaking": false,
-    "technologies": [
-      ".NET",
-      "Anthropic",
-      "SDKs"
-    ],
-    "sourceUrl": "https://github.com/anthropics/anthropic-sdk-csharp/releases/tag/Anthropic-v13.2.0",
-    "repository": "anthropics/anthropic-sdk-csharp",
     "official": true
   },
   {
