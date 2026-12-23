@@ -30,8 +30,8 @@
     "status": "healthy"
   },
   "aws-ml-blog": {
-    "checkedAt": "2026-12-23T00:53:49.521369+00:00",
-    "itemCount": 14,
+    "checkedAt": "2026-12-23T18:26:30.309832+00:00",
+    "itemCount": 8,
     "message": "",
     "status": "healthy"
   },
@@ -114,8 +114,8 @@
     "status": "healthy"
   },
   "docker": {
-    "checkedAt": "2026-12-22T18:31:47.126196+00:00",
-    "itemCount": 3,
+    "checkedAt": "2026-12-23T18:28:54.928053+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -150,9 +150,9 @@
     "status": "healthy"
   },
   "goatreview": {
-    "checkedAt": "2026-12-21T09:54:58.795290+00:00",
+    "checkedAt": "2026-12-23T18:28:52.818031+00:00",
     "itemCount": 0,
-    "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'goatreview.com'. (_ssl.c:1148)>",
+    "message": "<urlopen error [Errno 110] Connection timed out>",
     "status": "error"
   },
   "greg-kamradt": {
@@ -186,8 +186,8 @@
     "status": "healthy"
   },
   "irina-dominte": {
-    "checkedAt": "2026-12-22T09:43:19.671122+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-23T18:28:54.116484+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -198,8 +198,8 @@
     "status": "healthy"
   },
   "jeremydmiller": {
-    "checkedAt": "2026-12-21T20:36:57.493448+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-23T18:26:24.966526+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -264,8 +264,8 @@
     "status": "healthy"
   },
   "meziantou": {
-    "checkedAt": "2026-12-23T00:53:47.513048+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-23T18:26:27.868933+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -288,8 +288,8 @@
     "status": "healthy"
   },
   "microsoft-devblogs": {
-    "checkedAt": "2026-12-22T02:29:20.370074+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-23T18:26:24.623464+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -360,8 +360,8 @@
     "status": "healthy"
   },
   "openai": {
-    "checkedAt": "2026-12-23T00:53:47.179524+00:00",
-    "itemCount": 4,
+    "checkedAt": "2026-12-23T18:26:27.248884+00:00",
+    "itemCount": 3,
     "message": "",
     "status": "healthy"
   },
