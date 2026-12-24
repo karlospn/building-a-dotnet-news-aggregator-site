@@ -30,8 +30,8 @@
     "status": "healthy"
   },
   "aws-ml-blog": {
-    "checkedAt": "2026-12-23T18:26:30.309832+00:00",
-    "itemCount": 8,
+    "checkedAt": "2026-12-24T01:00:41.720791+00:00",
+    "itemCount": 10,
     "message": "",
     "status": "healthy"
   },
@@ -360,8 +360,8 @@
     "status": "healthy"
   },
   "openai": {
-    "checkedAt": "2026-12-23T18:26:27.248884+00:00",
-    "itemCount": 3,
+    "checkedAt": "2026-12-24T01:00:39.405685+00:00",
+    "itemCount": 2,
     "message": "",
     "status": "healthy"
   },
