@@ -45,15 +45,15 @@
     "identityId": "shawn-wildermuth",
     "platform": "bluesky",
     "status": "ok",
-    "candidates": 13,
-    "published": 1
+    "candidates": 10,
+    "published": 0
   },
   {
     "identityId": "shawn-wildermuth",
     "platform": "mastodon",
     "status": "ok",
     "candidates": 18,
-    "published": 1
+    "published": 0
   },
   {
     "identityId": "tanner-gooding",
@@ -102,7 +102,7 @@
     "platform": "bluesky",
     "status": "ok",
     "candidates": 9,
-    "published": 1
+    "published": 0
   },
   {
     "identityId": "david-fowler",
@@ -114,8 +114,7 @@
   {
     "identityId": "reddit-dotnet",
     "platform": "reddit",
-    "status": "error",
-    "error": "HTTP 500",
+    "status": "ok",
     "published": 0
   },
   {
