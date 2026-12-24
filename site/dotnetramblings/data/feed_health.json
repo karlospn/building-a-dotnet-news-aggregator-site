@@ -30,8 +30,8 @@
     "status": "healthy"
   },
   "aws-ml-blog": {
-    "checkedAt": "2026-12-24T09:39:40.596345+00:00",
-    "itemCount": 8,
+    "checkedAt": "2026-12-24T18:05:08.875239+00:00",
+    "itemCount": 4,
     "message": "",
     "status": "healthy"
   },
@@ -180,8 +180,8 @@
     "status": "healthy"
   },
   "infoq-dotnet": {
-    "checkedAt": "2026-12-18T21:26:27.018131+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-24T18:05:01.619506+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -360,8 +360,8 @@
     "status": "healthy"
   },
   "openai": {
-    "checkedAt": "2026-12-24T01:00:39.405685+00:00",
-    "itemCount": 2,
+    "checkedAt": "2026-12-24T18:05:06.952602+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -402,8 +402,8 @@
     "status": "healthy"
   },
   "visual-studio-blog": {
-    "checkedAt": "2026-12-23T00:53:47.410974+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-24T18:05:07.115339+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
