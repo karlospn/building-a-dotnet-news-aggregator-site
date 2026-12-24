@@ -30,8 +30,8 @@
     "status": "healthy"
   },
   "aws-ml-blog": {
-    "checkedAt": "2026-12-24T01:00:41.720791+00:00",
-    "itemCount": 10,
+    "checkedAt": "2026-12-24T09:39:40.596345+00:00",
+    "itemCount": 8,
     "message": "",
     "status": "healthy"
   },
@@ -114,8 +114,8 @@
     "status": "healthy"
   },
   "docker": {
-    "checkedAt": "2026-12-23T18:28:54.928053+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-24T09:41:59.989234+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
