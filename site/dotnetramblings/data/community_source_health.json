@@ -114,7 +114,8 @@
   {
     "identityId": "reddit-dotnet",
     "platform": "reddit",
-    "status": "ok",
+    "status": "error",
+    "error": "HTTP 500",
     "published": 0
   },
   {
