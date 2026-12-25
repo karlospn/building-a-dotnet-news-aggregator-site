@@ -31,7 +31,7 @@
     "identityId": "mark-downie",
     "platform": "bluesky",
     "status": "ok",
-    "candidates": 1,
+    "candidates": 0,
     "published": 0
   },
   {
@@ -114,13 +114,14 @@
   {
     "identityId": "reddit-dotnet",
     "platform": "reddit",
-    "status": "ok",
+    "status": "error",
+    "error": "HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently",
     "published": 0
   },
   {
     "identityId": "hacker-news",
     "platform": "hacker-news",
     "status": "ok",
-    "published": 3
+    "published": 1
   }
 ]
