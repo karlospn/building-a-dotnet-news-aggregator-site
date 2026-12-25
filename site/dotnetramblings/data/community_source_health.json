@@ -45,15 +45,15 @@
     "identityId": "shawn-wildermuth",
     "platform": "bluesky",
     "status": "ok",
-    "candidates": 10,
-    "published": 0
+    "candidates": 11,
+    "published": 1
   },
   {
     "identityId": "shawn-wildermuth",
     "platform": "mastodon",
     "status": "ok",
-    "candidates": 18,
-    "published": 0
+    "candidates": 19,
+    "published": 1
   },
   {
     "identityId": "tanner-gooding",
@@ -122,6 +122,6 @@
     "identityId": "hacker-news",
     "platform": "hacker-news",
     "status": "ok",
-    "published": 1
+    "published": 0
   }
 ]

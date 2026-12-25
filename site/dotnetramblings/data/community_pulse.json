@@ -1,5 +1,27 @@
 [
   {
+    "id": "51a3df58d9b1f1cc",
+    "identityId": "shawn-wildermuth",
+    "author": "Shawn Wildermuth",
+    "handle": "wildermuth.com",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-25T16:28:06+00:00",
+    "excerpt": "Stories I like: How to enable Entra-only authentication on Azure SQL without locking anyone out",
+    "postUrl": "https://bsky.app/profile/wildermuth.com/post/3n5izbne3bl22",
+    "externalUrl": "https://www.red-gate.com/simple-talk/databases/azure-sql-entra-only-authentication-defender",
+    "topics": [
+      ".NET",
+      "Azure",
+      "Data"
+    ],
+    "alsoOn": [
+      {
+        "platform": "mastodon",
+        "postUrl": "https://fosstodon.org/@shawnwildermuth/117847889428005335"
+      }
+    ]
+  },
+  {
     "id": "9494081f2f4a1968",
     "identityId": "dotnet",
     "author": ".NET",

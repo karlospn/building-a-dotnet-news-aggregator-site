@@ -1,18 +1,1 @@
-[
-  {
-    "id": "24c2a4402af36a4f",
-    "identityId": "hacker-news:fircelik",
-    "author": "fircelik",
-    "handle": "fircelik",
-    "platform": "hacker-news",
-    "publishedAt": "2026-12-18T09:42:45+00:00",
-    "excerpt": "Show HN: 6 languages (Go, Rust, Python, Java, .NET, Julia) on a messy pipeline",
-    "postUrl": "https://news.ycombinator.com/item?id=50949132",
-    "externalUrl": "https://github.com/firfircelik/six-language-pipeline-bench",
-    "topics": [
-      ".NET",
-      "DevOps",
-      "Python"
-    ]
-  }
-]
+[]
