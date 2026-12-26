@@ -45,7 +45,7 @@
     "identityId": "shawn-wildermuth",
     "platform": "bluesky",
     "status": "ok",
-    "candidates": 11,
+    "candidates": 10,
     "published": 1
   },
   {
@@ -87,7 +87,7 @@
     "identityId": "khalid-abuhakmeh",
     "platform": "mastodon",
     "status": "ok",
-    "candidates": 1,
+    "candidates": 2,
     "published": 0
   },
   {
