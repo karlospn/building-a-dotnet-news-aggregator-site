@@ -115,7 +115,7 @@
     "identityId": "reddit-dotnet",
     "platform": "reddit",
     "status": "error",
-    "error": "HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently",
+    "error": "HTTP 500",
     "published": 0
   },
   {
