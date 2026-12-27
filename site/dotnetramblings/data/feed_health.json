@@ -18,8 +18,8 @@
     "status": "healthy"
   },
   "aws-developers-youtube": {
-    "checkedAt": "2026-12-25T14:45:46.756700+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-27T14:32:47.979237+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -312,8 +312,8 @@
     "status": "healthy"
   },
   "milanjovanovic-youtube": {
-    "checkedAt": "2026-12-26T14:09:38.113003+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-27T14:32:47.458595+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
