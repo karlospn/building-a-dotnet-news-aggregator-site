@@ -36,8 +36,8 @@
     "status": "healthy"
   },
   "aws-youtube": {
-    "checkedAt": "2026-12-26T14:09:45.811100+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-28T17:46:09.698285+00:00",
+    "itemCount": 2,
     "message": "",
     "status": "healthy"
   },
@@ -168,14 +168,14 @@
     "status": "healthy"
   },
   "ibm-technology": {
-    "checkedAt": "2026-12-26T14:09:31.928118+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-28T17:46:06.135448+00:00",
+    "itemCount": 2,
     "message": "",
     "status": "healthy"
   },
   "infoq": {
-    "checkedAt": "2026-12-23T14:52:24.724142+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-28T17:46:11.825302+00:00",
+    "itemCount": 3,
     "message": "",
     "status": "healthy"
   },
@@ -210,8 +210,8 @@
     "status": "healthy"
   },
   "jetbrains-tv": {
-    "checkedAt": "2026-12-24T14:49:54.303570+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-28T17:46:12.872370+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
@@ -234,10 +234,10 @@
     "status": "healthy"
   },
   "julie-ng": {
-    "checkedAt": "2026-12-25T14:45:35.645759+00:00",
+    "checkedAt": "2026-12-28T17:46:05.334701+00:00",
     "itemCount": 0,
-    "message": "",
-    "status": "healthy"
+    "message": "YouTube channel URL could not be resolved",
+    "status": "error"
   },
   "langchain": {
     "checkedAt": "2026-12-26T14:09:34.139378+00:00",
@@ -408,8 +408,8 @@
     "status": "healthy"
   },
   "visualstudio": {
-    "checkedAt": "2026-12-26T14:09:41.444658+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-28T17:46:17.042671+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
