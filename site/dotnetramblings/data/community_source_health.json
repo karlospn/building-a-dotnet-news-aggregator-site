@@ -17,7 +17,7 @@
     "identityId": "andrew-lock",
     "platform": "bluesky",
     "status": "ok",
-    "candidates": 13,
+    "candidates": 12,
     "published": 0
   },
   {
@@ -45,15 +45,15 @@
     "identityId": "shawn-wildermuth",
     "platform": "bluesky",
     "status": "ok",
-    "candidates": 8,
-    "published": 1
+    "candidates": 10,
+    "published": 2
   },
   {
     "identityId": "shawn-wildermuth",
     "platform": "mastodon",
     "status": "ok",
     "candidates": 19,
-    "published": 1
+    "published": 2
   },
   {
     "identityId": "tanner-gooding",
@@ -101,7 +101,7 @@
     "identityId": "scott-hanselman",
     "platform": "bluesky",
     "status": "ok",
-    "candidates": 9,
+    "candidates": 8,
     "published": 0
   },
   {
@@ -115,7 +115,7 @@
     "identityId": "reddit-dotnet",
     "platform": "reddit",
     "status": "error",
-    "error": "HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently",
+    "error": "HTTP 500",
     "published": 0
   },
   {

@@ -1,5 +1,26 @@
 [
   {
+    "id": "4bff08f5208cd1d8",
+    "identityId": "shawn-wildermuth",
+    "author": "Shawn Wildermuth",
+    "handle": "wildermuth.com",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-28T16:30:00+00:00",
+    "excerpt": "Stories I like: PostgreSQL function volatility explained (complete guide)",
+    "postUrl": "https://bsky.app/profile/wildermuth.com/post/3n5qkrub2qz2o",
+    "externalUrl": "https://www.red-gate.com/simple-talk/databases/postgresql/postgresql-function-volatility",
+    "topics": [
+      ".NET",
+      "Data"
+    ],
+    "alsoOn": [
+      {
+        "platform": "mastodon",
+        "postUrl": "https://fosstodon.org/@shawnwildermuth/117864883833748714"
+      }
+    ]
+  },
+  {
     "id": "51a3df58d9b1f1cc",
     "identityId": "shawn-wildermuth",
     "author": "Shawn Wildermuth",
