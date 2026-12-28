@@ -150,9 +150,9 @@
     "status": "healthy"
   },
   "goatreview": {
-    "checkedAt": "2026-12-23T18:28:52.818031+00:00",
+    "checkedAt": "2026-12-28T00:26:49.853127+00:00",
     "itemCount": 0,
-    "message": "<urlopen error [Errno 110] Connection timed out>",
+    "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'goatreview.com'. (_ssl.c:1148)>",
     "status": "error"
   },
   "greg-kamradt": {
