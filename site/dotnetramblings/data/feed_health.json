@@ -210,8 +210,8 @@
     "status": "healthy"
   },
   "jetbrains-tv": {
-    "checkedAt": "2026-12-28T17:46:12.872370+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-29T15:45:53.573357+00:00",
+    "itemCount": 3,
     "message": "",
     "status": "healthy"
   },
@@ -300,8 +300,8 @@
     "status": "healthy"
   },
   "microsoft-reactor": {
-    "checkedAt": "2026-12-25T14:45:39.626514+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-29T15:45:49.413284+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
