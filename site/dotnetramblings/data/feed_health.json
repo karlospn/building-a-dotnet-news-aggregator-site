@@ -30,8 +30,8 @@
     "status": "healthy"
   },
   "aws-ml-blog": {
-    "checkedAt": "2026-12-28T21:49:59.329441+00:00",
-    "itemCount": 3,
+    "checkedAt": "2026-12-29T21:40:04.124245+00:00",
+    "itemCount": 5,
     "message": "",
     "status": "healthy"
   },
@@ -108,8 +108,8 @@
     "status": "healthy"
   },
   "devleader": {
-    "checkedAt": "2026-12-28T10:38:47.388292+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-29T21:40:05.439991+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
@@ -246,8 +246,8 @@
     "status": "healthy"
   },
   "mark-seemann": {
-    "checkedAt": "2026-12-28T10:38:41.875271+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-29T21:40:11.524962+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
