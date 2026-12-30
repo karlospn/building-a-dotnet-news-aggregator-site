@@ -114,8 +114,8 @@
     "status": "healthy"
   },
   "docker": {
-    "checkedAt": "2026-12-24T09:41:59.989234+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-30T20:59:03.638611+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
