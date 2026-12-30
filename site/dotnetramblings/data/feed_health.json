@@ -198,14 +198,14 @@
     "status": "healthy"
   },
   "jeremydmiller": {
-    "checkedAt": "2026-12-23T18:26:24.966526+00:00",
-    "itemCount": 0,
+    "checkedAt": "2026-12-30T04:13:55.406149+00:00",
+    "itemCount": 1,
     "message": "",
     "status": "healthy"
   },
   "jetbrains-blog": {
-    "checkedAt": "2026-12-28T21:49:56.021881+00:00",
-    "itemCount": 1,
+    "checkedAt": "2026-12-30T04:13:55.039936+00:00",
+    "itemCount": 0,
     "message": "",
     "status": "healthy"
   },
