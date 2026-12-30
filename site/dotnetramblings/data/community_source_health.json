@@ -45,15 +45,15 @@
     "identityId": "shawn-wildermuth",
     "platform": "bluesky",
     "status": "ok",
-    "candidates": 6,
-    "published": 2
+    "candidates": 7,
+    "published": 3
   },
   {
     "identityId": "shawn-wildermuth",
     "platform": "mastodon",
     "status": "ok",
     "candidates": 19,
-    "published": 2
+    "published": 3
   },
   {
     "identityId": "tanner-gooding",

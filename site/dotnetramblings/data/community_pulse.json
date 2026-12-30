@@ -1,5 +1,26 @@
 [
   {
+    "id": "136b3a6908d5fdab",
+    "identityId": "shawn-wildermuth",
+    "author": "Shawn Wildermuth",
+    "handle": "wildermuth.com",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-30T15:31:53+00:00",
+    "excerpt": "Stories I like: 5 common SQL Server transaction problems (and how to solve them)",
+    "postUrl": "https://bsky.app/profile/wildermuth.com/post/3n5vihqpvyd2o",
+    "externalUrl": "https://www.red-gate.com/simple-talk/databases/sql-server/5-common-sql-server-transaction-problems-and-how-to-solve-them",
+    "topics": [
+      ".NET",
+      "Data"
+    ],
+    "alsoOn": [
+      {
+        "platform": "mastodon",
+        "postUrl": "https://fosstodon.org/@shawnwildermuth/117875979931443050"
+      }
+    ]
+  },
+  {
     "id": "4bff08f5208cd1d8",
     "identityId": "shawn-wildermuth",
     "author": "Shawn Wildermuth",
