@@ -45,7 +45,7 @@
     "identityId": "shawn-wildermuth",
     "platform": "bluesky",
     "status": "ok",
-    "candidates": 7,
+    "candidates": 6,
     "published": 3
   },
   {
@@ -122,6 +122,6 @@
     "identityId": "hacker-news",
     "platform": "hacker-news",
     "status": "ok",
-    "published": 1
+    "published": 2
   }
 ]

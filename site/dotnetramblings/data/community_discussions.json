@@ -1,5 +1,19 @@
 [
   {
+    "id": "37c55efc34a43f57",
+    "identityId": "hacker-news:mpweiher",
+    "author": "mpweiher",
+    "handle": "mpweiher",
+    "platform": "hacker-news",
+    "publishedAt": "2026-12-31T08:25:14+00:00",
+    "excerpt": "\"Go back to Win32\": An ex-Microsoft exec says C# \"killed\" Windows app dev",
+    "postUrl": "https://news.ycombinator.com/item?id=51130027",
+    "externalUrl": "https://www.windowslatest.com/2026/12/30/go-back-to-win32-an-ex-microsoft-exec-says-c-really-killed-windows-app-development-and-in-the-age-of-ai-coding-agents-the-old-api-can-do-it-all",
+    "topics": [
+      ".NET"
+    ]
+  },
+  {
     "id": "aedfdd7e574852a6",
     "identityId": "hacker-news:Vake93",
     "author": "Vake93",
