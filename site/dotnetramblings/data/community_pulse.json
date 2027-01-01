@@ -1,5 +1,20 @@
 [
   {
+    "id": "360fb0a70e9922c7",
+    "identityId": "mark-downie",
+    "author": "Mark Downie",
+    "handle": "poppastring.com",
+    "platform": "bluesky",
+    "publishedAt": "2026-12-31T20:23:13.832000+00:00",
+    "excerpt": "DasBlog is now part of the Atmosphere. It supports Standard.site, an open way to publish long-form blog metadata to AT Protocol helping compatible apps discover your publication and posts while the articles remain on your own site (cc @pckt.blog). github.com/poppastring/...",
+    "postUrl": "https://bsky.app/profile/poppastring.com/post/3n5yj7jnm2k2m",
+    "externalUrl": "https://github.com/poppastring/dasblog-core",
+    "topics": [
+      "Visual Studio",
+      ".NET"
+    ]
+  },
+  {
     "id": "136b3a6908d5fdab",
     "identityId": "shawn-wildermuth",
     "author": "Shawn Wildermuth",
@@ -55,12 +70,6 @@
       ".NET",
       "Azure",
       "Data"
-    ],
-    "alsoOn": [
-      {
-        "platform": "bluesky",
-        "postUrl": "https://bsky.app/profile/wildermuth.com/post/3n5izbne3bl22"
-      }
     ]
   }
 ]
