@@ -45,7 +45,7 @@
     "identityId": "shawn-wildermuth",
     "platform": "bluesky",
     "status": "ok",
-    "candidates": 6,
+    "candidates": 7,
     "published": 2
   },
   {
@@ -53,7 +53,7 @@
     "platform": "mastodon",
     "status": "ok",
     "candidates": 19,
-    "published": 3
+    "published": 2
   },
   {
     "identityId": "tanner-gooding",
@@ -66,7 +66,7 @@
     "identityId": "tanner-gooding",
     "platform": "mastodon",
     "status": "ok",
-    "candidates": 10,
+    "candidates": 9,
     "published": 0
   },
   {
@@ -108,7 +108,7 @@
     "identityId": "david-fowler",
     "platform": "bluesky",
     "status": "ok",
-    "candidates": 2,
+    "candidates": 1,
     "published": 0
   },
   {

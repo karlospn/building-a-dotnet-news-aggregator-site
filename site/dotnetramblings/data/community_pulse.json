@@ -55,21 +55,5 @@
         "postUrl": "https://fosstodon.org/@shawnwildermuth/117864883833748714"
       }
     ]
-  },
-  {
-    "id": "f50e0f1639faa33a",
-    "identityId": "shawn-wildermuth",
-    "author": "Shawn Wildermuth",
-    "handle": "Shawn Wildermuth (🇺🇦++)",
-    "platform": "mastodon",
-    "publishedAt": "2026-12-25T16:28:06+00:00",
-    "excerpt": "Stories I like: How to enable Entra-only authentication on Azure SQL without locking anyone out https://www. red-gate.com/simple-talk/datab ases/azure-sql-entra-only-authentication-defender/",
-    "postUrl": "https://fosstodon.org/@shawnwildermuth/117847889428005335",
-    "externalUrl": "https://www.red-gate.com/simple-talk/databases/azure-sql-entra-only-authentication-defender",
-    "topics": [
-      ".NET",
-      "Azure",
-      "Data"
-    ]
   }
 ]
